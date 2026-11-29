@@ -1,6 +1,31 @@
 {
-  "count": 182,
+  "count": 183,
   "reports": [
+    {
+      "id": "2026-11-29-2100",
+      "date": "2026-11-29",
+      "time": "21:00",
+      "title": "AI 情报 · 11-29 21:00 场",
+      "itemCount": 10,
+      "coverage": "2026-11-29 15:00 → 2026-11-29 21:05（Asia/Shanghai）",
+      "note": "本日 09:00 / 15:00 两场已报条目（昇腾 285B 开源、黎曼猜想 Lean 验证、Gemini 4 Neon、Anthropic 否认投毒、OpenAI 反诉苹果、WorkBuddy 数据、WorldGPT 当日解读）不再重收；其中 285B 以实测后续并入",
+      "overview": [
+        "腾讯定档 11-30 上午 10:00 发布 AI 原生语音助手 Chatterfly，主打「动口不动手」。",
+        "知乎 15 亿元间接入股 DeepSeek 并在内容侧做 RAG 合作，四个交易日股价涨约 28%。",
+        "Left to Solve 把 6.2 万道开放数学题做成悬赏池：累计 14,562 题被解、22,945 份 Lean 证明过校验。",
+        "Robots' Last Exam 首轮：纯「动脑」模式 Fable 5.2 完成 5/16，装上机械臂后 9 个前沿模型全员 0 分。",
+        "SK 海力士三季度人均计提绩效 2.3 亿韩元，全年人均奖金或达约 391.7 万元人民币。"
+      ],
+      "sectionCounts": {
+        "product": 2,
+        "tech": 3,
+        "industry": 5
+      },
+      "rawStats": {
+        "candidates": 108,
+        "selected": 10
+      }
+    },
     {
       "id": "2026-11-29-1500",
       "date": "2026-11-29",

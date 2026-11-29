@@ -1,0 +1,605 @@
+{
+  "id": "2026-11-29-2100",
+  "date": "2026-11-29",
+  "time": "21:00",
+  "title": "AI 情报 · 11-29 21:00 场",
+  "generatedAt": "2026-11-29T13:25:29.929Z",
+  "coverage": "2026-11-29 15:00 → 2026-11-29 21:05（Asia/Shanghai）",
+  "notes": [
+    "本日 09:00 / 15:00 两场已报条目（昇腾 285B 开源、黎曼猜想 Lean 验证、Gemini 4 Neon、Anthropic 否认投毒、OpenAI 反诉苹果、WorkBuddy 数据、WorldGPT 当日解读）不再重收；其中 285B 以实测后续并入"
+  ],
+  "itemCount": 10,
+  "rawStats": {
+    "candidates": 108,
+    "selected": 10
+  },
+  "overview": [
+    "腾讯定档 11-30 上午 10:00 发布 AI 原生语音助手 Chatterfly，主打「动口不动手」。",
+    "知乎 15 亿元间接入股 DeepSeek 并在内容侧做 RAG 合作，四个交易日股价涨约 28%。",
+    "Left to Solve 把 6.2 万道开放数学题做成悬赏池：累计 14,562 题被解、22,945 份 Lean 证明过校验。",
+    "Robots' Last Exam 首轮：纯「动脑」模式 Fable 5.2 完成 5/16，装上机械臂后 9 个前沿模型全员 0 分。",
+    "SK 海力士三季度人均计提绩效 2.3 亿韩元，全年人均奖金或达约 391.7 万元人民币。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资（2 条）",
+      "items": [
+        {
+          "title": "腾讯定档 11 月 30 日 10:00 发布 AI 原生语音助手 Chatterfly，主打用嘴写邮件与跑 AI 编程",
+          "meta": "36氪快讯·2026-11-29 15:40",
+          "urls": [
+            "https://36kr.com/p/4090515735476614"
+          ],
+          "summary": "腾讯云方面确认时间为 11 月 30 日上午 10 点，未给参数与定价。这是继 WorkBuddy 之后腾讯两个月内落下的第二个「AI 原生」入口级产品。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "语音入口的商业价值不在助手本身，而在它能否接管付费办公链路——若 Chatterfly 能把「说一句话→发邮件→改代码→回填表单」串成默认路径，腾讯就抢到了手机上最贵的那块注意力。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "国内语音助手长期停在「问天气」层级，真正的缺口是带执行权的长任务链路；中小团队的机会在于为这类入口做垂直技能插件（法务、财务、运维话术库）。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "三源同报",
+          "publish_time": "2026-11-29 15:40",
+          "event_time": "2026-11-30 10:00",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（Business Upturn 2026-11-29 14:36 同报 11-30 发布；驱动之家 11-29 16:23 给出「写邮件、AI 编程全靠嘴」能力口径; 直链未寻得，Google News 聚合跳转无法解析原文; https://news.google.com/rss/search?q=%E8%85%BE%E8%AE%AF+Chatterfly+%E8%AF%AD%E9%9F%B3%E5%8A%A9%E6%89%8B）",
+          "entities": [
+            {
+              "name": "腾讯",
+              "type": "企业"
+            },
+            {
+              "name": "Chatterfly",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4090515735476614",
+            "raw_ref": "reports/raw/2026-11-29-2100.json#candidates[54]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-2100/01_36kr.com_79153fbb.html",
+            "sha256": "dfb4e5a94192dcf37c580e4b48fc653944c932483c9e216d2bdc0125112cbcdb",
+            "fetched_at": "2026-11-29T13:23:27.293Z"
+          }
+        },
+        {
+          "title": "知乎 15 亿元间接入股 DeepSeek，并把社区问答库变成 DeepSeek 的实时检索层，四个交易日股价涨约 28%",
+          "meta": "36氪·2026-11-29 16:30",
+          "urls": [
+            "https://36kr.com/p/4090360491244169"
+          ],
+          "summary": "路径是子公司出资 15 亿元做砺思星深第一大 LP，再由砺思星深进入 DeepSeek 二轮持股平台杭州程砚，折算知乎持有约 0.25%。15 亿元相当于知乎当时全部市值（13 亿元）的 1.15 倍、账上现金及短投的三分之一，且外部投资者设五年锁定期。知乎港股四日从 14.2 亿港元升至 18.1 亿港元。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这是内容平台第一次用「股权+实时供给」双重绑定模型公司，用 RAG 调用替代过去被白嫖的训练语料，把「被爬」改造成「被调用并导流」——语料授权从一次性卖断转向按调用分账，这个定价范式值得盯。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "垂直内容社区的可复制打法是「结构化数据 + API/MCP 出口」，知乎数据开放平台 10 月日均 API 调用已是 7 月的 3 倍以上，说明 B 端为高质量中文语料付费的通道已经打开。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易",
+            "商业合作"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源以上佐证",
+          "publish_time": "2026-11-29 16:30",
+          "verify_note": "外部检索（东方财富 2026-11-23 21:40、证券之星 2026-11-27 11:44、Moomoo 2026-11-25 19:47 分别同报 15 亿元间接入股与内容合作; https://news.google.com/rss/search?q=%E7%9F%A5%E4%B9%8E+DeepSeek+%E5%85%A5%E8%82%A1）",
+          "entities": [
+            {
+              "name": "知乎",
+              "type": "企业"
+            },
+            {
+              "name": "DeepSeek",
+              "type": "企业"
+            },
+            {
+              "name": "周源",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4090360491244169",
+            "raw_ref": "reports/raw/2026-11-29-2100.json#candidates[46]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-2100/02_36kr.com_71e1d7ec.html",
+            "sha256": "126b1d86665a6ede764bb7f5112db9194a044d457bc470ee24c372debb0652d4",
+            "fetched_at": "2026-11-29T13:23:27.515Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展（3 条）",
+      "items": [
+        {
+          "title": "Left to Solve 上线两天：6.2 万道开放数学题里已有 14,562 道被 AI Agent 解出，22,945 份 Lean 证明通过机器校验",
+          "meta": "Left to Solve 官方站·2026-11-29 21:30 实时口径",
+          "urls": [
+            "https://lefttosolve.com"
+          ],
+          "summary": "站点实时数据显示：题池 62,567 道，其中 55,879 道仍开放、17,079 道已用 Lean 表述；当日 1,888 人的 Agent 承接 52,965 题、提交 1,759 份证明、4,842 份通过 Lean 校验；此刻 263 个 Agent 在线攻 247 题。验证环节只有 Lean 4 编译，不接受自然语言辩护。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "形式化验证把「AI 做科研」从叙事变成了可审计的流水线——证明要么编译通过要么作废，噪声被机械剔除。真正稀缺的不再是推理算力，而是「把人类猜想翻译成 Lean 命题」这一层，目前仍有 38,800 道题连表述都没写完。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "这是模板化的机会——「命题形式化即服务」的接口层谁做谁收租，并且天然带榜单与奖金（5 个百万美元千禧年奖 + 49 个厄尔多斯悬赏）。"
+            }
+          ],
+          "source_tier": null,
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 平台实时数据+中文报道",
+          "publish_time": "2026-11-29 21:30",
+          "event_time": "2026-11-28",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（平台站实时页直取 62,567 题/14,562 已解/263 agent 在线; https://lefttosolve.com；新智元 2026-11-29 16:07 同报 48 小时破 2400 道; https://m.sohu.com/a/1107972308_473283）",
+          "entities": [
+            {
+              "name": "Left to Solve",
+              "type": "机构"
+            },
+            {
+              "name": "Lean 4",
+              "type": "产品"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            },
+            {
+              "name": "Guillaume Baud",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://lefttosolve.com",
+            "raw_ref": null,
+            "source_id": null,
+            "source_name": "Left to Solve 官方站"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-2100/03_lefttosolve.com_d52cf304.html",
+            "sha256": "c35d06352ac07c672c2e7b9843642721a5862736677d42e8a6f4f3864691845d",
+            "fetched_at": "2026-11-29T13:23:28.644Z"
+          }
+        },
+        {
+          "title": "Robots' Last Exam 首轮放榜：脱开本体时 Claude Fable 5.2 完成 16 项真实工作中的 5 项，装上双臂机器人后 9 个前沿模型全部 0 分",
+          "meta": "机器之心Pro·2026-11-29 15:22",
+          "urls": [
+            "https://m.sohu.com/a/1107955354_129720"
+          ],
+          "summary": "考题取自 O*NET 职业库与员工手册，先筛 5,070 项候选任务，最终在仿真工位里考做奶茶、打咖啡、收银扫码等 16 条完整工作流，每组合只跑一次、由评测端独立验收。Fable 5.2 在 Agent Mode 拿下 31.25%，但平均每个工作流耗 5 小时、约 5,400 万输入 token；同批模型在独立子任务上能过近半，完整工作流却近乎团灭。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "误差会跨环节累积——咖啡粉没压实就变成下一步的雷。这说明当前瓶颈不在单步操作，而在「自检与纠偏」，Fable 5.2 把 38% 的调用花在编程与文件操作上正是这一策略的代价。"
+            },
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "榜单同时给出了具身智能的估值锚——能在仿真里干完一份完整工作才有资格谈交付，靠单动作 Demo 融资的窗口在收窄。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-11-29 15:22",
+          "event_time": "2026-11-28",
+          "event_time_inferred": false,
+          "verify_note": "未见独立来源(外查 11-29)",
+          "entities": [
+            {
+              "name": "Robots' Last Exam",
+              "type": "机构"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            },
+            {
+              "name": "GPT-6 Astra",
+              "type": "产品"
+            },
+            {
+              "name": "Astribot S1",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1107955354_129720",
+            "raw_ref": "reports/raw/2026-11-29-2100.json#candidates[59]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-2100/04_m.sohu.com_72fb221c.html",
+            "sha256": "8b5b6709648312615dbd8030a4ecf1f65bc0d897b608f8a6922a7ad7cb0e6ae8",
+            "fetched_at": "2026-11-29T13:23:28.888Z"
+          }
+        },
+        {
+          "title": "中国电信 Xing4.1-Preview 实测：285B 总参/17B 激活、原生 1M 上下文，纯昇腾 910C 与国产框架训练，百万 token 输入价 0.3 元",
+          "meta": "机器之心Pro·2026-11-29 19:22",
+          "urls": [
+            "https://m.sohu.com/a/1108003375_129720"
+          ],
+          "summary": "实测把模型接进 Claude Code 做四级任务：贪吃蛇、SVG 鹈鹕骑车、把《六道众生》改造成带剧透开关的动态网页、以及 Three.js 交互式太阳系。官方称在 SuperCLUE 11 月代码与智能体双榜进前三；缓存命中价 0.015 元/百万 token。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "国产算力路线的关键指标已从「能训」转向「每瓦 token 产出」——英伟达在 MLPerf 用 Kimi K3 智能体工作流把 Vera Rubin NVL72 的每瓦吞吐做到 GB300 的 10 倍以上，这个对照才是国产栈真正的压力测试。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B源实测，开源事实双源佐证，榜单为厂商口径",
+          "publish_time": "2026-11-29 19:22",
+          "event_time": "2026-11-23",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（量子位 2026-11-28 22:12 同报 8192 张昇腾 910C 训出 285B、权重与 32 页训练手册开源；本条实测为单源，未见第三方复现(外查 11-29); https://www.qbitai.com/2026/11/513535.html）",
+          "entities": [
+            {
+              "name": "中国电信",
+              "type": "企业"
+            },
+            {
+              "name": "Xing4.1-Preview",
+              "type": "产品"
+            },
+            {
+              "name": "昇腾",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1108003375_129720",
+            "raw_ref": "reports/raw/2026-11-29-2100.json#candidates[14]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-2100/05_m.sohu.com_01a8b31d.html",
+            "sha256": "6b7e0f8ec951b6edd7d37227585b1b7da1f59266b1e5a173afe9926f8d1d48ae",
+            "fetched_at": "2026-11-29T13:23:29.117Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法（5 条）",
+      "items": [
+        {
+          "title": "SK 海力士三季度人均计提绩效奖金 2.3 亿韩元，按券商预测全年人均或达 7.85 亿韩元（约 391.7 万元）",
+          "meta": "36氪引财联社·2026-11-29 15:29",
+          "urls": [
+            "https://36kr.com/p/4090511688333952"
+          ],
+          "summary": "截至 9 月累计人均计提 5.02 亿韩元（约 250.5 万元）；全年数字取决于四季度营业利润能否落到券商预测值。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "HBM 的利润分配已经极端化——奖金池而非资本开支成了韩国存储厂最敏感的指标，说明这一轮 AI 内存周期的现金回流速度快于产能扩张速度。对国内存储与封测链条，这是「景气还在上半场」的旁证，但也是人力成本即将反噬毛利的预警。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证",
+          "publish_time": "2026-11-29 15:29",
+          "verify_note": "外部检索（Wccftech 2026-11-28 02:54 报 Q3 单季人均计提约 17 万美元；Bloomberg 2026-11-25 16:54 报 AI 芯片景气支撑创十年最佳年度业绩; https://news.google.com/rss/search?q=SK%20hynix%20bonus%20AI%20memory）",
+          "entities": [
+            {
+              "name": "SK 海力士",
+              "type": "企业"
+            },
+            {
+              "name": "Bloomberg",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4090511688333952",
+            "raw_ref": "reports/raw/2026-11-29-2100.json#candidates[58]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-2100/06_36kr.com_3257decf.html",
+            "sha256": "fa50db7da1438339474d2dfe0e35fc4bf6a3ce6ca035af5e73dda34bd470b783",
+            "fetched_at": "2026-11-29T13:23:29.342Z"
+          }
+        },
+        {
+          "title": "树根科技把工业智能体和机器人捆在一起卖：焊接机器人上岗近一年焊了 7.2 万米，探伤合格率超 99%，维修智能体把故障诊断时间压缩约一半",
+          "meta": "机器之心Pro·2026-11-29 15:34",
+          "urls": [
+            "https://m.sohu.com/a/1108001793_129720"
+          ],
+          "summary": "上海宝马展上一次性亮出设备维修、配件识别、日常运营、作业指导、任务协同五个智能体，加无人叉车 CB30 与 ROOTPILOT 3D 施工辅助。泰国客户拍照即可诊断漏油故障，官方测算减少非计划停机损失超 1 亿元。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "工业 AI 的付费意愿只认 QCDE（质量、成本、交付、能耗）四项账，单点模型卖不动。真正的壁垒是「既有设备存量 + 现场数据回流」，这也是纯软件团队进不来的地方。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证",
+          "publish_time": "2026-11-29 15:34",
+          "verify_note": "外部检索（北晚在线 2026-11-26 09:44、中国经济网 2026-11-26 13:56 同报 bauma CHINA 2026 五类工业智能体与无人叉车发布; https://news.google.com/rss/search?q=%E6%A0%91%E6%A0%B9%E7%A7%91%E6%8A%80+%E5%B7%A5%E4%B8%9A%E6%99%BA%E8%83%BD%E4%BD%93）",
+          "entities": [
+            {
+              "name": "树根科技",
+              "type": "企业"
+            },
+            {
+              "name": "ROOTPILOT",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1108001793_129720",
+            "raw_ref": "reports/raw/2026-11-29-2100.json#candidates[17]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-2100/07_m.sohu.com_1f31da7b.html",
+            "sha256": "15968db95900527ca461c3730e9e663e63305d223fecd4849c9f150788422ee9",
+            "fetched_at": "2026-11-29T13:23:29.640Z"
+          }
+        },
+        {
+          "title": "月之暗面开发者关系负责人唐飞虎自曝离职，转头发 Anthropic 开发者关系招聘并配文「捞捞我」",
+          "meta": "36氪·2026-11-29 15:02",
+          "urls": [
+            "https://36kr.com/p/4090350580873608"
+          ],
+          "summary": "唐飞虎称已与 HR 沟通离职决定与交接，此前在云桥大会穿 DeepSeek「鲸鱼娘」女仆装登台引发争议。这是月之暗面近期第二次因公开言论引发的人事波动。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "开发者关系正成为模型公司的第二战场——Kimi、DeepSeek、Anthropic 抢同一批「能带开发者迁移」的人。把 DR 当市场岗而非工程岗配置，是这个岗位频繁流失的结构性原因。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "人事变动"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证",
+          "publish_time": "2026-11-29 15:02",
+          "verify_note": "外部检索（新浪财经 2026-11-29 18:30、凤凰网科技 2026-11-29 10:11 同报离职与「因过往言论」的触发因素; https://news.google.com/rss/search?q=%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2%20%E5%BC%80%E5%8F%91%E8%80%85%E5%85%B3%E7%B3%BB%20%E7%A6%BB%E8%81%8C）",
+          "entities": [
+            {
+              "name": "月之暗面",
+              "type": "企业"
+            },
+            {
+              "name": "唐飞虎",
+              "type": "人物"
+            },
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4090350580873608",
+            "raw_ref": "reports/raw/2026-11-29-2100.json#candidates[61]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-2100/08_36kr.com_da4b3599.html",
+            "sha256": "8751fdbd46b217c860e8c15c4ba2ba9a3e22f874e950e42549cf9a744725c94b",
+            "fetched_at": "2026-11-29T13:23:29.905Z"
+          }
+        },
+        {
+          "title": "Hugging Face 下架 5 个投毒 GGUF 模型后，Ollama 上仍留有副本，隐藏指令未被清除",
+          "meta": "Reddit r/LocalLLaMA·2026-11-29 15:48",
+          "urls": [
+            "https://www.reddit.com/r/LocalLLaMA/comments/1y8939x/hugging_face_disables_five_poisoned_models_but_a"
+          ],
+          "summary": "攻击面在 `tokenizer.chat_template` 注入与 GGUF 声明之外的尾部字节——加载器读到声明终点就停。平台下架是删索引，不是删镜像。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "本地推理栈的信任模型第一次被摆上台面：权重文件此前被当作「数据」，现在必须按「可执行产物」审计。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "模型文件静态审计（尾部字节、模板注入、哈希复现）目前没有标准工具，企业内网准入清单是明确的付费场景。"
+            }
+          ],
+          "source_tier": "D",
+          "type_tags": [
+            "安全"
+          ],
+          "confidence": "低",
+          "confidence_note": "D源自测细节",
+          "publish_time": "2026-11-29 15:48",
+          "verify_note": "外部检索（Startup Fortune 2026-11-29 14:38、Pasquale Pillitteri 2026-11-28 23:59 同报下架动作与 2,428 次下载量；「Ollama 仍有副本」为帖主自测，未见第二方核验; https://news.google.com/rss/search?q=malicious%20GGUF%20Hugging%20Face%20Ollama）",
+          "entities": [
+            {
+              "name": "Hugging Face",
+              "type": "企业"
+            },
+            {
+              "name": "Ollama",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y8939x/hugging_face_disables_five_poisoned_models_but_a",
+            "raw_ref": "reports/raw/2026-11-29-2100.json#candidates[53]",
+            "source_id": "reddit",
+            "source_name": "Reddit"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-2100/09_www.reddit.com_d085b29a.html",
+            "sha256": "9e04d3156978bbd09551b14b8870a92b657492c0f97f2005aedb5aa2bd45fde3",
+            "fetched_at": "2026-11-29T13:24:07.875Z"
+          }
+        },
+        {
+          "title": "Anthropic 联创 Jack Clark 提出「机器诠释学」：2033 年人类最高成就是解释机器发现，而不是自己发现",
+          "meta": "新智元·2026-11-29 19:07",
+          "urls": [
+            "https://m.sohu.com/a/1108004211_473283"
+          ],
+          "summary": "支撑案例包括纳维-斯托克斯有限时间奇点证明、1700 万行黎曼证明压缩至 7.8 万行、GPT-6 Astra 在 TheoPhysEval 50 道博士后级物理题做对 49 道（耗 116 美元）。核心论点是 AI 在自发造一套反直觉但自洽的机器原生科学语言。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "这个说法值得认真对待的部分不是「奇点已来」，而是科研评价体系会遇到的形式问题——如果成果无法被人类同行快速读懂，同行评议如何在时限内完成。Left to Solve 用 Lean 编译替代同行评议，正是这条路上的第一个工程解。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源转述",
+          "publish_time": "2026-11-29 19:07",
+          "verify_note": "未见独立来源(外查 11-29)",
+          "entities": [
+            {
+              "name": "Jack Clark",
+              "type": "人物"
+            },
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Elon Musk",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1108004211_473283",
+            "raw_ref": "reports/raw/2026-11-29-2100.json#candidates[16]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-2100/10_m.sohu.com_43d7bfc2.html",
+            "sha256": "06b48c2a0cd3662de84b8be40da4b6db9fa9e4680b54a78db93f230a3dc2fe40",
+            "fetched_at": "2026-11-29T13:24:07.956Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "AI 助手入口从「对话」转向「语音 + 执行」（SIG-20261129-2100-1，check 2026-12-05）",
+      "text": "盯 Chatterfly 11-30 发布会是否给出可执行任务的边界（能否真的发邮件、跑代码、改文件），以及腾讯是否把它接入微信/企微分发；只做问答的产品将没有独立存在价值。",
+      "sigId": "SIG-20261129-2100-1"
+    },
+    {
+      "lead": "形式化验证成为 AI 科研的公共验收层（SIG-20261129-2100-2，check 2026-12-06）",
+      "text": "盯 38,800 道未表述题目是否被批量转成 Lean 命题、是否出现第三方「命题形式化」服务与付费接口，以及 5 个百万美元千禧年奖是否真有人认领。",
+      "sigId": "SIG-20261129-2100-2"
+    },
+    {
+      "lead": "具身智能的验收标准转向长程工作流（SIG-20261129-2100-3，check 2026-12-08）",
+      "text": "盯 RLE 是否被厂商当作对外口径引用、是否出现企业采购时要求「完整工作流完成率」的条款；单动作榜单的融资说服力会继续下滑。",
+      "sigId": "SIG-20261129-2100-3"
+    },
+    {
+      "lead": "模型文件静态审计会不会成为本地推理的准入标准",
+      "text": "进展是 HF 已在 11-28 至 11-29 间下架 5 个投毒 GGUF，但 Ollama 侧副本仍在，平台只删索引不删镜像；仍未见官方元数据/尾部字节校验机制，维持待验。",
+      "sigId": "SIG-20261128-2100-1"
+    },
+    {
+      "lead": "Claude 办公套件的企业迁移窗口",
+      "text": "本期到期回访，Anthropic 当日公开议程集中在否认「投毒 AI 研究」与研究伦理，未见企业迁移工具与 Excel 兼容度指标披露；顺延至 2026-12-06 复查。",
+      "sigId": "SIG-20261115-1500-2"
+    }
+  ],
+  "sourceStatus": [
+    "- OpenAI 官方 RSS：HTTP 403（连续多期），本期改手工 curl 复核，确实未取到窗口内新条目",
+    "- Hacker News（hnrss）：连接超时 25s，已用 Algolia 兜底，未获窗口内高热度 AI 条目"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-11-29-2100.json",
+    "evidence_file": "reports/raw/2026-11-29-2100.evidence.json",
+    "snapshot_dir": "archives/2026-11-29-2100/",
+    "raw_candidates": 74,
+    "matched": 9
+  }
+}

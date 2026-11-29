@@ -5,7 +5,21 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:30:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:25:29 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 11-29 21:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-11-29-2100.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-29-2100.html</guid>
+      <pubDate>Sun, 29 Nov 2026 13:00:00 GMT</pubDate>
+      <description>腾讯定档 11-30 上午 10:00 发布 AI 原生语音助手 Chatterfly，主打「动口不动手」。</description>
+    </item>
+    <item>
+      <title>AI 情报 · 11-29 15:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-11-29-1500.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-29-1500.html</guid>
+      <pubDate>Sun, 29 Nov 2026 07:00:00 GMT</pubDate>
+      <description>Anthropic 的 Project Panama 曝光：买数百万本纸书、拆脊裁页扫描后销毁原件，花费数百万美元。</description>
+    </item>
     <item>
       <title>AI 情报 · 11-29 09:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-11-29-0900.html</link>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-23-1500.html</guid>
       <pubDate>Mon, 23 Nov 2026 07:00:00 GMT</pubDate>
       <description>OpenAI 首席科学家 Pachocki 发长文《Perplexity and Intelligence》，首次公开预训练对数困惑度内部数据并呼吁设「能力门槛」暂缓突破，Altman 公开支持——前沿训练自律从口号走向可度量标准。</description>
-    </item>
-    <item>
-      <title>AI 情报 · 11-23 09:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-11-23-0900.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-23-0900.html</guid>
-      <pubDate>Mon, 23 Nov 2026 01:00:00 GMT</pubDate>
-      <description>MiniMax 模型「比 Claude 快四万倍」攻破多个 NIST 密码竞赛候选算法，Anthropic 工程师转发点赞。</description>
-    </item>
-    <item>
-      <title>AI 情报 · 11-22 21:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-11-22-2100.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-22-2100.html</guid>
-      <pubDate>Sun, 22 Nov 2026 13:00:00 GMT</pubDate>
-      <description>Anthropic IPO 正式收官：含超额配售共发 11.27 亿股、$83 定价、毛募资约 1195 亿美元，其中向 AMD/博通/Google/微软/NVIDIA/台积电私募配售 260 亿美元 Class N。</description>
     </item>
   </channel>
 </rss>
