@@ -1,6 +1,31 @@
 {
-  "count": 181,
+  "count": 182,
   "reports": [
+    {
+      "id": "2026-11-29-1500",
+      "date": "2026-11-29",
+      "time": "15:00",
+      "title": "AI 情报 · 11-29 15:00 场",
+      "itemCount": 10,
+      "coverage": "2026-11-29 09:05 → 2026-11-29 15:07（Asia/Shanghai）",
+      "note": "本日已报条目（黎曼猜想 Lean 验证、中国电信昇腾 285B、Gemini 4 Neon 用法、Anthropic 否认投毒、OpenAI 反诉苹果、Aschenbrenner 167 页长信、诺因 KNOWIN-X1 等）不再重收",
+      "overview": [
+        "Anthropic 的 Project Panama 曝光：买数百万本纸书、拆脊裁页扫描后销毁原件，花费数百万美元。",
+        "腾讯 WorkBuddy 日活破 1000 万，7 天毛收入年化超 5 亿美元，是上线七年腾讯会议的两倍以上。",
+        "Fast-JEPA 把世界模型规划压到 10.88ms、成功率 96.50%，比 INTACT 快 2.41 倍且更准。",
+        "Any2Act 让五类异构数据留在输入侧当示范：零微调 57.5%，超过用 50 条真机数据微调的 π0.5。",
+        "Claude 仅凭审稿意见猜出 55.4% 的 ICML 匿名审稿人身份，匿名评审制度遭遇实测冲击。"
+      ],
+      "sectionCounts": {
+        "tech": 6,
+        "product": 1,
+        "industry": 3
+      },
+      "rawStats": {
+        "candidates": 89,
+        "selected": 10
+      }
+    },
     {
       "id": "2026-11-29-0900",
       "date": "2026-11-29",

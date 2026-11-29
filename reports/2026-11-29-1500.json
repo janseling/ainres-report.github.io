@@ -1,0 +1,630 @@
+{
+  "id": "2026-11-29-1500",
+  "date": "2026-11-29",
+  "time": "15:00",
+  "title": "AI 情报 · 11-29 15:00 场",
+  "generatedAt": "2026-11-29T08:29:48.393Z",
+  "coverage": "2026-11-29 09:05 → 2026-11-29 15:07（Asia/Shanghai）",
+  "notes": [
+    "本日已报条目（黎曼猜想 Lean 验证、中国电信昇腾 285B、Gemini 4 Neon 用法、Anthropic 否认投毒、OpenAI 反诉苹果、Aschenbrenner 167 页长信、诺因 KNOWIN-X1 等）不再重收",
+    "补刊说明：本场 cron 空跑（summary 停在「NO_REPLY」，无 raw/md、锁陈旧 52 分钟），main 前台重采后补齐全链"
+  ],
+  "itemCount": 10,
+  "rawStats": {
+    "candidates": 89,
+    "selected": 10
+  },
+  "overview": [
+    "Anthropic 的 Project Panama 曝光：买数百万本纸书、拆脊裁页扫描后销毁原件，花费数百万美元。",
+    "腾讯 WorkBuddy 日活破 1000 万，7 天毛收入年化超 5 亿美元，是上线七年腾讯会议的两倍以上。",
+    "Fast-JEPA 把世界模型规划压到 10.88ms、成功率 96.50%，比 INTACT 快 2.41 倍且更准。",
+    "Any2Act 让五类异构数据留在输入侧当示范：零微调 57.5%，超过用 50 条真机数据微调的 π0.5。",
+    "Claude 仅凭审稿意见猜出 55.4% 的 ICML 匿名审稿人身份，匿名评审制度遭遇实测冲击。"
+  ],
+  "sections": [
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展（6 条）",
+      "items": [
+        {
+          "title": "Fast-JEPA 把世界模型规划压到 10.88ms，成功率 96.50%",
+          "meta": "机器之心Pro·2026-11-29",
+          "urls": [
+            "https://m.sohu.com/a/1107963237_129720"
+          ],
+          "summary": "论文《Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models》，第一作者武汉大学博士生张鳐，共同通讯武汉大学武宇、北京中关村学院陈凯。核心做法：动作提议用轻量 CEM 采样备选计划，每个完整候选不再多次递归推演，而用一次终端查询直接预测终点表示，把规划复杂度大幅降低。结果：平均成功率 96.50%、完整规划延迟 10.88ms；对比 INTACT 95.58%/26.19ms 与 Fast-LeWM 83.25%/389.99ms——比 INTACT 快 2.41 倍且成功率更高；规划时间区间 9.7–16.8ms，对比 INTACT Guarded A 的 71.8–197.2ms；Cube 与 TwoRoom 上所有配置成功率超 99%。另提出 DynaGoal 动态基准，含 shift/delay/deadline 三部分（0/300/500/800ms 响应延迟）。Yann LeCun 转发，数小时浏览量超 2.4 万。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "**从百毫秒压到十毫秒是质变而非量变**——在线闭环控制的门槛就在这一档。世界模型此前更像「离线预测器」，10.88ms 才让它真正能进控制回路。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "延迟一旦进入 10ms 级，机器人抓取、无人机避障、实时博弈这些场景的可行性判断要重算。对做具身控制的团队，**世界模型从「研究组件」变成「可上机的模块」**。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "一手·论文与项目主页可核，arXiv 2611.25927",
+          "publish_time": "2026-11-29",
+          "verify_note": "一手原文（机器之心Pro，含论文地址与项目主页；直链：https://m.sohu.com/a/1107963237_129720）",
+          "entities": [
+            {
+              "name": "武汉大学",
+              "type": "机构"
+            },
+            {
+              "name": "北京中关村学院",
+              "type": "机构"
+            },
+            {
+              "name": "Fast-JEPA",
+              "type": "产品"
+            },
+            {
+              "name": "Yann LeCun",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1107963237_129720",
+            "raw_ref": "reports/raw/2026-11-29-1500.json#candidates[8]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-1500/01_m.sohu.com_dce6cc3c.html",
+            "sha256": "acf45cdb23fadfe33853448fe490d64ac916adfe5b7fdc9afbb181899381cce9",
+            "fetched_at": "2026-11-29T08:30:17.183Z"
+          }
+        },
+        {
+          "title": "Any2Act：五类异构数据变成「视频提示词」，零微调 57.5% 超过微调基线",
+          "meta": "机器之心Pro·2026-11-29",
+          "urls": [
+            "https://m.sohu.com/a/1107964664_129720"
+          ],
+          "summary": "清华、港大与银河通用联合提出具身上下文学习（Robot In-Context Learning）基础模型 Any2Act。核心思路：异构数据「训进权重」成本高，那就留在输入侧直接当示范给机器人看。Galbot G1 双臂移动机器人实测：面对预训练中未出现的新任务组合，仅看 1 条示范、不做任何微调，平均成功率 57.5%，超过每任务用 50 条真机数据微调的 π0.5（43.0%）与 GR00T N1.7（47.5%）。打通五类异构示范：仿真、人类第一视角视频、UMI 手持夹爪，以及另外两款运动学结构完全不同的机器人（Astribot S1、Spirit 系列）。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "最有价值的不是 57.5% 这个数字，而是**它击败了「用 50 条真机数据微调」这件事**——真机数据是具身智能最贵的生产资料，这条路线相当于把成本项换成了「一条示范」。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "跨本体迁移的工程代价（每引一种数据源就重新对齐格式、重跑训练）被绕过了。**做多形态机器人的公司终于不必为每个本体重训一遍**，这是平台化路线的技术前提。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "一手·论文转述，含实测对比数据",
+          "publish_time": "2026-11-29",
+          "verify_note": "一手原文（机器之心Pro，含 Galbot G1 实测数据；直链：https://m.sohu.com/a/1107964664_129720）",
+          "entities": [
+            {
+              "name": "清华大学",
+              "type": "机构"
+            },
+            {
+              "name": "香港大学",
+              "type": "机构"
+            },
+            {
+              "name": "银河通用",
+              "type": "企业"
+            },
+            {
+              "name": "Any2Act",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1107964664_129720",
+            "raw_ref": "reports/raw/2026-11-29-1500.json#candidates[4]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-1500/02_m.sohu.com_cc0a2a0b.html",
+            "sha256": "988c971ad2d42629bb7f60c2210697eefc6c3bee30af5c1bce9fc8b303d6b1d1",
+            "fetched_at": "2026-11-29T08:30:17.261Z"
+          }
+        },
+        {
+          "title": "AscendGYM：让 Agent 自主优化昇腾 Kernel，Jack Clark 称是中国版 RSI 路径",
+          "meta": "机器之心Pro·2026-11-29",
+          "urls": [
+            "https://m.sohu.com/a/1107959446_129720"
+          ],
+          "summary": "深圳河套学院联合华为 GTS AI 团队，让 AI Agent 自主分析性能瓶颈、修改昇腾 Kernel 代码，并通过真实硬件反馈持续优化。研究动因是 GTS 的实际业务挑战：如何在有限国产算力下高效做垂域后训练并以更低成本提供生产级推理。2026 年 11 月 23 日，Anthropic 联合创始人 Jack Clark 在《Import AI》第 482 期将其列为开篇专题，标题「中国研究人员利用 Kernel 优化基准改进华为芯片」，并概括其意义为「AscendGYM 将帮助中国发展自己的某种形式的 RSI」。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "**「AI 改 AI 的底层代码」是递归自我改进最实在的一种形态**——Kernel 优化有明确的性能指标、可自动验证、反馈即时，比「让模型改模型架构」可控得多。这可能是 RSI 最先进工业化的入口。"
+            },
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "对照 11-29 09:00 场报过的「8192 张昇腾训 285B」，两条并读：国产算力正在从「能用」走向「自己会优化自己」。软件层的自主优化能力，是硬件差距之外的另一条追赶路径。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "一手·机器之心报道，Import AI 第 482 期可核",
+          "publish_time": "2026-11-29",
+          "verify_note": "一手原文（机器之心Pro，引《Import AI》第 482 期；直链：https://m.sohu.com/a/1107959446_129720）",
+          "entities": [
+            {
+              "name": "深圳河套学院",
+              "type": "机构"
+            },
+            {
+              "name": "华为 GTS AI 团队",
+              "type": "机构"
+            },
+            {
+              "name": "AscendGYM",
+              "type": "产品"
+            },
+            {
+              "name": "Jack Clark",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1107959446_129720",
+            "raw_ref": "reports/raw/2026-11-29-1500.json#candidates[14]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-1500/03_m.sohu.com_ff2a9cbf.html",
+            "sha256": "928ca0e48a1423d9818eae8321bea1e7b79ca2c4839a4297086457bcc60d4c62",
+            "fetched_at": "2026-11-29T08:30:17.339Z"
+          }
+        },
+        {
+          "title": "360×北大 TriPlay-RL：把攻击者、防御者、评估者放进同一 RL 闭环",
+          "meta": "量子位·2026-11-29 12:23",
+          "urls": [
+            "https://www.qbitai.com/2026/11/513642.html"
+          ],
+          "summary": "360 智脑孙林团队与北京大学杨仝团队依托北大–360 大模型联合实验室提出 TriPlay-RL。出发点是一组反直觉的消融：某红队模型对 Nemotron-Nano-8B 的攻击成功率达 98.2%，换成 Llama-3.1-8B-Instruct 只剩 0.2%，且输出多样性得分仅 0.004——只盯单一目标的成功率，会把重复套路当成能力进步。做法是把攻击者 MRed、防御者 MBlue、评估者 MEval 三个独立模型实例纳入同一闭环，按「红队→蓝队→评估者」顺序交替更新，均用基于 GRPO 的 RL 目标；训练从 200 条基础攻击提示 × 9 种包装 = 1800 条种子起步；攻防数据经安全专家与实用性专家多专家投票形成三分类标签供评估者学习。结果：14B 防御模型在 JailBreakBench 上被攻击成功比例从 25.6% 降至 4.6%。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "**「98.2%→0.2%」这组数字是安全评测领域的一记警钟**——高分可能只是对单一目标过拟合。引入评估者一起训练，实质是给攻防双方都加上「别刷分」的约束。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "安全评测服务的定价逻辑要改：卖「攻击成功率」没有意义，卖「跨模型跨分布的稳健性曲线」才有价值。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "一手·论文发表于 ACL 2026 长论文集",
+          "publish_time": "2026-11-29 12:23",
+          "verify_note": "一手原文（量子位，作者 Jay，团队投稿；直链：https://www.qbitai.com/2026/11/513642.html）",
+          "entities": [
+            {
+              "name": "360 智脑",
+              "type": "企业"
+            },
+            {
+              "name": "北京大学",
+              "type": "机构"
+            },
+            {
+              "name": "TriPlay-RL",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/11/513642.html",
+            "raw_ref": "reports/raw/2026-11-29-1500.json#candidates[40]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-1500/04_www.qbitai.com_73d8cd46.html",
+            "sha256": "76600761b83727324edef642bd7fe8f41fd4c4f7ace00d4d94f2a825510bd27d",
+            "fetched_at": "2026-11-29T08:30:17.770Z"
+          }
+        },
+        {
+          "title": "Claude 仅凭审稿意见就能猜出 55.4% 的匿名审稿人身份",
+          "meta": "量子位·2026-11-29 12:20",
+          "urls": [
+            "https://www.qbitai.com/2026/11/513627.html"
+          ],
+          "summary": "15136 份从未公开的 ICML 匿名审稿意见，Claude Fable 5.2 仅凭文本猜出其中 55.4% 的作者姓名——不联网、无候选名单、无历史文章可比对。换 398 份来自不同学术会议的私人审稿意见，又猜对 56%。研究来自马里兰大学、西蒙弗雷泽大学、Google DeepMind、Pangram Labs 等机构。研究还划出三档难度：判断人写还是 AI 写、判断是哪家公司的 AI、判断具体是谁——Claude 三关全过，且能辨识 Kimi、Qwen 等模型的文风。🏛 政策含义：学术出版体系需要新的制度设计（双盲改三盲、审稿意见改写、平台侧脱敏），否则评审公正性会被文风指纹瓦解。这与 11-29 09:00 场「AI 数学证明进入机构化验收」是同一体系的两端压力：一端是产能，一端是匿名性。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "**匿名评审的技术前提已经失效**。过去匿名靠「身份与文本不可关联」的假设，现在模型能从写作习惯反推作者，这个假设不再成立。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·研究转述，样本与机构具名",
+          "publish_time": "2026-11-29 12:20",
+          "verify_note": "一手原文（量子位，作者 Jay；直链：https://www.qbitai.com/2026/11/513627.html）",
+          "entities": [
+            {
+              "name": "Claude Fable 5.2",
+              "type": "产品"
+            },
+            {
+              "name": "ICML",
+              "type": "机构"
+            },
+            {
+              "name": "Google DeepMind",
+              "type": "企业"
+            },
+            {
+              "name": "Pangram Labs",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/11/513627.html",
+            "raw_ref": "reports/raw/2026-11-29-1500.json#candidates[42]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-1500/05_www.qbitai.com_fa760f82.html",
+            "sha256": "21440de986ac83da96791ee12222b959e55742f9344ef4a43b2c4e11e2711521",
+            "fetched_at": "2026-11-29T08:30:18.187Z"
+          }
+        },
+        {
+          "title": "NeurIPS 2026 研究：路由系统偏爱强模型，让推理账单悄悄变贵",
+          "meta": "机器之心Pro·2026-11-29",
+          "urls": [
+            "https://m.sohu.com/a/1107961968_129720"
+          ],
+          "summary": "南京大学与香港科技大学联合论文《When LLM Routers Overpay: The Cost of Strong-Model Preference》被 NeurIPS 2026 接收，作者 Guannan Lai、Long Chen、Han-Jia Ye（通讯）。研究从一个实际问题出发：同一道题便宜模型已经能答好，路由系统为什么还选更贵的模型？成果已应用于南芥智能（SinapisAI）的模型群体智能产品。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**路由的「强模型偏好」是隐形成本**——表面上按能力分诊，实际上系统性地向贵的一侧倾斜。百万级请求下每条多花一点就是可观开支。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "做 agent 编排/网关的团队可以直接拿这篇当改进清单：路由策略要显式惩罚「不必要的强模型调用」，而不是只奖励「答得好」。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "一手·论文被 NeurIPS 2026 接收，含产业落地",
+          "publish_time": "2026-11-29",
+          "verify_note": "一手原文（机器之心Pro，含论文标题与作者；直链：https://m.sohu.com/a/1107961968_129720）",
+          "entities": [
+            {
+              "name": "南京大学",
+              "type": "机构"
+            },
+            {
+              "name": "香港科技大学",
+              "type": "机构"
+            },
+            {
+              "name": "SinapisAI",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1107961968_129720",
+            "raw_ref": "reports/raw/2026-11-29-1500.json#candidates[10]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-1500/06_m.sohu.com_86639862.html",
+            "sha256": "c98501fb1ebd40cb5ffea781f55b3900c0f9279cfdaf2a11dd90572daa24de7f",
+            "fetched_at": "2026-11-29T08:30:18.293Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资（1 条）",
+      "items": [
+        {
+          "title": "端侧 AI 芯片公司影微创新半年融资超 20 亿元，出货量破千万颗",
+          "meta": "36氪·2026-11-29",
+          "urls": [
+            "https://36kr.com/p/4090559552748169"
+          ],
+          "summary": "影微创新近期完成超 10 亿元 C 轮融资，诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等跟投，老股东洪泰资本、泰达科投、深创投、锡创投、锡高投、弘毅资本持续追加。2024 年成立以来累计融资超 30 亿元，半年累计超 20 亿。公司面向端侧 AI 智能体提供「先进工艺芯片 + 大模型算法 + 配套软件」完整方案，主打智能手机、智能相机、智能眼镜，并向边缘计算卡、智能机器人拓展；芯片年度出货量已突破千万颗。CEO 张结华为大疆芯片团队创始人之一，曾主导覆盖 6nm/7nm/12nm/28nm 的多代 SoC 研发量产（含 DJI Pocket 3 主控），核心团队来自大疆、海思、英伟达。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**「半年 20 亿、累计 30 亿、出货千万」三组数字同时成立**，说明这不是概念融资——千万颗出货意味着已在头部客户产品里量产导入。端侧 AI 芯片的竞争窗口正在从「能不能做」转向「能不能进旗舰机型」。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "影微的定位值得注意：不卖裸算力，卖「芯片+算法+软件」整套方案。对下游终端厂商，**这降低了自建 AI 团队的门槛**；对同行芯片公司，这是从卖元器件转向卖能力的降维竞争。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "高",
+          "confidence_note": "一手·硬氪独家，投资方与数据具名",
+          "publish_time": "2026-11-29",
+          "verify_note": "一手原文（36氪·硬氪独家，记者邱晓芬、编辑袁斯来；直链：https://36kr.com/p/4090559552748169）",
+          "entities": [
+            {
+              "name": "影微创新",
+              "type": "企业"
+            },
+            {
+              "name": "诚通深改",
+              "type": "机构"
+            },
+            {
+              "name": "大疆",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4090559552748169",
+            "raw_ref": "reports/raw/2026-11-29-1500.json#candidates[0]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-1500/07_36kr.com_679ac162.html",
+            "sha256": "5399e91397396739a93f774728c3af4fcbeb97cbe4c4b1081963573a9e50cb89",
+            "fetched_at": "2026-11-29T08:30:18.519Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法（3 条）",
+      "items": [
+        {
+          "title": "腾讯 WorkBuddy 日活破 1000 万，7 天毛收入年化超 5 亿美元",
+          "meta": "量子位·2026-11-29 14:48",
+          "urls": [
+            "https://www.qbitai.com/2026/11/513721.html"
+          ],
+          "summary": "11 月 18 日腾讯总裁刘炽平在三季度业绩会披露：WorkBuddy 最近 7 天毛收入按年化折算超 5 亿美元，是上线七年腾讯会议的两倍以上；单看三季度收入是二季度的 5 倍以上；同期腾讯云 MaaS 收入达上季度三倍以上。马化腾在财报开篇点名 WorkBuddy，列为腾讯云收入增长提速的驱动之一。用量侧：日活突破 1000 万，用户每天合计消耗超 100 万亿 token；按 token 消耗量计腾讯称其已是国内规模最大的 AI 应用。今年 6 月推出的企业版已落地 50 多个行业。从 3 月公测到当前位置用了八个多月。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**「100 万亿 token/天 + 5 亿美元年化」这组数字第一次让国内 AI 应用的商业闭环可量化**。对比 11-28 报过的「AI 办公没有提效」那篇的质疑，腾讯给出的是正面答案：企业愿意为「干活的 AI」付费，而非为「省时的叙事」付费。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "WorkBuddy 的路径值得抄：先在内部赛马跑通（汪晟杰团队通宵验证），再借企微入口分发（能读授权范围内消息、文档、会议），最后靠企业版打进 50+ 行业。**分发渠道比模型能力更能决定 AI 办公的胜负**。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "高",
+          "confidence_note": "一手·财报电话会披露口径",
+          "publish_time": "2026-11-29 14:48",
+          "verify_note": "一手原文（量子位，作者听雨；直链：https://www.qbitai.com/2026/11/513721.html）",
+          "entities": [
+            {
+              "name": "腾讯",
+              "type": "企业"
+            },
+            {
+              "name": "WorkBuddy",
+              "type": "产品"
+            },
+            {
+              "name": "刘炽平",
+              "type": "人物"
+            },
+            {
+              "name": "马化腾",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/11/513721.html",
+            "raw_ref": "reports/raw/2026-11-29-1500.json#candidates[19]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-1500/08_www.qbitai.com_50783689.html",
+            "sha256": "85e460ab64a3129c7c0cacb19d8368d6690ace75aa8644db7c717a3101d51277",
+            "fetched_at": "2026-11-29T08:30:18.934Z"
+          }
+        },
+        {
+          "title": "Anthropic 的 Project Panama：买数百万本纸书、拆脊裁页扫描后销毁",
+          "meta": "新智元·2026-11-29",
+          "urls": [
+            "https://m.sohu.com/a/1107915728_473283"
+          ],
+          "summary": "内部代号 Project Panama 的扫书计划 2024 年春季启动：拆掉书脊、裁开书页、逐页扫描成数字文件，原件随后销毁。2024 年 2 月 Anthropic 聘请 Tom Turvey（早年在 HarperCollins、Barnes & Noble 线上图书业务，后于 Google 主管新闻与出版全球合作、负责 Google 图书扫描项目的合作业务）任产品合作副总裁牵头购书；团队联系图书经销商和零售商批量采购（含大量二手书），整批花费数百万美元。细节随 Bartz v. Anthropic 案在 2025 年 6 月 23 日法院文件中曝光，含 E2 书籍仓库照片。Epoch AI 研究员 @scaling01 借这笔投入质疑 OpenAI 低估高质量人类数据，点名 OpenAI 研究员 Sébastien Bubeck（2024 年 10 月加入，此前任微软 AI 副总裁、Phi 系列核心推手）长期押注合成数据的做法。🏛 政策含义：破坏性扫描（拆书销毁原件）与版权诉讼叠加，使这条数据获取路径的法律与伦理成本极高。Bartz 案的判决会直接影响「训练数据可否来自购买后销毁的实体书」这一根本问题。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**「模型已能批量造数据，却仍花数百万美元买纸书并销毁原件」是对「合成数据够用」最有力的反证**。这批书的价值不在文字量，在人类几十年沉淀的推理链条与编辑质量。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [],
+          "confidence": "中",
+          "confidence_note": "B单源·法院文件与研究员发帖转述",
+          "publish_time": "2026-11-29",
+          "verify_note": "一手原文（新智元，搜狐同步；直链：https://m.sohu.com/a/1107915728_473283）",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Project Panama(项目)",
+              "type": null
+            },
+            {
+              "name": "Tom Turvey",
+              "type": "人物"
+            },
+            {
+              "name": "Epoch AI",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1107915728_473283",
+            "raw_ref": "reports/raw/2026-11-29-1500.json#candidates[32]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-1500/09_m.sohu.com_fb47df2d.html",
+            "sha256": "3f032c1740664010dfe50ffc054ffdc258813825fe46f08ea788d09c9d9a5133",
+            "fetched_at": "2026-11-29T08:30:19.028Z"
+          }
+        },
+        {
+          "title": "报告：前三季度国内城市 NOA 搭载量达 288.79 万辆，第三方供应商占比超五成",
+          "meta": "36氪·2026-11-29",
+          "urls": [
+            "https://36kr.com/p/4090519189420416"
+          ],
+          "summary": "36氪标题披露：前三季度国内城市 NOA 搭载量达 288.79 万辆，第三方供应商占比超五成。正文未能取得，报告发布方、统计口径与具体供应商份额待核。📌 待补：正文恢复可取得后补核统计口径与供应商名单。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "若「第三方占比超五成」属实，说明**智驾供应链的第三方化已经过半**——车企自研不再是主流选择。这与 11-29 09:00 场报过的小鹏「能力溢出」路径形成对照：头部自研、腰部分包。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "低",
+          "confidence_note": "标题级·正文反爬未取得，仅按标题事实收录",
+          "publish_time": "2026-11-29",
+          "verify_note": "未见独立来源（外查 11-29；正文桌面 UA 与手机 UA 均返反爬壳，改用桌面 UA+Referer 仍为壳；直链：https://36kr.com/p/4090519189420416）",
+          "entities": [
+            {
+              "name": "城市 NOA",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4090519189420416",
+            "raw_ref": "reports/raw/2026-11-29-1500.json#candidates[1]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-11-29-1500/10_36kr.com_a1f805ef.html",
+            "sha256": "d560a5319c2491ddf2919a5660830b495c3888f0f2742f3b451deef10f6cf3bc",
+            "fetched_at": "2026-11-29T08:30:19.256Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "世界模型进入毫秒级实时控制",
+      "text": "（SIG-20261129-1500-1，check 2026-12-20）：Fast-JEPA 10.88ms/96.50% 把延迟压到闭环门槛。盯：是否有团队在真机上验证 10ms 级规划、DynaGoal 是否被采纳为标准基准、LeCun 路线与 VLA 路线的融合进展。",
+      "sigId": "SIG-20261129-1500-1"
+    },
+    {
+      "lead": "异构数据「留在输入侧」的范式转变",
+      "text": "（SIG-20261129-1500-2，check 2027-01-05）：Any2Act 零微调 57.5% 击败 50 条真机微调基线。盯：是否被头部具身公司采用、五类示范中哪类最有效、跨本体迁移的实际部署成本。",
+      "sigId": "SIG-20261129-1500-2"
+    },
+    {
+      "lead": "AI 自主优化底层基础设施（RSI 的工程化入口）",
+      "text": "（SIG-20261129-1500-3，check 2026-12-25）：AscendGYM 获 Jack Clark 专题关注。盯：昇腾 Kernel 优化的实际性能收益、是否扩展到 CUDA/Triton、其他国产芯片是否跟进。",
+      "sigId": "SIG-20261129-1500-3"
+    },
+    {
+      "lead": "匿名评审制度的技术性失效",
+      "text": "（SIG-20261129-1500-4，check 2026-12-15）：Claude 猜出 55.4% ICML 审稿人身份。盯：ICML/NeurIPS 是否调整评审流程、是否出现审稿意见改写工具、出版方是否发布应对声明。",
+      "sigId": "SIG-20261129-1500-4"
+    }
+  ],
+  "sourceStatus": [
+    "- 窗口 2026-11-29 09:05 → 15:07，候选 89 条（B 46 / A 1 / C 12 / D 30），in_window 119",
+    "- 机器之心Pro（搜狐同步）5 条、量子位 4 条：原文直取成功",
+    "- 36氪：桌面 UA 反爬返回 25361B 验证页、手机 UA 返回 1432B 壳；影微创新一条经手机 UA 取到全文，NOA 报告一条三种方式均为壳，按标题级收录并标注",
+    "- 去重：诺因 KNOWIN-X1（11-28 15:00 已报）、Anthropic 否认投毒（4 个版本，11-29 09:00 已报）、OpenAI 反诉苹果（2 版本，已报）、Aschenbrenner 长信（2 版本，已报）",
+    "- 未收录：腾讯 Chatterfly（反爬无正文）、谷歌比利时数据中心（反爬无正文）、泛化观察稿 2 条、快讯拼盘 1 条、作者页噪声 2 条",
+    "- 外查通道：web_search 不可用"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-11-29-1500.json",
+    "evidence_file": "reports/raw/2026-11-29-1500.evidence.json",
+    "snapshot_dir": "archives/2026-11-29-1500/",
+    "raw_candidates": 89,
+    "matched": 10
+  }
+}
