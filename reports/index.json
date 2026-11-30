@@ -1,6 +1,31 @@
 {
-  "count": 184,
+  "count": 185,
   "reports": [
+    {
+      "id": "2026-11-30-1500",
+      "date": "2026-11-30",
+      "time": "15:00",
+      "title": "AI 情报 · 11-30 15:00 场",
+      "itemCount": 9,
+      "coverage": "2026-11-30 09:05 → 2026-11-30 15:07（Asia/Shanghai）",
+      "note": "本日已报条目（CIRG 密码学审查组、Axiom 广义黎曼猜想、Left to Solve、黄仁勋国会作证、ForceHarness、Manifold AI、韩国反作弊、奇点之争、影微创新等）不再重收",
+      "overview": [
+        "STEPQuant 把 Delta 规则循环状态压到名义 6-bit，SGLang 里状态压缩超 5 倍、总显存最高降 68.7%。",
+        "成立 4 个月的物原科技发布 TensorOrbit 物理世界模拟器，直接对标谷歌 Genie 4。",
+        "范式智能首次开源自研基座：Phai-A1 是 35B MoE 代码模型，单张消费级显卡可跑。",
+        "奇算光启累融近 10 亿元押注光计算，一年多迭代四代芯片。",
+        "minimind（两小时训 64M 模型）star 破 7.3 万，firecrawl 破 21 万。"
+      ],
+      "sectionCounts": {
+        "tech": 4,
+        "product": 3,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": 90,
+        "selected": 9
+      }
+    },
     {
       "id": "2026-11-30-0900",
       "date": "2026-11-30",
