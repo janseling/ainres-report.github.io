@@ -1,6 +1,32 @@
 {
-  "count": 183,
+  "count": 184,
   "reports": [
+    {
+      "id": "2026-11-30-0900",
+      "date": "2026-11-30",
+      "time": "09:00",
+      "title": "AI 情报 · 11-30 09:00 场",
+      "itemCount": 9,
+      "coverage": "2026-11-29 21:00 → 2026-11-30 09:05（Asia/Shanghai）",
+      "note": "本日已报条目（Anthropic 否认投毒、OpenAI 反诉苹果、Project Panama 拆书、Claude 猜匿名审稿人、Aschenbrenner 长信等）不再重收",
+      "overview": [
+        "21 位密码学泰斗紧急组建 CIRG 审查组，评估「重大密码分析突破」，声明尚未发布。",
+        "Axiom 九天后再破「广义黎曼猜想」，3874 个 Lean 文件开源，但尚无外部独立复现。",
+        "Left to Solve：18 岁法国大学生搭的平台，48 小时 AI 军团攻破 2400+ 道数学开放问题。",
+        "黄仁勋本周赴国会作证：周二闭门、周四公开听证。",
+        "马斯克对「我们已经进入奇点了吗」回复「Yes」，Anthropic 联创 Jack Clark 亦称「奇点已经开始了」。"
+      ],
+      "sectionCounts": {
+        "tech": 3,
+        "policy": 1,
+        "product": 2,
+        "industry": 3
+      },
+      "rawStats": {
+        "candidates": 148,
+        "selected": 9
+      }
+    },
     {
       "id": "2026-11-29-2100",
       "date": "2026-11-29",
