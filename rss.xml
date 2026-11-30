@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:40:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:24:14 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 11-30 15:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-11-30-1500.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-30-1500.html</guid>
+      <pubDate>Mon, 30 Nov 2026 07:00:00 GMT</pubDate>
+      <description>STEPQuant 把 Delta 规则循环状态压到名义 6-bit，SGLang 里状态压缩超 5 倍、总显存最高降 68.7%。</description>
+    </item>
     <item>
       <title>AI 情报 · 11-30 09:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-11-30-0900.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-24-0900.html</guid>
       <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
       <description>亚马逊 75 亿美元收购 Decart 的 AI 优化技术与团队，直接为 Trainium 芯片销售铺路——大厂买&quot;推理优化层&quot;而非模型，赛道信号明确。</description>
-    </item>
-    <item>
-      <title>AI 情报 · 11-23 21:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-11-23-2100.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-23-2100.html</guid>
-      <pubDate>Mon, 23 Nov 2026 13:00:00 GMT</pubDate>
-      <description>黎曼猜想获 Lean 与 Mathlib 社区联合声明确认「完全有信心」，Claude 协作证明通过独立检查器验证</description>
     </item>
   </channel>
 </rss>
