@@ -1,6 +1,31 @@
 {
-  "count": 188,
+  "count": 189,
   "reports": [
+    {
+      "id": "2026-12-01-2100",
+      "date": "2026-12-01",
+      "time": "21:00",
+      "title": "AI 情报 · 12-01 21:00 场",
+      "itemCount": 12,
+      "coverage": "2026-12-01 15:00 → 2026-12-01 21:05（Asia/Shanghai）",
+      "note": "本日 0900/1500 场已报条目（阶跃 Step 5、Anthropic 密码学论文、摩尔线程花港 GPU、宇树雄安公司）不再重收",
+      "overview": [
+        "DeepSeek 开源生产级昇腾推理代码，并公开单卡每小时 38 美元的收入账本，国产算力首次拿到可对标的经济性口径。",
+        "亚马逊上千智能体从零写 GPU 算子，包揽英伟达 SOL-ExecBench 三榜第一，平均比 PyTorch 基线快 4.4 倍。",
+        "百度开源文心 Unlimited SVG，把图像转成可编辑矢量代码，0.5B 规模逼近前沿模型视觉理解。",
+        "Valve 因「AI 生成内容洪水」取消 2027 年 2 月 Steam Next Fest。",
+        "印度政府领投 Soket AI 2700 万美元种子轮，主权 AI 从补贴算力升级为直接入股。"
+      ],
+      "sectionCounts": {
+        "product": 4,
+        "tech": 5,
+        "industry": 3
+      },
+      "rawStats": {
+        "candidates": 88,
+        "selected": 13
+      }
+    },
     {
       "id": "2026-12-01-1500",
       "date": "2026-12-01",

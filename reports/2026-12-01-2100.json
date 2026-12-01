@@ -1,0 +1,751 @@
+{
+  "id": "2026-12-01-2100",
+  "date": "2026-12-01",
+  "time": "21:00",
+  "title": "AI 情报 · 12-01 21:00 场",
+  "generatedAt": "2026-12-01T13:21:29.119Z",
+  "coverage": "2026-12-01 15:00 → 2026-12-01 21:05（Asia/Shanghai）",
+  "notes": [
+    "本日 0900/1500 场已报条目（阶跃 Step 5、Anthropic 密码学论文、摩尔线程花港 GPU、宇树雄安公司）不再重收"
+  ],
+  "itemCount": 12,
+  "rawStats": {
+    "candidates": 88,
+    "selected": 13
+  },
+  "overview": [
+    "DeepSeek 开源生产级昇腾推理代码，并公开单卡每小时 38 美元的收入账本，国产算力首次拿到可对标的经济性口径。",
+    "亚马逊上千智能体从零写 GPU 算子，包揽英伟达 SOL-ExecBench 三榜第一，平均比 PyTorch 基线快 4.4 倍。",
+    "百度开源文心 Unlimited SVG，把图像转成可编辑矢量代码，0.5B 规模逼近前沿模型视觉理解。",
+    "Valve 因「AI 生成内容洪水」取消 2027 年 2 月 Steam Next Fest。",
+    "印度政府领投 Soket AI 2700 万美元种子轮，主权 AI 从补贴算力升级为直接入股。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "DeepSeek 开源生产级昇腾推理代码，并公开单卡每小时 38 美元的收入账本",
+          "meta": "36氪·2026-12-01 20:38",
+          "urls": [
+            "https://36kr.com/p/4093652279902724"
+          ],
+          "summary": "开源组件覆盖 TileLang、计算库与分布式通信库，兼容英伟达与昇腾两套芯片，官方称单集群日吞吐 155 万亿 Token。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这是国产算力第一次由模型公司给出「单卡每小时赚多少」的口径，采购决策从此能按回本周期算，而非按峰值算力比参数。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "开源推理栈让中小团队绕开自建优化，直接拿生产级配置起服务；护城河从「会调推理」转向「有场景和数据」。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "兼容双芯片栈说明硬件抽象层做在了模型公司能控的那一层，迁移成本压到编译期。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布",
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源同报 财联社+凤凰+华尔街见闻",
+          "publish_time": "2026-12-01 20:38",
+          "verify_note": "外部检索（财联社/凤凰网科技/华尔街见闻 2026-12-01 同日多源同报，单卡输出 138 Tokens/s、首字时延 277ms、单卡每小时收入 38 美元；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "DeepSeek",
+              "type": "企业"
+            },
+            {
+              "name": "华为昇腾",
+              "type": "产品"
+            },
+            {
+              "name": "TileLang",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4093652279902724",
+            "raw_ref": "reports/raw/2026-12-01-2100.json#candidates[10]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-01-2100/01_36kr.com_925328ba.html",
+            "sha256": "e15f7ae8394aadbb1a15ba9303986a91dc3bdb8ca2e7d3b3c6bbae7c6baf3510",
+            "fetched_at": "2026-12-01T13:24:37.121Z"
+          }
+        },
+        {
+          "title": "AI rollup 公司 Aries Global 获 General Catalyst 5 亿美元非稀释融资",
+          "meta": "TechCrunch·2026-12-01 16:00",
+          "urls": [
+            "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst"
+          ],
+          "summary": "成立两年、已收购 10 余家 B2B 软件公司，此前标的 ARR 在 1500~2000 万美元区间，本轮后正洽谈 ARR 2.5 亿美元的大标的。资金来自 CVF，按被收购业务产生的收入分成偿还，不稀释股权。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "非稀释结构把「AI 提效」从估值故事变成现金流抵押，不依赖 IPO 窗口，是当下最抗周期的变现形态。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "对标 Bending Spoons 的「买入并长期持有」，退出方式从卖给 PE 变成自己经营，国内做 AI 改造传统 SaaS 的团队可直接抄这套结构。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·一手采访",
+          "publish_time": "2026-12-01 16:00",
+          "verify_note": "未见独立来源(外查 12-01)",
+          "entities": [
+            {
+              "name": "Aries Global",
+              "type": "企业"
+            },
+            {
+              "name": "General Catalyst",
+              "type": "机构"
+            },
+            {
+              "name": "Bending Spoons",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
+            "raw_ref": "reports/raw/2026-12-01-2100.json#candidates[71]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-01-2100/02_techcrunch.com_b23dde9f.html",
+            "sha256": "54269e56dfa607f741246259388349737bcea0b5dfa54eee23d84ed0e4d56b8a",
+            "fetched_at": "2026-12-01T13:24:39.960Z"
+          }
+        },
+        {
+          "title": "印度政府领投 Soket AI 2700 万美元种子轮，主权 AI 开始直接入股模型公司",
+          "meta": "TechCrunch·2026-12-01 16:30",
+          "urls": [
+            "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions"
+          ],
+          "summary": "2700 万美元中约 2100 万为政府以算力与存储资源形式投入（1760 万算力、180 万存储、160 万现金），600 万来自三家私人机构。政府支持中约 60% 按投资处理，将在下一轮估值 30% 折价转股。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "补贴算力是「给鱼」，折价转股是「要股」。AI 产业政策做成准主权基金，本地模型公司估值天然占优，外资 VC 定价权被削弱。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "20 人团队拿政府算力起 27M 轮，说明主权 AI 窗口期里国家背书比团队规模更管用。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易",
+            "政策监管"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·一手采访",
+          "publish_time": "2026-12-01 16:30",
+          "verify_note": "未见独立来源(外查 12-01)",
+          "entities": [
+            {
+              "name": "Soket AI",
+              "type": "企业"
+            },
+            {
+              "name": "IndiaAI Mission",
+              "type": "机构"
+            },
+            {
+              "name": "Bajaj Finserv",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
+            "raw_ref": "reports/raw/2026-12-01-2100.json#candidates[68]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-01-2100/03_techcrunch.com_7ed52d05.html",
+            "sha256": "b9ae5b35dd0a3ad976f1fa5df2dc1427179a6d88ed46ef7d232af1ee70789856",
+            "fetched_at": "2026-12-01T13:24:42.425Z"
+          }
+        },
+        {
+          "title": "英伟达推 Local AI 方案：RTX Spark 加开源 OpenShell，让 Agent 跑在本地设备上",
+          "meta": "NVIDIA 官方·2026-12-01 18:00",
+          "urls": [
+            "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
+          ],
+          "summary": "官方口径是：当 Agent 开始替用户执行操作，开源技术让用户自己决定跑哪个模型、在哪里跑、怎么跑，包括跑在本地硬件上，从而更可及、更便宜、更安全。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "英伟达在给本地推理补生态位——Agent 时代真正的增量在每台设备上的那颗芯片。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "本地 Agent 运行时一旦标准化，隐私敏感场景（医疗、法务、财务）的套壳产品会大量出现，且不必向云厂商分成。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": "2026-12-01 18:00",
+          "entities": [
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            },
+            {
+              "name": "RTX Spark",
+              "type": "产品"
+            },
+            {
+              "name": "OpenShell",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+            "raw_ref": "reports/raw/2026-12-01-2100.json#candidates[61]",
+            "source_id": "nvidia",
+            "source_name": "NVIDIA"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-01-2100/04_blogs.nvidia.com_1fe865b9.html",
+            "sha256": "190a1c457711163513d4d7255cbe1e5d8a2d6fe2891714c5088acc12c4242d7f",
+            "fetched_at": "2026-12-01T13:24:43.420Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "亚马逊 CompoundingKernel：上千智能体从零写 GPU 算子，包揽英伟达 SOL-ExecBench 三榜第一",
+          "meta": "机器之心Pro·2026-12-01 19:35",
+          "urls": [
+            "https://m.sohu.com/a/1108972030_129720"
+          ],
+          "summary": "截至 2026-11-11，该系统在 L1、L2 与 Quantization 三榜均列第一，同场对手含 Databricks、Cursor、百度百舸 LoongSage。209 道公开题平均比官方 PyTorch 基线快 4.40 倍，Quantization 榜 0.91 分意味着基线到理论光速之间约九成距离被抹平。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "输入只有 PyTorch 定义，无参考实现、无分数反馈，靠智能体自我迭代补工具链。若可复现，等于把最贵的「性能工程」工种变成流水线。"
+            },
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "算子优化长期被英伟达自家库与少数专家把持，自动化成熟后自研芯片的软件栈短板会被抹平，利好非英伟达阵营。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·论文自述",
+          "publish_time": "2026-12-01 19:35",
+          "event_time": "2026-11-11",
+          "event_time_inferred": false,
+          "verify_note": "未见独立来源(外查 12-01)",
+          "entities": [
+            {
+              "name": "Amazon",
+              "type": "企业"
+            },
+            {
+              "name": "CompoundingKernel",
+              "type": "产品"
+            },
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1108972030_129720",
+            "raw_ref": "reports/raw/2026-12-01-2100.json#candidates[37]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-01-2100/05_m.sohu.com_cd2e7a6d.html",
+            "sha256": "4fe4473127c10f7ba8ffc16b332bb94ea4d7d56878fbefbee210f028ba09fbe6",
+            "fetched_at": "2026-12-01T13:24:43.616Z"
+          }
+        },
+        {
+          "title": "百度开源文心 Unlimited SVG：0.5B 规模做到接近前沿模型的视觉理解，图像直出可编辑矢量代码",
+          "meta": "量子位·2026-12-01 17:25",
+          "urls": [
+            "https://www.qbitai.com/2026/12/514133.html"
+          ],
+          "summary": "开源数小时即进入 HuggingFace 全球模型趋势榜前十。做法是让模型用 SVG 代码描述画面而非回归像素，Token 量比传统视觉模型少一个数量级；输出的每个图形元素可单独选中修改。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "把视觉理解转成代码生成，用语言模型的强项解视觉任务，绕开了多模态的 Token 成本瓶颈，对端侧尤其友好。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "设计稿还原、老 Logo 重制、论文插图重绘都是现成需求；交付物是可编辑矢量而非图片，能直接进设计工作流，付费意愿高一档。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布",
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-01 17:25",
+          "verify_note": "未见独立来源(外查 12-01)",
+          "entities": [
+            {
+              "name": "百度",
+              "type": "企业"
+            },
+            {
+              "name": "文心 Unlimited SVG",
+              "type": "产品"
+            },
+            {
+              "name": "Hugging Face",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/514133.html",
+            "raw_ref": "reports/raw/2026-12-01-2100.json#candidates[64]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-01-2100/06_www.qbitai.com_1f023697.html",
+            "sha256": "7f7c3b01e67894915d8cde6c3eb5f1804dfd090a6797a24e1eed3a1f99670442",
+            "fetched_at": "2026-12-01T13:24:44.097Z"
+          }
+        },
+        {
+          "title": "小米 DriveFoundry 技术报告：把一次驾驶决策的损失拆成「没想到」与「选错了」两部分",
+          "meta": "量子位·2026-12-01 18:30",
+          "urls": [
+            "https://www.qbitai.com/2026/12/514239.html"
+          ],
+          "summary": "Xiaomi-Drive-o1 让感知、因果分析、动作规划、世界预测与价值评估五项任务共享同一套大模型骨干参数联合训练，各任务用自己的查询、适配器与输出头。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "把「候选生成」与「候选选择」的误差分开归因，是评测方法论上的实质进步，直接决定车上该多算一步还是重新规划。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "这种「误差可分解」的技术报告会成为供应商向车厂证明能力的新模板，数据标注与场景回灌的需求将被重新定义。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 量子位+新浪/alphaXiv 论文",
+          "publish_time": "2026-12-01 18:30",
+          "verify_note": "外部检索（新浪新闻 2026-12-01 10:49 同报同一篇解读；论文 DriveFoundry 见 alphaXiv；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "小米",
+              "type": "企业"
+            },
+            {
+              "name": "Xiaomi-Drive-o1",
+              "type": "产品"
+            },
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/514239.html",
+            "raw_ref": "reports/raw/2026-12-01-2100.json#candidates[50]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-01-2100/07_www.qbitai.com_304abe96.html",
+            "sha256": "6996e8fa7d68561ad49a9b102b4ecae7ee3168ea7c40c2ca46701e49f6e7eb1d",
+            "fetched_at": "2026-12-01T13:24:44.525Z"
+          }
+        },
+        {
+          "title": "Einsia AI 开源 InsightPro：把整个领域知识压进单 Agent 上下文，给 AI Scientist 补「读懂领域」这一环",
+          "meta": "机器之心Pro·2026-12-01 18:49",
+          "urls": [
+            "https://m.sohu.com/a/1108955311_129720"
+          ],
+          "summary": "背景是 Anthropic 数学家 Levent Alpöge 与 Claude 合作的黎曼猜想形式化证明：17.5 万个文件、约 1700 万行 Lean 代码，随后被压缩掉约 99.5% 才变得可读。InsightPro 要解决的是同一类问题——知识大到没人读得完，就等于没被理解。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "「领域知识压缩」正在成为独立技术层。AI Scientist 的瓶颈不是做实验而是选对问题，选错后做得再漂亮都是徒劳。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "垂直知识压缩库是可售卖资产，比通用检索更贴近付费场景（药企、律所、投研）。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-01 18:49",
+          "verify_note": "未见独立来源(外查 12-01)",
+          "entities": [
+            {
+              "name": "Einsia AI",
+              "type": "企业"
+            },
+            {
+              "name": "InsightPro",
+              "type": "产品"
+            },
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1108955311_129720",
+            "raw_ref": "reports/raw/2026-12-01-2100.json#candidates[47]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-01-2100/08_m.sohu.com_6b2c790f.html",
+            "sha256": "e64b255b077e275bf8ec4c93038222ac3f7f1d495f6402849c7914d7d5233dff",
+            "fetched_at": "2026-12-01T13:24:44.705Z"
+          }
+        },
+        {
+          "title": "国模认领匿名 HungerG：万亿参数以下 AA 榜全球第一，Token 用量砍 53%",
+          "meta": "36氪·2026-12-01 19:04",
+          "urls": [
+            "https://36kr.com/p/4093444399448840"
+          ],
+          "summary": "此前以匿名身份打榜的 HungerG 由国内团队认领，AA 指数超过 Claude Haiku 5.5，主打 Token 效率而非绝对参数规模。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "AA 榜竞争维度正从「智能分数」转向「每 token 智能」，直接决定推理成本与高频调用场景的归属。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "Token 用量降 53% 若经第三方复测成立，等价于推理成本对折，比多刷几分更有商业价值。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+上观新闻",
+          "publish_time": "2026-12-01 19:04",
+          "verify_note": "外部检索（上观新闻 2026-12-01 09:46 同报「Token 效率国模第一，万亿参数以下综合智能全球第一」；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "HungerG",
+              "type": "产品"
+            },
+            {
+              "name": "Artificial Analysis",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4093444399448840",
+            "raw_ref": "reports/raw/2026-12-01-2100.json#candidates[41]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-01-2100/09_36kr.com_66831b5f.html",
+            "sha256": "4234b82b9e803e4e5844c17bfab37b9200e60e5faaccf370233e9490f0a78da1",
+            "fetched_at": "2026-12-01T13:24:44.936Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "Valve 取消 2027 年 2 月 Steam Next Fest：AI 生成内容洪水淹没了 indie 展示窗口",
+          "meta": "The Verge·2026-12-01 19:48",
+          "urls": [
+            "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop"
+          ],
+          "summary": "The Verge 引 Valve 说法：参与游戏数量出现「实质性增长」，展示活动已无法承载。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "平台第一次用「取消活动」而非「加审核」应对 AI 内容过剩——分发的稀缺性正从「能不能上架」转向「能不能被看见」。"
+            },
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "Steam 此前披露用 AI 的新作占比破 30%，供给端通胀会让流量位定价权进一步集中。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "安全",
+            "其他"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 The Verge+Meteora Web",
+          "publish_time": "2026-12-01 19:48",
+          "verify_note": "外部检索（Meteora Web 2026-12-01 06:24 同报 Valve 取消 2027 年 2 月场次并公布原因；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Valve",
+              "type": "企业"
+            },
+            {
+              "name": "Steam Next Fest",
+              "type": "产品"
+            },
+            {
+              "name": "Steam",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+            "raw_ref": "reports/raw/2026-12-01-2100.json#candidates[32]",
+            "source_id": "theverge",
+            "source_name": "The Verge"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-01-2100/10_www.theverge.com_bd31e26a.html",
+            "sha256": "d81d4cb18ebe290294a0c9c542cb9b1061d95dc36b94eb39d0bf3f8b7e87e404",
+            "fetched_at": "2026-12-01T13:24:45.241Z"
+          }
+        },
+        {
+          "title": "英伟达发布 Model Risk Bench：联合微软与 Open Secure AI Alliance 给企业模型风险做量化评估",
+          "meta": "NVIDIA 官方·2026-12-01 18:00",
+          "urls": [
+            "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+          ],
+          "summary": "官方口径：该套件建立在与微软联合开展的风险管理与评测工作之上，并纳入更广泛生态的贡献，帮开发者和企业评估模型风险、检验缓解措施是否有效。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "模型风险评测正从「论文指标」变成「采购条款」，谁定义基准谁定义准入线。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "面向合规的模型评测服务会有一波需求，尤其是金融、医疗这类必须留痕的行业。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "产品发布",
+            "安全"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": "2026-12-01 18:00",
+          "entities": [
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            },
+            {
+              "name": "Model Risk Bench",
+              "type": "产品"
+            },
+            {
+              "name": "Microsoft",
+              "type": "企业"
+            },
+            {
+              "name": "Open Secure AI Alliance",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+            "raw_ref": "reports/raw/2026-12-01-2100.json#candidates[59]",
+            "source_id": "nvidia",
+            "source_name": "NVIDIA"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-01-2100/11_blogs.nvidia.com_4b2fcdb7.html",
+            "sha256": "d96bc2f8b53b2d23ab17af5d9c51c6db7590e7b62166b64fa5a6eb42f7f81e84",
+            "fetched_at": "2026-12-01T13:24:46.296Z"
+          }
+        },
+        {
+          "title": "DeepSeek 官网放出具身智能岗位，梁文锋开始布局物理 AI",
+          "meta": "36氪·2026-12-01 20:23",
+          "urls": [
+            "https://36kr.com/p/4093637672616452"
+          ],
+          "summary": "岗位方向涉及模型与本体的结合，规模被描述为「小规模」，尚属探路性质。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "纯模型公司增长曲线见顶后，具身是唯一还能讲十倍故事的赛道；DeepSeek 若真下场，国内具身公司的融资叙事会被整体重估。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "本体厂商缺脑子、模型公司缺身体，做「模型-本体」中间层的团队此刻议价空间最大。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "商业合作",
+            "人事变动"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·「被曝」措辞",
+          "publish_time": "2026-12-01 20:23",
+          "verify_note": "外部检索（凤凰网科技 2026-12-01 11:19「梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才」；TradingView 同日同报岗位涉及模型与本体；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "DeepSeek",
+              "type": "企业"
+            },
+            {
+              "name": "梁文锋",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4093637672616452",
+            "raw_ref": "reports/raw/2026-12-01-2100.json#candidates[15]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-01-2100/12_36kr.com_4ebfb089.html",
+            "sha256": "e7a4aea69dbd841d87e173bed937b75bb5c1e8ea7a1232473a26b77165cdb811",
+            "fetched_at": "2026-12-01T13:24:46.557Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "推理栈开源后的硬件中立化",
+      "text": "（SIG-20261201-2100-1，check 2026-12-15）：DeepSeek 同时兼容英伟达与昇腾的推理栈，是否被 vLLM/SGLang 等主流框架直接吸收；昇腾单卡 138 Tokens/s 是否有第三方复测；「单卡每小时 38 美元」口径是否成为行业报价基准",
+      "sigId": "SIG-20261201-2100-1"
+    },
+    {
+      "lead": "智能体自动写高性能算子是否可复现",
+      "text": "（SIG-20261201-2100-2，check 2026-12-20）：CompoundingKernel 论文是否放出代码与评测脚本；是否有第二团队在 SOL-ExecBench 上复现三榜第一；英伟达自家库（cuBLAS/CUTLASS）是否出现性能被追平的公开案例",
+      "sigId": "SIG-20261201-2100-2"
+    },
+    {
+      "lead": "平台用「取消活动」对抗 AI 内容通胀",
+      "text": "（SIG-20261201-2100-3，check 2026-12-18）：Steam Next Fest 是延期还是永久改规则；是否出现按「人工参与度」分层的新展示机制；其他平台（App Store、Product Hunt）是否跟进收紧 AI 内容配额",
+      "sigId": "SIG-20261201-2100-3"
+    },
+    {
+      "lead": "主权 AI 从补贴算力转向直接持股",
+      "text": "（SIG-20261201-2100-4，check 2026-12-22）：印度折价转股结构是否被复制到其他国家；Soket 下一轮估值与政府持股比例；国内地方引导基金是否出现同类「算力作价入股」条款",
+      "sigId": "SIG-20261201-2100-4"
+    }
+  ],
+  "sourceStatus": [
+    "- caict（中国信通院）DOWN：HTTP 412，WAF 拦截，下期观察是否自愈",
+    "- openai 官方 RSS DOWN：HTTP 403，需改走 render.js",
+    "- hn（Hacker News）DOWN：curl exit 35 连接被重置",
+    "- gh-trending DOWN：curl exit 28 超时",
+    "- arxiv DOWN：curl exit 28，1.43MB 仅收到 1.02MB",
+    "- 36kr 正文页反爬：/p/ 长文为 JS 壳且触发火山引擎安全检测，仅快讯页可直取"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-01-2100.json",
+    "evidence_file": "reports/raw/2026-12-01-2100.evidence.json",
+    "snapshot_dir": "archives/2026-12-01-2100/",
+    "raw_candidates": 88,
+    "matched": 12
+  }
+}
