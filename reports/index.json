@@ -1,6 +1,31 @@
 {
-  "count": 186,
+  "count": 187,
   "reports": [
+    {
+      "id": "2026-12-01-0900",
+      "date": "2026-12-01",
+      "time": "09:00",
+      "title": "AI 情报 · 12-01 09:00 场",
+      "itemCount": 10,
+      "coverage": "2026-11-30 21:05 → 2026-12-01 09:05（Asia/Shanghai）",
+      "note": "本日已报条目（出口管制 63 号公告、科技部伦理指引、智源 Innata-0、大晓 Mundo、元环智能、MCP 更新、STEPQuant、TensorOrbit 等）不再重收",
+      "overview": [
+        "Anthropic 主动把下一代模型预训练推迟至少六周，Amodei 发文呼吁立法给前沿模型装刹车。",
+        "OpenAI 同日呼应「放缓 AI」，但只有表态没有具体动作。",
+        "CIRG 声明落地：Anthropic 成果涉后量子密码学，远未危及现行 NIST 标准——周末的 RSA 恐慌被官方澄清。",
+        "英伟达收紧芯片管控：设合规/安全高管岗，非美 neocloud 客户必须用 Fleet Intelligence 追踪 GPU。",
+        "Amazon 推出 AI 原生 Quick Docs/Sheets/Slides，20 美元/用户/月起，正面对撞 Microsoft 与 Google。"
+      ],
+      "sectionCounts": {
+        "policy": 5,
+        "industry": 2,
+        "product": 3
+      },
+      "rawStats": {
+        "candidates": 80,
+        "selected": 10
+      }
+    },
     {
       "id": "2026-11-30-2100",
       "date": "2026-11-30",
