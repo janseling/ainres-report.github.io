@@ -1,6 +1,31 @@
 {
-  "count": 187,
+  "count": 188,
   "reports": [
+    {
+      "id": "2026-12-01-1500",
+      "date": "2026-12-01",
+      "time": "15:00",
+      "title": "AI 情报 · 12-01 15:00 场",
+      "itemCount": 12,
+      "coverage": "2026-12-01 09:00 → 2026-12-01 15:05（Asia/Shanghai）",
+      "note": "本日 09:00 场已报（Anthropic 推迟预训练、OpenAI 呼应、CIRG 声明、英伟达芯片管控、Amazon Quick、Steam AI 渗透率）不再重收；密码学论文以「后续」单列",
+      "overview": [
+        "阶跃星辰发布 Step 5：600B 总参、27B 激活、1M 上下文，AA 智能指数 40 分，主打能效比。",
+        "Anthropic 四篇密码学论文开源，385 个定理过 Lean 验证，攻击面是后量子格密码而非 RSA。",
+        "火山引擎 Seed TTS 3.0：80+ 情感标签、1000+ 音色、100 语种与 17 种方言。",
+        "OpenAI 200 亿美元融资遇阻，上市推迟至明年上半年。",
+        "加拿大出口管制系统遭 AI 协助攻击下线四天；韩国为防作弊增购 1.2 万部金属探测器。"
+      ],
+      "sectionCounts": {
+        "product": 5,
+        "tech": 3,
+        "industry": 4
+      },
+      "rawStats": {
+        "candidates": 756,
+        "selected": 12
+      }
+    },
     {
       "id": "2026-12-01-0900",
       "date": "2026-12-01",
