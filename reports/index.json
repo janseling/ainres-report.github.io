@@ -1,6 +1,31 @@
 {
-  "count": 191,
+  "count": 192,
   "reports": [
+    {
+      "id": "2026-12-02-2100",
+      "date": "2026-12-02",
+      "time": "21:00",
+      "title": "AI 情报 · 12-02 21:00 场",
+      "itemCount": 10,
+      "coverage": "2026-12-02 15:05 → 2026-12-02 21:05（Asia/Shanghai）",
+      "note": "本日已报条目（Anthropic 推迟训练、OpenAI 呼应放缓、CIRG 声明、英伟达芯片管控、技嘉转口、谷歌撤回训练政策、Nuvacore、Amazon Quick 办公套件、AI 游戏渗透率等）不再重收",
+      "overview": [
+        "OpenAI 86 页论文：AI 首次自建数学理论，给张量「定价」，跳出人类既有数学「凸包」。",
+        "可灵开源 VibeVideoAgent，让编码智能体「看见」自己渲染的视频并自我修复。",
+        "阶跃 Step 5：综合智能指数 29→40，输出 Token 反降 38%、API 成本降 36%。",
+        "Amazon 发布开放权重推理模型 Ergo，芯片协同，Turbo 每秒输出 2200 token。",
+        "阿里祭出 QBot：一键拉起整支 AI 团队，一群 AI 自主接力干活。"
+      ],
+      "sectionCounts": {
+        "tech": 3,
+        "product": 3,
+        "industry": 4
+      },
+      "rawStats": {
+        "candidates": 108,
+        "selected": 10
+      }
+    },
     {
       "id": "2026-12-02-1500",
       "date": "2026-12-02",
