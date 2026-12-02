@@ -1,6 +1,31 @@
 {
-  "count": 190,
+  "count": 191,
   "reports": [
+    {
+      "id": "2026-12-02-1500",
+      "date": "2026-12-02",
+      "time": "15:00",
+      "title": "AI 情报 · 12-02 15:00 场",
+      "itemCount": 10,
+      "coverage": "2026-12-02 09:00 → 15:05（Asia/Shanghai）",
+      "note": "本日第二场，已去重 09:00 场（Ergo/Nemotron 4/GTC Rubin+Cerebras/可灵杜比视界/Anthropic 密码学论文/CellGemma/DR Tulu 2/智能体作弊测试/BAAJA/Google 训练授权/黄仁勋听证/Character.AI/中国产业规模）",
+      "overview": [
+        "OpenAI 拟自建定制芯片数据中心，已与软银旗下 SB Energy 洽谈部署——从「租卡」转向「自持算力」的垂直整合信号。",
+        "DeepSeek 开源生产级昇腾推理框架 DeepInfer，国产算力从「能训」跨到「能高效交付」。",
+        "OpenAI 发布 GPT-6.2 Cyber 网安专用模型，配套 2500 万补贴推中小企业上机。",
+        "阿里、美团入股星辰技术，资本押注先进封装——AI 硬件供应链国产替代加速。",
+        "OmAI联汇完成新一轮数亿元融资，端侧「物理 AI 基础模型」成资本新宠。"
+      ],
+      "sectionCounts": {
+        "product": 5,
+        "tech": 3,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": 102,
+        "selected": 10
+      }
+    },
     {
       "id": "2026-12-02-0900",
       "date": "2026-12-02",

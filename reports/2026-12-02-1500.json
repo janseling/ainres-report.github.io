@@ -1,0 +1,571 @@
+{
+  "id": "2026-12-02-1500",
+  "date": "2026-12-02",
+  "time": "15:00",
+  "title": "AI 情报 · 12-02 15:00 场",
+  "generatedAt": "2026-12-02T07:23:33.415Z",
+  "coverage": "2026-12-02 09:00 → 15:05（Asia/Shanghai）",
+  "notes": [
+    "本日第二场，已去重 09:00 场（Ergo/Nemotron 4/GTC Rubin+Cerebras/可灵杜比视界/Anthropic 密码学论文/CellGemma/DR Tulu 2/智能体作弊测试/BAAJA/Google 训练授权/黄仁勋听证/Character.AI/中国产业规模）"
+  ],
+  "itemCount": 10,
+  "rawStats": {
+    "candidates": 102,
+    "selected": 10
+  },
+  "overview": [
+    "OpenAI 拟自建定制芯片数据中心，已与软银旗下 SB Energy 洽谈部署——从「租卡」转向「自持算力」的垂直整合信号。",
+    "DeepSeek 开源生产级昇腾推理框架 DeepInfer，国产算力从「能训」跨到「能高效交付」。",
+    "OpenAI 发布 GPT-6.2 Cyber 网安专用模型，配套 2500 万补贴推中小企业上机。",
+    "阿里、美团入股星辰技术，资本押注先进封装——AI 硬件供应链国产替代加速。",
+    "OmAI联汇完成新一轮数亿元融资，端侧「物理 AI 基础模型」成资本新宠。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "OpenAI 拟自建定制芯片数据中心，已与软银旗下 SB Energy 洽谈",
+          "meta": "36氪·2026-12-02 14:23",
+          "urls": [
+            "https://36kr.com/p/4094699204526851"
+          ],
+          "summary": "OpenAI 计划打造面向自有工作负载的定制芯片数据中心，并已与软银旗下数据中心运营商 SB Energy 开始洽谈部署，意味着这家模型厂从「最大云客户」往「算力自持方」走。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这是 OpenAI 对「租卡越来越贵」的正面回应——当推理成本成为护城河，把数据中心与定制芯片攥在手里，等于把云厂商从「房东」变成「二房东」，议价权与毛利结构都会变。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布",
+            "融资交易"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+富途+Investing，UTC→+08",
+          "publish_time": "2026-12-02 14:23",
+          "verify_note": "外部检索（富途牛牛 2026-12-02 04:59 与英为财情 Investing.com 2026-12-02 01:29 同报「OpenAI 洽谈在 SB Energy 数据中心部署定制芯片」；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "SoftBank",
+              "type": "企业"
+            },
+            {
+              "name": "SB Energy",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4094699204526851",
+            "raw_ref": "reports/raw/2026-12-02-1500.json#candidates[13]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-1500/01_36kr.com_5ede148a.html",
+            "sha256": "185a61dacc48a72e79ebf18e5f44018c8d60f45ffdaf31b019b95524137b63b7",
+            "fetched_at": "2026-12-02T07:09:16.119Z"
+          }
+        },
+        {
+          "title": "DeepSeek 开源生产级昇腾推理框架 DeepInfer，主打低延迟与经济性",
+          "meta": "36氪·2026-12-02 11:36",
+          "urls": [
+            "https://36kr.com/p/4094509067900544"
+          ],
+          "summary": "DeepSeek 开源了面向昇腾芯片的生产级推理框架，主打把延迟与单卡产出做到第一梯队，第一财经另披露其「一张卡每小时收入 38 美元」的账本口径。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "昇腾从「能跑 DeepSeek」到「高效交付」，国产算力叙事从训练侧跨到推理侧——推理优化层开源，等于把英伟达卖铲子的溢价空间往国产链上切。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布",
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "三源佐证 36氪+观察者网+OSCHINA+财新，UTC→+08",
+          "publish_time": "2026-12-02 11:36",
+          "verify_note": "外部检索（观察者网 2026-12-01 14:53 报道「DeepSeek 开源生产级昇腾推理代码，国产算力换挡提速」，OSCHINA 2026-12-02 03:08 与财新「每卡每小时收入 118 元」同报；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "DeepSeek",
+              "type": "企业"
+            },
+            {
+              "name": "华为",
+              "type": "企业"
+            },
+            {
+              "name": "昇腾",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4094509067900544",
+            "raw_ref": "reports/raw/2026-12-02-1500.json#candidates[46]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-1500/02_36kr.com_e025096e.html",
+            "sha256": "acb44f3d09730c63780c7f21a1dc74583d80975f698b91fdd5d8e19f54cf63b0",
+            "fetched_at": "2026-12-02T07:09:16.357Z"
+          }
+        },
+        {
+          "title": "OpenAI 发布 GPT-6.2 Cyber 网安专用模型，配套 2500 万补贴",
+          "meta": "36氪·2026-12-02 11:13",
+          "urls": [
+            "https://36kr.com/p/4094426618839554"
+          ],
+          "summary": "OpenAI 推出面向网络安全场景的专用模型 GPT-6.2 Cyber，并附 2500 万补贴鼓励中小企业/机构接入，把「AI 打攻防」做成带补贴的获客入口。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "网安是 AI 落地最快、付费意愿最强的垂直之一；用补贴换场景、用场景换数据，是 OpenAI 典型的「以补贴开路、以数据闭环」打法。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "对做安全运营的团队，这相当于给了一套「会主动找漏洞」的初级分析员——先用起来，再决定要不要为高级能力付费。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布",
+            "商业合作"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·新浪为11月rumor存量",
+          "publish_time": "2026-12-02 11:13",
+          "event_time": "2026-11-05",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（仅见新浪财经/TradingView 11 月初 rumor 存量稿，无本场同报独立源；未见独立来源(外查 12-02)）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "GPT-6.2",
+              "type": "产品"
+            },
+            {
+              "name": "Cyber",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4094426618839554",
+            "raw_ref": "reports/raw/2026-12-02-1500.json#candidates[52]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-1500/03_36kr.com_1b9ddacd.html",
+            "sha256": "7800337e1d5a960c9d10d693f627ad818b0e3da8bf8c23cd024e50a9b3567ea3",
+            "fetched_at": "2026-12-02T07:09:16.547Z"
+          }
+        },
+        {
+          "title": "阿里、美团入股星辰技术，资本押注先进封装",
+          "meta": "36氪·2026-12-02 14:19",
+          "urls": [
+            "https://36kr.com/p/4094673821876743"
+          ],
+          "summary": "阿里、美团等入股星辰技术，一家集成电路封装研发商获得产业资本加注，指向 AI 芯片供应链上游的封装环节。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "先进封装（HBM/chiplet 等）正成为算力卡的隐性瓶颈与卡位战，互联网大厂下场入股，说明他们不只买卡、也在锁定卡背后的封装产能。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·财务转载单源",
+          "publish_time": "2026-12-02 14:19",
+          "verify_note": "外部检索（仅见 caiwennews 一条财务转载，无一手独立源；未见独立来源(外查 12-02)）",
+          "entities": [
+            {
+              "name": "阿里巴巴",
+              "type": "企业"
+            },
+            {
+              "name": "美团",
+              "type": "企业"
+            },
+            {
+              "name": "星辰技术",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4094673821876743",
+            "raw_ref": "reports/raw/2026-12-02-1500.json#candidates[15]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-1500/04_36kr.com_174788d2.html",
+            "sha256": "919542b18f850094152645d9c229b435621338ff2513a5f0ea79dd4dc35869bc",
+            "fetched_at": "2026-12-02T07:09:16.763Z"
+          }
+        },
+        {
+          "title": "OmAI联汇完成新一轮数亿元融资，加码端侧物理 AI 基础模型",
+          "meta": "36氪·2026-12-02 10:59",
+          "urls": [
+            "https://36kr.com/p/4094495457395457"
+          ],
+          "summary": "具身智能公司 OmAI联汇宣布再获资本青睐、完成新一轮融资，继续投入底层物理 AI 基础模型的创新与生态建设，方向是「端侧原生」的物理世界感知。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "资本从「云端大模型」转向「端侧物理 AI」，反映大家意识到——真正要嵌进设备、机器人、物理世界的智能，得在端侧把模型做小做强，这是新的一级市场赛道。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-02 10:59",
+          "verify_note": "外部检索（仅见新浪财经 2026-07-09 存量背景稿，非本场同报；未见独立来源(外查 12-02)）",
+          "entities": [
+            {
+              "name": "OmAI联汇",
+              "type": "企业"
+            },
+            {
+              "name": "OmAI",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4094495457395457",
+            "raw_ref": "reports/raw/2026-12-02-1500.json#candidates[55]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-1500/05_36kr.com_a32c4e32.html",
+            "sha256": "87425bc86e435ef57a84f111b94578bf1a51ef512909530c64d2479036bda9db",
+            "fetched_at": "2026-12-02T07:09:17.000Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "NVIDIA GTC 华盛顿：Rev Lebaredian 谈「美国工厂复兴」人机协同",
+          "meta": "NVIDIA 官方·2026-12-02 09:19",
+          "urls": [
+            "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian"
+          ],
+          "summary": "NVIDIA GTC 华盛顿站上，计算部门 SVP Rev Lebaredian 把「美国制造业复兴」与「人机协同生产」绑定，指向 AI 与机器人重塑实体制造的叙事。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "把 AI 叙事从数据中心拉回工厂，是英伟达给资本市场讲的「AI 落地实体」故事——软硬一体、人机协同，对应的是机器人/制造资本开支的第二增长曲线。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": "2026-12-02 09:19",
+          "original_title": "America's Factory Comeback Pairs Humans With Machines",
+          "entities": [
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            },
+            {
+              "name": "Rev Lebaredian",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+            "raw_ref": "reports/raw/2026-12-02-1500.json#candidates[77]",
+            "source_id": "nvidia",
+            "source_name": "NVIDIA"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-1500/06_blogs.nvidia.com_c0c7287e.html",
+            "sha256": "fcc9e9b451da3e3885ef35f92ffada5eb99f17b0eb67b08c929875ae2d41e16c",
+            "fetched_at": "2026-12-02T07:09:21.002Z"
+          }
+        },
+        {
+          "title": "OpenAI 86 页论文再引热议：AI 首次跳出人类数学「凸包」",
+          "meta": "36氪·2026-12-02 11:36",
+          "urls": [
+            "https://36kr.com/p/4094426831880965"
+          ],
+          "summary": "36氪跟进 OpenAI 未发布模型的 86 页论文，称其产出了突破人类已有认知边界的全新数学理论，学界对「AI 跳出人类凸包」的真实性仍存争议。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "这类「未发模型出原创数学」的说法每隔一阵就刷屏，真正值得盯的不是单次耸动，而是是否有可复现的 Lean/arXiv 定稿落地——目前仍是传言级。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·学界未独立复现",
+          "publish_time": "2026-12-02 11:36",
+          "event_time": "2026-12-02",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（「86 页凸包」新说法未见独立学术源或复现；未见独立来源(外查 12-02)）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "GPT-6",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4094426831880965",
+            "raw_ref": "reports/raw/2026-12-02-1500.json#candidates[45]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-1500/07_36kr.com_07b26ca4.html",
+            "sha256": "b0fe9267f3506e77730643997f71d380f15ae347db05b478dd14366001b159a5",
+            "fetched_at": "2026-12-02T07:09:21.209Z"
+          }
+        },
+        {
+          "title": "DeepSeek 梁文锋把目光投向机器人：AGI 野心不止于大模型",
+          "meta": "36氪·2026-12-02 12:47",
+          "urls": [
+            "https://36kr.com/p/4094330069910276"
+          ],
+          "summary": "36氪评论称梁文锋已开始把更多注意力投向机器人，DeepSeek 的 AGI 路线从「大模型」往「具身/机器人」延展。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这是解读 DeepSeek 下一步资金与人才去向的线索——如果推理框架开源只是铺垫，真正的下注可能在具身智能，与「卖铲子」叙事形成对照。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展",
+            "人事变动"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·评论稿",
+          "publish_time": "2026-12-02 12:47",
+          "verify_note": "外部检索（澎湃 2026-11-06 存量背景稿，非本场同报；未见独立来源(外查 12-02)）",
+          "entities": [
+            {
+              "name": "梁文锋",
+              "type": "人物"
+            },
+            {
+              "name": "DeepSeek",
+              "type": "企业"
+            },
+            {
+              "name": "幻方",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4094330069910276",
+            "raw_ref": "reports/raw/2026-12-02-1500.json#candidates[33]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-1500/08_36kr.com_09ca9a30.html",
+            "sha256": "7bb47ff61a248a3c0d0d797701922582e283cb4f092ecf9f7de9ae3481e5bb23",
+            "fetched_at": "2026-12-02T07:09:21.435Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "Claude 登上 Apple Watch，小扎的 AI 电子宠物刚开卖就尴尬了",
+          "meta": "36氪·2026-12-02 11:33",
+          "urls": [
+            "https://36kr.com/p/4094510422278664"
+          ],
+          "summary": "报道称 Claude 已可上 Apple Watch，语音交互落到腕上设备；同期 Meta 的 AI 电子宠物（Moltbot 类）刚开卖就遇冷，形成消费级 AI 硬件的冷热对照。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "AI 落到腕上设备是把「随时可用」从手机抢到手腕，门槛低但黏性看场景；Meta 电子宠物的遇冷则提醒——消费级 AI 硬件光有「陪伴」叙事，留存才是真问题。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·消费级集成",
+          "publish_time": "2026-12-02 11:33",
+          "verify_note": "外部检索（仅第三方应用导航站 Meteora Web 提及，未见 Anthropic 官方独立佐证；未见独立来源(外查 12-02)）",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            },
+            {
+              "name": "Apple",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4094510422278664",
+            "raw_ref": "reports/raw/2026-12-02-1500.json#candidates[48]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-1500/09_36kr.com_2df7aae2.html",
+            "sha256": "c1b642927a96351b7ed6f165ddd9d3a3ba34b86e5236d38162a89f647a46fbf3",
+            "fetched_at": "2026-12-02T07:09:21.703Z"
+          }
+        },
+        {
+          "title": "千问办公上线「创意」功能，通义把能力嵌进日常办公",
+          "meta": "36氪·2026-12-02 13:39",
+          "urls": [
+            "https://36kr.com/p/4094655727174403"
+          ],
+          "summary": "千问办公新增「创意」功能，把通义的能力往日常办公流程里再嵌一层，强化「AI 员工」在工作台的存在感。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "办公是 LLM 变现最直接的落地面，功能越嵌越深、越「无感化」，付费转化越顺；但也意味着办公软件本身的 AI 竞争会进一步内卷。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-02 13:39",
+          "verify_note": "外部检索（DoNews 2026-11-16 为旧闻，「千问办公创意功能」无独立同报源；未见独立来源(外查 12-02)）",
+          "entities": [
+            {
+              "name": "阿里巴巴",
+              "type": "企业"
+            },
+            {
+              "name": "通义千问",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4094655727174403",
+            "raw_ref": "reports/raw/2026-12-02-1500.json#candidates[25]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-1500/10_36kr.com_6a7a672b.html",
+            "sha256": "6e22997f75d46858f2989f51240a6737adcb4429491dd706cb6e4b51bcfeb342",
+            "fetched_at": "2026-12-02T07:09:21.929Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "模型厂从「租云」走向「自持算力」的垂直整合",
+      "text": "（SIG-20261202-1500-1，check 2026-12-16）：OpenAI 洽谈自建定制芯片数据中心 + DeepSeek 开源昇腾推理框架，双双指向「把算力供应链攥在自己手里」；盯其他前沿模型厂（Anthropic/Google/字节）是否跟进自建或深度锁定定制芯片与数据中心。",
+      "sigId": "SIG-20261202-1500-1"
+    },
+    {
+      "lead": "资本从云端大模型转向端侧物理 AI / 先进封装",
+      "text": "（SIG-20261202-1500-2，check 2026-12-16）：OmAI联汇端侧物理 AI 融资 + 阿里美团入股封装商星辰技术，资本在「把智能嵌进设备」和「锁定芯片制造上游」两端同时下注；盯后续同类融资与先进封装产能交易。",
+      "sigId": "SIG-20261202-1500-2"
+    },
+    {
+      "lead": "大厂买「推理优化层」",
+      "text": "本期 DeepSeek 开源 DeepInfer 昇腾推理框架，是推理优化层国产化的实质推进（开源而非 M&A），云厂商/卡厂商跟进收购或自建动作仍未见，check 顺延至 2026-12-08。",
+      "sigId": "SIG-20261124-0900-1"
+    },
+    {
+      "lead": "AI 基建治理与政治捆绑",
+      "text": "本期无对华芯片出口管制新规、无参院听证新结论、无加州 AG 立案，无实质进展，check 顺延至 2026-12-08。",
+      "sigId": "SIG-20261124-0900-3"
+    }
+  ],
+  "sourceStatus": [
+    "- geekpark：FALLBACK（curl 超时 25s，解析 0 条）",
+    "- hn：FALLBACK（hnrss 连接被重置，本轮 0 条）",
+    "- openai：DOWN（RSS HTTP 403）",
+    "- gh-trending：DOWN（curl 超时 25s，连续失败）",
+    "- techcrunch / theverge / ars：本轮窗口 0 候选（抓取正常但无新增）",
+    "- 其余源正常。sohu 三镜像解析损失各 3~4 条属常态。"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-02-1500.json",
+    "evidence_file": "reports/raw/2026-12-02-1500.evidence.json",
+    "snapshot_dir": "archives/2026-12-02-1500/",
+    "raw_candidates": 83,
+    "matched": 10
+  }
+}
