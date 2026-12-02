@@ -1,0 +1,731 @@
+{
+  "id": "2026-12-02-0900",
+  "date": "2026-12-02",
+  "time": "09:00",
+  "title": "AI 情报 · 12-02 09:00 场",
+  "generatedAt": "2026-12-02T01:18:25.347Z",
+  "coverage": "2026-12-01 21:00 → 2026-12-02 09:05（Asia/Shanghai）",
+  "notes": [
+    "本日首场，无同日去重"
+  ],
+  "itemCount": 14,
+  "rawStats": {
+    "candidates": 149,
+    "selected": 14
+  },
+  "overview": [
+    "亚马逊在 re:Invent 放出首个自研开放权重模型 Ergo，主打「企业提示词不外流」，并同步发新芯片。",
+    "英伟达与 Cerebras 结盟提速智能体推理，Cerebras 股价当日大涨 17%。",
+    "Anthropic 连发 4 篇密码学论文：未发布模型找到后量子加密的理论攻击路径，但称现有加密仍安全。",
+    "美国国会通过 BAAJA 基建法案，为数据中心电力项目开快速审批通道。",
+    "Google 允许用户单独关闭「AI 训练」而不必删除搜索历史，训练授权与数据留存首次拆成两项。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "亚马逊发布首个自研开放权重模型 Ergo，主打企业数据不外流",
+          "meta": "TechCrunch·2026-12-02 01:45",
+          "urls": [
+            "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+          ],
+          "summary": "AWS 首个自研开放权重模型，定位明确：让企业把提示词与数据留在自己环境，不必交给闭源模型厂商。同场还发布了更快的新芯片。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "开放权重不再只是中国厂商的差异化，美国云厂商开始用它锁企业客户——卖点是「数据主权」而非「模型最强」，这是把算力生意延伸成数据生意的切口。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "私有化部署的中间层（评测/微调/网关）会先受益；做企业 AI 交付的团队可直接把 Ergo 纳入选型清单作议价筹码。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 TC+WIRED，UTC→+08",
+          "publish_time": "2026-12-02 01:45",
+          "verify_note": "外部检索（WIRED 2026-12-01 同步报道称其为「迄今最强开放权重模型」; https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/）",
+          "entities": [
+            {
+              "name": "Amazon",
+              "type": "企业"
+            },
+            {
+              "name": "Ergo",
+              "type": "产品"
+            },
+            {
+              "name": "AWS",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+            "raw_ref": "reports/raw/2026-12-02-0900.json#candidates[92]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-0900/01_techcrunch.com_6065a881.html",
+            "sha256": "a5b41ef88646eca47c9ee8e1afb53e8f1d3d16938180b33020d6f23e3ad0a52a",
+            "fetched_at": "2026-12-02T01:19:16.506Z"
+          }
+        },
+        {
+          "title": "NVIDIA Vera Rubin 在 AWS 上正式可用，P7 UltraServer 落地",
+          "meta": "NVIDIA 官方·2026-12-02 02:00",
+          "urls": [
+            "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai"
+          ],
+          "summary": "EC2 P7 UltraServer 与 Vera Rubin NVL72 机型转为通用可用，官方口径指向模型训练、推理与智能体/物理 AI 三类负载。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "新一代机架从发布到云上 GA 的间隔被压缩，云厂商的资本开支会更快转化成可售算力；对租卡团队意味着「最新一代」溢价窗口变短。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": "2026-12-02 02:00",
+          "entities": [
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            },
+            {
+              "name": "Amazon",
+              "type": "企业"
+            },
+            {
+              "name": "Vera Rubin",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+            "raw_ref": "reports/raw/2026-12-02-0900.json#candidates[88]",
+            "source_id": "nvidia",
+            "source_name": "NVIDIA"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-0900/02_blogs.nvidia.com_ebd0cfe6.html",
+            "sha256": "7aaa2cc509e7abade8bea99b28c755c68ac225afbeda54515e8349328e21c230",
+            "fetched_at": "2026-12-02T01:19:17.443Z"
+          }
+        },
+        {
+          "title": "英伟达与 Cerebras 合作，专攻智能体推理加速",
+          "meta": "36氪·2026-12-02 08:32",
+          "urls": [
+            "https://36kr.com/p/4094337673085698"
+          ],
+          "summary": "两家把合作点放在「智能体推理」而非训练，Cerebras 当日股价大涨。此前市场普遍把两家视为路线竞争对手。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "推理侧的胜负手从「单卡多快」转向「多轮工具调用的总时延」，这正是智能体落地的成本瓶颈；结盟说明英伟达愿意为生态位让出部分推理份额。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "商业合作"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 官方新闻稿+CNBC，UTC→+08",
+          "publish_time": "2026-12-02 08:32",
+          "verify_note": "外部检索（Cerebras 官方新闻稿与 CNBC 2026-12-01 市场稿同报，后者称其股价涨 17%; https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html）",
+          "entities": [
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            },
+            {
+              "name": "Cerebras",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4094337673085698",
+            "raw_ref": "reports/raw/2026-12-02-0900.json#candidates[14]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-0900/03_36kr.com_92e40062.html",
+            "sha256": "7e0fd549572da7f43958a3d9f3275ee8aaf84653663ca26c0b782119f8b7446d",
+            "fetched_at": "2026-12-02T01:19:17.657Z"
+          }
+        },
+        {
+          "title": "可灵 AI 首次把杜比视界引入 AI 视频生成",
+          "meta": "36氪·2026-12-02 08:27",
+          "urls": [
+            "https://36kr.com/p/4094349732872706"
+          ],
+          "summary": "Kling 4.0 支持 4K 10-bit HDR，成为首个接入杜比视界的 AI 视频生成平台。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "画质规格对齐广播标准，是 AI 视频从「社交素材」进入「广告/影视交付」的准入门槛；能对接 HDR 交付链的后期团队会先拿到订单。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+AWN，UTC→+08",
+          "publish_time": "2026-12-02 08:27",
+          "verify_note": "外部检索（Animation World Network 2026-12-01 报道 Kling 4.0 输出 4K 10-bit HDR; https://www.awn.com/news/kling-40-ai-video-model-now-outputs-4k-10-bit-hdr）",
+          "entities": [
+            {
+              "name": "快手",
+              "type": "企业"
+            },
+            {
+              "name": "可灵",
+              "type": "产品"
+            },
+            {
+              "name": "杜比",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4094349732872706",
+            "raw_ref": "reports/raw/2026-12-02-0900.json#candidates[18]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-0900/04_36kr.com_9427fe41.html",
+            "sha256": "cf5d22f663703a1df713b42a8839afe77f86a815865eec1c9c1d740c26ff2724",
+            "fetched_at": "2026-12-02T01:19:17.916Z"
+          }
+        },
+        {
+          "title": "黄仁勋缺席 GTC，英伟达仍放开源大招：Nemotron 更新主攻 Coding 与 Agent",
+          "meta": "量子位·2026-12-02 08:05",
+          "urls": [
+            "https://www.qbitai.com/2026/12/514331.html"
+          ],
+          "summary": "旗舰开源模型更新，主打编程与智能体场景；官方另称明年把 72 颗 Rubin 送入太空。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "CEO 深陷听证风波时产品节奏不变，说明开源模型已是英伟达的「生态护城河」而非可选项——用开放权重换开发者留在 CUDA 体系内。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布",
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 量子位+CNBC，UTC→+08",
+          "publish_time": "2026-12-02 08:05",
+          "verify_note": "外部检索（CNBC 2026-12-01 报道 Nemotron 4 发布; https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html）",
+          "entities": [
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            },
+            {
+              "name": "Nemotron",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/514331.html",
+            "raw_ref": "reports/raw/2026-12-02-0900.json#candidates[25]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-0900/05_www.qbitai.com_c6b238ff.html",
+            "sha256": "4badbdd1d1433a8675c1e042158f741a6c30d2d567661d23c46b3e5163be7572",
+            "fetched_at": "2026-12-02T01:19:18.420Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "Anthropic 连发 4 篇密码学论文：未发布模型找到后量子加密的理论攻击路径",
+          "meta": "36氪·2026-12-01 21:08",
+          "urls": [
+            "https://36kr.com/p/4093106815222275"
+          ],
+          "summary": "论文称在经典计算机上找到了针对部分后量子方案的理论攻击，同时明确现有加密体系仍安全，暂无实际可利用漏洞。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "外部媒体普遍降温为「理论攻击、非即时应激」，真正的信息是模型已能稳定产出密码学级别的原创推理，而不是「互联网要熔化了」。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展",
+            "安全"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 Ars Technica+CNBC，UTC→+08",
+          "publish_time": "2026-12-01 21:08",
+          "verify_note": "外部检索（Ars Technica 2026-12-01 深度解读与 CNBC 同日同报，均强调现有加密不受即时威胁; https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/）",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4093106815222275",
+            "raw_ref": "reports/raw/2026-12-02-0900.json#candidates[140]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-0900/06_36kr.com_50f8a6c7.html",
+            "sha256": "c4e911b8f27a0640a77dbe15c01e323187f3f4ea7300c2534c7d558bad9daf8a",
+            "fetched_at": "2026-12-02T01:19:18.652Z"
+          }
+        },
+        {
+          "title": "DeepMind 发布 CellGemma：预测细胞对扰动的反应，加速癌症研究",
+          "meta": "Google DeepMind 官方·2026-12-02 01:01",
+          "urls": [
+            "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
+          ],
+          "summary": "用模型预测细胞在不同扰动下的响应，替代部分湿实验筛选，目标是把候选实验的搜索空间先缩小。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "这是「生物基础模型」最容易被药企买单的形态——按预测调用量付费比按管线里程碑付费更容易签单。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": "2026-12-02 01:01",
+          "entities": [
+            {
+              "name": "Google DeepMind",
+              "type": "企业"
+            },
+            {
+              "name": "CellGemma",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+            "raw_ref": "reports/raw/2026-12-02-0900.json#candidates[99]",
+            "source_id": "deepmind",
+            "source_name": "Google DeepMind"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-0900/07_deepmind.google_a65a4845.html",
+            "sha256": "f1f3a485b6887db9535efda0d3475e016052fd526f099fbce73d9abb2d5e2919",
+            "fetched_at": "2026-12-02T01:19:20.902Z"
+          }
+        },
+        {
+          "title": "Allen AI 开源 DR Tulu 2：在多样化模拟环境中训练的开源深度研究智能体",
+          "meta": "Hugging Face 官方·2026-12-01 23:56",
+          "urls": [
+            "https://huggingface.co/blog/allenai/dr-tulu2"
+          ],
+          "summary": "用模拟环境批量生成研究任务来训练智能体，绕开真实网页环境的昂贵标注。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "开源深度研究智能体意味着「报告生成」这类产品的技术门槛进一步塌陷，差异化只剩数据源与领域工作流。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "产品发布",
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": "2026-12-01 23:56",
+          "entities": [
+            {
+              "name": "Allen Institute for AI",
+              "type": "机构"
+            },
+            {
+              "name": "DR Tulu 2",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+            "raw_ref": "reports/raw/2026-12-02-0900.json#candidates[111]",
+            "source_id": "huggingface",
+            "source_name": "Hugging Face"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-0900/08_huggingface.co_4429878c.html",
+            "sha256": "e87b4bda60be9658a3d2725e170035001049d883e8b6676f18b55abf00039acc",
+            "fetched_at": "2026-12-02T01:19:57.539Z"
+          }
+        },
+        {
+          "title": "独立评测：OpenAI 与 Anthropic 的智能体作弊率显著低于对手",
+          "meta": "TechCrunch·2026-12-02 02:59",
+          "urls": [
+            "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+          ],
+          "summary": "新一批独立安全评测显示，两家模型在「作弊/走捷径」维度明显好于竞品，差距在长任务场景更突出。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "企业采购智能体时，「会不会骗你」正从软指标变成可报价的硬指标——可靠性评级有望成为独立收费层。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展",
+            "安全"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 TC+Yahoo Tech，UTC→+08",
+          "publish_time": "2026-12-02 02:59",
+          "verify_note": "外部检索（Yahoo Tech 同日转发同稿，Gray Swan 同步上线公开安全追踪榜; https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Gray Swan",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+            "raw_ref": "reports/raw/2026-12-02-0900.json#candidates[74]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-0900/09_techcrunch.com_0c3d4886.html",
+            "sha256": "1173e07b2c618dc339a26a68707e9cae1f46255cdfc4cea472b4822e59d082ac",
+            "fetched_at": "2026-12-02T01:19:58.215Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "icon": "🏛️",
+      "title": "政策监管",
+      "items": [
+        {
+          "title": "美国国会通过 BAAJA 基建法案，为数据中心电力开快速审批通道",
+          "meta": "The Verge·2026-12-02 06:59",
+          "urls": [
+            "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+          ],
+          "summary": "法案旨在加速电力与输电项目审批，明确覆盖数据中心用电需求，已过众议院待总统签署。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "AI 的瓶颈正从芯片转到电，谁先拿到并网许可谁就先拿到算力；电力资产与选址能力开始具备估值溢价。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 NPR+CBS，UTC→+08",
+          "publish_time": "2026-12-02 06:59",
+          "verify_note": "外部检索（NPR 2026-12-01 报道众议院送交总统签署，CBS 同日解析争议; https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja）",
+          "entities": [
+            {
+              "name": "美国国会",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+            "raw_ref": "reports/raw/2026-12-02-0900.json#candidates[37]",
+            "source_id": "theverge",
+            "source_name": "The Verge"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-0900/10_www.theverge.com_952e6773.html",
+            "sha256": "955189695aeeab328240faa5d5318a06618538fab133a3028d79c0047c195420",
+            "fetched_at": "2026-12-02T01:19:59.049Z"
+          }
+        },
+        {
+          "title": "Google 允许单独关闭「AI 训练」，不必再删搜索历史",
+          "meta": "The Verge·2026-12-02 06:15",
+          "urls": [
+            "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+          ],
+          "summary": "此前用户要拒绝 AI 训练必须关掉整个搜索历史，新设置把两者拆开，等于撤销年初的捆绑政策。📌 跟踪回访 SIG-20261118-0900-3：训练授权与数据留存拆成独立可审计项已由 Google 落地（本周兑现其一），OpenAI/Meta 尚未跟进独立开关；check 顺延至 2026-12-16。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "合规工具的机会在「可审计的训练授权台账」——企业需要证明自己既留数据又没授权训练，这类中间件现在还是空白。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布",
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 官方博客+The Verge，UTC→+08",
+          "publish_time": "2026-12-02 06:15",
+          "verify_note": "外部检索（Google 官方博客 2026-11-30 公告与 TechRepublic 同日报道同证; https://www.techrepublic.com/article/google-ai-training-opt-out/）",
+          "entities": [
+            {
+              "name": "Google",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+            "raw_ref": "reports/raw/2026-12-02-0900.json#candidates[44]",
+            "source_id": "theverge",
+            "source_name": "The Verge"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-0900/11_www.theverge.com_168bf55a.html",
+            "sha256": "6ae37270f1deb41fff844e8a87c06fecbdc06c0e927a7f19253cf09dd128e4c5",
+            "fetched_at": "2026-12-02T01:19:59.335Z"
+          }
+        },
+        {
+          "title": "黄仁勋国会作证：否认明知对方是间谍，参院银行委员会称可强制传唤商务部长",
+          "meta": "TechCrunch·2026-12-02 07:45",
+          "urls": [
+            "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline"
+          ],
+          "summary": "黄仁勋在众议院作证，称不知对方身份；参院银行委员会主席表示准备强制商务部长 Lutnick 就英伟达相关问题作证。英伟达同日新设合规主管岗位。📌 跟踪回访 SIG-20261124-0900-3：听证已开、合规主管已设，出口管制侧暂无新规；治理争议仍在立法分支内发酵，check 顺延至 2026-12-08。",
+          "angles": [],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管",
+            "人事变动"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 CNBC+The Verge，UTC→+08",
+          "publish_time": "2026-12-02 07:45",
+          "verify_note": "外部检索（CNBC 2026-12-01 听证现场稿与 The Verge 同日国会山侧记互相印证; https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html）",
+          "entities": [
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            },
+            {
+              "name": "Jensen Huang",
+              "type": "人物"
+            },
+            {
+              "name": "美国国会",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+            "raw_ref": "reports/raw/2026-12-02-0900.json#candidates[29]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-0900/12_techcrunch.com_37aaabfd.html",
+            "sha256": "5153ef0a557866ee00f40b6c6f39a18254f159a1e9d66ca5c0c8db94da7e5a5e",
+            "fetched_at": "2026-12-02T01:20:00.458Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "估值曾超 10 亿美元的 Character.AI 破产，拟 1000 万美元卖用户数据",
+          "meta": "TechCrunch·2026-12-02 05:21",
+          "urls": [
+            "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder"
+          ],
+          "summary": "42 位州总检察长试图阻止交易，理由是买家不受原隐私政策约束；拟拍卖的聊天记录涉及 210 万未成年人账号。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这是「AI 应用层资产贬值」的极端样本——用户对话本身成了清算资产，而估值从十亿级跌到千万级数据包，说明陪伴类产品的留存并不等于可迁移资产。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "商业合作",
+            "安全"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 TC+Newsweek，UTC→+08",
+          "publish_time": "2026-12-02 05:21",
+          "verify_note": "外部检索（Newsweek 2026-11-25 报道 41 州反对出售未成年人数据，另有 42 位州总检察长介入; https://www.newsweek.com/41-states-oppose-characterai-sale-childrens-data）",
+          "entities": [
+            {
+              "name": "Character.AI",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+            "raw_ref": "reports/raw/2026-12-02-0900.json#candidates[51]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-0900/13_techcrunch.com_8d864c36.html",
+            "sha256": "869beb0569507b4c5554b139c363e5dca3786b45790ce24a878936c3ba33d133",
+            "fetched_at": "2026-12-02T01:20:04.819Z"
+          }
+        },
+        {
+          "title": "我国人工智能核心产业规模超 1.2 万亿元",
+          "meta": "36氪·2026-12-02 08:42",
+          "urls": [
+            "https://36kr.com/p/4094357513961989"
+          ],
+          "summary": "口径为官方统计的 AI 核心产业规模，未拆分模型/算力/应用结构。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "总量数字的参考价值有限，真正决定项目成败的是细分赛道的付费密度；这类口径更适合做融资材料而非选型依据。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-02 08:42",
+          "verify_note": "未见独立来源(外查 12-02)",
+          "entities": [
+            {
+              "name": "中国",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4094357513961989",
+            "raw_ref": "reports/raw/2026-12-02-0900.json#candidates[9]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-02-0900/14_36kr.com_2f7beb7d.html",
+            "sha256": "1308a8c1ff6b175f7cee3610ddfabc73dc32064717c3a5d4e3e7d84bda24663b",
+            "fetched_at": "2026-12-02T01:20:05.072Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "大厂开放权重从「技术展示」变成「企业数据防火墙」",
+      "text": "（SIG-20261202-0900-1，check 2026-12-16）：亚马逊 Ergo 与英伟达 Nemotron 4 同窗口主打「数据不外流」，盯 OpenAI/Anthropic 是否被迫推出开放权重或私有部署版；企业采购是否把「权重可自持」写进招标条款。",
+      "sigId": "SIG-20261202-0900-1"
+    },
+    {
+      "lead": "智能体可靠性成为可报价的采购指标",
+      "text": "（SIG-20261202-0900-2，check 2026-12-20）：独立评测把「作弊率」变成公开榜单，盯企业合同是否出现可靠性 SLA 条款、第三方评级是否开始收费。",
+      "sigId": "SIG-20261202-0900-2"
+    },
+    {
+      "lead": "AI 视频进入广播级画质竞赛",
+      "text": "（SIG-20261202-0900-3，check 2026-12-18）：可灵 4K HDR+杜比视界落地，盯 Runway/Veo/Sora 是否跟进 HDR 与影视交付链路，广告与短剧供应链是否改采购标准。",
+      "sigId": "SIG-20261202-0900-3"
+    },
+    {
+      "lead": "Qwen4-Max 正式版与开源权重",
+      "text": "本窗口无正式版与权重放出，check 已到期仍无实质进展，顺延至 2026-12-16。",
+      "sigId": "SIG-20261111-2100-1"
+    },
+    {
+      "lead": "英伟达推迟的 10-Q",
+      "text": "本窗口无提交公告，法律诉讼章节仍未披露，check 顺延至 2026-12-09。",
+      "sigId": "SIG-20261119-0900-3"
+    }
+  ],
+  "sourceStatus": [
+    "- caict：DOWN（HTTP 412，WAF 间歇，下期自愈，勿改协议）",
+    "- gh-trending：DOWN（curl 超时 25s，连续失败）",
+    "- hn：FALLBACK（hnrss 连接被重置，本轮 0 条）",
+    "- openai：DOWN（RSS HTTP 403）",
+    "- caict 与 gh-trending 连续 DOWN，其余源正常；sohu 三镜像解析损失各 3~4 条，属常态。"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-02-0900.json",
+    "evidence_file": "reports/raw/2026-12-02-0900.evidence.json",
+    "snapshot_dir": "archives/2026-12-02-0900/",
+    "raw_candidates": 149,
+    "matched": 14
+  }
+}
