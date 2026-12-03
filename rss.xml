@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:29:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:26:05 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 12-03 15:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-12-03-1500.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-03-1500.html</guid>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 GMT</pubDate>
+      <description>智元机器人两个月内第二笔融资落袋，投后估值跨过 600 亿元人民币，港股递表仍未动。</description>
+    </item>
     <item>
       <title>AI 情报 · 12-03 09:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-12-03-0900.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-27-0900.html</guid>
       <pubDate>Fri, 27 Nov 2026 01:00:00 GMT</pubDate>
       <description>英伟达暂停向新马泰印尼交付 AI 服务器，管制从「禁售」转向「查货最终去哪」。</description>
-    </item>
-    <item>
-      <title>AI 情报 · 11-26 21:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-11-26-2100.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-26-2100.html</guid>
-      <pubDate>Thu, 26 Nov 2026 13:00:00 GMT</pubDate>
-      <description>百奥几何 A 轮累计融资破 1 亿美元，同步发布 GeoFlow V4 与蛋白质设计 Agent。</description>
     </item>
   </channel>
 </rss>

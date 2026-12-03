@@ -1,0 +1,606 @@
+{
+  "id": "2026-12-03-2100",
+  "date": "2026-12-03",
+  "time": "21:00",
+  "title": "AI 情报 · 12-03 21:00 场",
+  "generatedAt": "2026-12-03T13:22:15.164Z",
+  "coverage": "2026-12-03 15:00→21:05（Asia/Shanghai）",
+  "notes": [
+    "本日 0900/1500 场已报条目已去重"
+  ],
+  "itemCount": 12,
+  "rawStats": {
+    "candidates": null,
+    "selected": null
+  },
+  "overview": [
+    "微亿智造港股招股获 2543 倍认购、暗盘一度涨超 90%，工业具身智能迎二级市场首考",
+    "Anthropic 将于明年初在印度设前沿 AI 应用实验室，应用层出海再落一子",
+    "字节 Seed 首次系统披露大模型技术路线，AGI 叙事与工程取舍同框",
+    "开源 Rust 驱动「破解」英伟达闭源限制，9 年 V100 显存带宽多榨 26%",
+    "Ai2 开源 MolmoWeb 2，视觉 web agent 在浏览测试上反超 Claude Opus 4.6"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "微亿智造港股招股获 2543.07 倍认购，暗盘一度涨超 90%",
+          "meta": "36氪·2026-12-03 20:34",
+          "urls": [
+            "https://36kr.com/p/4096465560716546"
+          ],
+          "summary": "工业具身智能公司微亿智造在港公开发售获 2543.07 倍认购，最终发售价 12.07 港元，暗盘大涨。此前曾取消基石、折价三成重启招股。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这是工业质检类具身智能第一次被公开市场定价。超高认购与「取消基石+折价」并存，说明散户情绪与机构估值出现裂口——打新热度≠基本面认可，开盘破发风险需盯。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "工业视觉/质检是 AI 落地现金流最实的场景之一，若其上市后能维持毛利，会带动一批「AI+工业」标的重新获得融资窗口。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+东方财富",
+          "publish_time": "2026-12-03 20:34",
+          "verify_note": "外部检索（东方财富 2026-12-03 报暗盘大涨超 90%，凤凰网财经报认购超 1600 倍、近 936 亿港元资金追捧；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "微亿智造",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4096465560716546",
+            "raw_ref": "reports/raw/2026-12-03-2100.json#candidates[12]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-03-2100/01_36kr.com_87b0b541.html",
+            "sha256": "79103a6dc513dbd66b36f9c3711c3ae16b4e5bbe3e9d1ad29ae831cb9bfef508",
+            "fetched_at": "2026-12-03T13:24:17.915Z"
+          }
+        },
+        {
+          "title": "Anthropic 计划明年初在印度设前沿 AI 应用实验室",
+          "meta": "36氪·2026-12-03 20:39",
+          "urls": [
+            "https://36kr.com/p/4096474069746688"
+          ],
+          "summary": "该实验室定位「应用型前沿 AI」、面向公共利益，落地时点定在 2027 年初。继新加坡办公室后，Anthropic 在南亚继续加码政府与产业合作。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "印度是 SaaS 与外包服务的全球腹地，Anthropic 用「应用实验室」而非纯销售切入，等于把 Claude 嵌进本地交付链条——这是模型厂抢企业落地预算的典型打法，国内出海服务商需留意对标。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "本地化应用实验室通常伴随伙伴认证与行业方案，做企业集成/垂直 agent 的团队可关注其生态招募窗口。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "商业合作"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+Reuters",
+          "publish_time": "2026-12-03 20:39",
+          "verify_note": "外部检索（Reuters 同日报道「Anthropic to launch applied frontier AI lab in India in early 2027」；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4096474069746688",
+            "raw_ref": "reports/raw/2026-12-03-2100.json#candidates[10]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-03-2100/02_36kr.com_d56a6f0a.html",
+            "sha256": "3174eb7236ad12961ec44652878081016a10c280e1c78107271482f17b78704d",
+            "fetched_at": "2026-12-03T13:24:18.290Z"
+          }
+        },
+        {
+          "title": "字节 Seed 首次系统分享大模型技术思考与正式路线",
+          "meta": "36氪·2026-12-03 18:15",
+          "urls": [
+            "https://36kr.com/p/4096279477109254"
+          ],
+          "summary": "字节 Seed 团队罕见对外系统阐述大模型技术判断与研发路线，强调「AGI 是不同以往的创造、空间可能超出想象」。同期另有曾妍论文稿指向「百万亿级」模型路线。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "头部实验室开始公开路线图，通常意味着一代基座临近交付；对做应用层的人来说，重点不是参数规模，而是其推理成本与多模态接口何时开放。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-03 18:15",
+          "verify_note": "未见独立来源(外查 12-03)",
+          "entities": [
+            {
+              "name": "字节跳动",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4096279477109254",
+            "raw_ref": "reports/raw/2026-12-03-2100.json#candidates[55]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-03-2100/03_36kr.com_9a2feddc.html",
+            "sha256": "72a5a6da82708ddc485c61e48ef48e4fd3cd8fe87f74756f2ac14f2a2f283549",
+            "fetched_at": "2026-12-03T13:24:18.651Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "开源 Rust 驱动「破解」英伟达闭源限制，9 年老卡 V100 显存带宽多榨 26%",
+          "meta": "36氪·2026-12-03 19:35",
+          "urls": [
+            "https://36kr.com/p/4096329092350724"
+          ],
+          "summary": "由 Gemini Neon 相关路线（AI 辅助）产出的开源 Linux 驱动，绕过英伟达闭源驱动限制，在 V100 上释放约 26% 显存带宽，并解锁 SR-IOV、vGPU、P2P 等被软件锁住的能力。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "二手 V100 的性价比被重新定价——被弃用的老卡突然「解锁」近三成带宽，对自建推理/微调集群的团队是实打实的降本；但也意味着云厂商的旧卡租赁价差会被压缩。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "围绕「老旧 GPU 再利用」的运维、驱动托管与算力转售存在套利空间；风险是与英伟达授权/保修条款的灰色地带。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+Tom's Hardware",
+          "publish_time": "2026-12-03 19:35",
+          "verify_note": "外部检索（Tom's Hardware 报开源 Linux 驱动使 Tesla V100 显存带宽提升约 26%，并解锁 SR-IOV/vGPU/P2P、以 Rust 编写；Wccftech 报近 27%；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4096329092350724",
+            "raw_ref": "reports/raw/2026-12-03-2100.json#candidates[42]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-03-2100/04_36kr.com_e262b664.html",
+            "sha256": "db53f73d77d869bd60e07f90292b0f4ccedbe9c8f4c33e1d99d3a484ed1765de",
+            "fetched_at": "2026-12-03T13:24:18.886Z"
+          }
+        },
+        {
+          "title": "Ai2 开源 MolmoWeb 2，开放视觉 web agent 在浏览测试上反超 Claude Opus 4.6",
+          "meta": "Reddit·2026-12-03 16:29",
+          "urls": [
+            "https://www.reddit.com/r/LocalLLaMA/comments/1ybovzy/ai2_says_openweight_molmoweb_2_beats_claude_opus"
+          ],
+          "summary": "非营利机构 Ai2 发布 MolmoWeb 2，用强化学习训练「视觉 web agent」，宣称在浏览类基准上超过闭源的 Claude Opus 4.6，并开放训练配方。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "浏览器自动化是 agent 落地最刚需的场景，开源权重+开放配方意味着「网页操作 agent」的门槛进一步下探，自建成本可显著低于调闭源 API。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "做 RPA/网页数据采集/表单自动化的团队，可评估用开源 web agent 替代部分闭源调用；护城河从「模型」转向「任务编排与反爬合规」。"
+            }
+          ],
+          "source_tier": "D",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 MarkTechPost+Reddit",
+          "publish_time": "2026-12-03 16:29",
+          "verify_note": "外部检索（MarkTechPost 2026-12-02 报道 Ai2 发布 MolmoWeb 2，以强化学习训练的开源视觉 web agent，并给出开放训练配方：https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/）",
+          "entities": [
+            {
+              "name": "Allen Institute for AI",
+              "type": "机构"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybovzy/ai2_says_openweight_molmoweb_2_beats_claude_opus",
+            "raw_ref": "reports/raw/2026-12-03-2100.json#candidates[80]",
+            "source_id": "reddit",
+            "source_name": "Reddit"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-03-2100/05_www.reddit.com_d342fec2.html",
+            "sha256": "9445ecfdb88d9e5e26cc6925d6ad35747183a0d92dcd601d6c1afdda0280f689",
+            "fetched_at": "2026-12-03T13:24:58.063Z"
+          }
+        },
+        {
+          "title": "Rapidus 推迟部分尖端芯片量产时间表至 2028 年",
+          "meta": "36氪·2026-12-03 20:15",
+          "urls": [
+            "https://36kr.com/p/4096454003229961"
+          ],
+          "summary": "日本国资扶持的先进制程厂 Rapidus 推迟部分尖端/AI 芯片量产，全面量产时点后移至 2028 年，巨额政府投资的回报不确定性上升。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "先进制程「第二供应商」叙事受挫，短期利好台积电/三星的议价；对押注日本半导体复兴的资本是情绪降温信号。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+Taiwan News",
+          "publish_time": "2026-12-03 20:15",
+          "verify_note": "外部检索（Taiwan News 报日本 Rapidus 将全面 AI 芯片量产推迟至 2028；explainx 同报量产延期；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Rapidus",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4096454003229961",
+            "raw_ref": "reports/raw/2026-12-03-2100.json#candidates[22]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-03-2100/06_36kr.com_7d656c4d.html",
+            "sha256": "4eb07ee734521011dbcee06cf4927bcfa0ae5525f71d4d137e517241cfb8d664",
+            "fetched_at": "2026-12-03T13:24:58.297Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "icon": "🏛️",
+      "title": "政策监管",
+      "items": [
+        {
+          "title": "上海：在芯片、创新药、通用人工智能等核心环节开展专利挖掘、全球布局与侵权风险预警",
+          "meta": "36氪·2026-12-03 19:44",
+          "urls": [
+            "https://36kr.com/p/4096430655784194"
+          ],
+          "summary": "上海发文，围绕芯片设计制造、创新药研发、通用人工智能等产业链核心环节，部署专利挖掘、全球布局与侵权风险预警工作。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "这是把「知识产权」当产业基础设施来建设——做 AI 应用的企业，未来出海前需更重视专利布局与 FTO（自由实施）审查，知识产权服务本身也是新增的 to-B 生意。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-03 19:44",
+          "verify_note": "未见独立来源(外查 12-03)",
+          "entities": [
+            {
+              "name": "上海市",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4096430655784194",
+            "raw_ref": "reports/raw/2026-12-03-2100.json#candidates[36]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-03-2100/07_36kr.com_777b0e23.html",
+            "sha256": "a7e37ca2a792833b45097ddef69934c275249610c9f12df6fb8ff824b5f1606b",
+            "fetched_at": "2026-12-03T13:24:58.573Z"
+          }
+        },
+        {
+          "title": "DeepSeek 发布《AI 系统性风险管理政策摘要》，为开放权重与在线服务设双轨治理",
+          "meta": "Reddit·2026-12-03 19:09",
+          "urls": [
+            "https://www.reddit.com/r/LocalLLaMA/comments/1ybrgp1/deepseek_releases_ai_systemic_risk_management"
+          ],
+          "summary": "社区转述 DeepSeek 发布《AI 系统性风险管理政策摘要》，对「开放权重」与「在线服务」采用双轨治理框架。官网新闻页暂未见对应条目，原始文件待核。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "开源模型厂主动给出治理框架，是在为「可审计的开源」争取监管空间；若被采纳为行业模板，将影响后续开源模型的合规成本结构。信号价值大于当下事实强度。"
+            }
+          ],
+          "source_tier": "D",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "低",
+          "confidence_note": "D源·未见官方原文",
+          "publish_time": "2026-12-03 19:09",
+          "verify_note": "未见独立来源(外查 12-03)",
+          "entities": [
+            {
+              "name": "DeepSeek",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybrgp1/deepseek_releases_ai_systemic_risk_management",
+            "raw_ref": "reports/raw/2026-12-03-2100.json#candidates[49]",
+            "source_id": "reddit",
+            "source_name": "Reddit"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-03-2100/08_www.reddit.com_0e877aec.html",
+            "sha256": "e6b6dede86174d774816eee1269b192b75b41b1b8f1abc2682142372e857efc0",
+            "fetched_at": "2026-12-03T13:25:37.020Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "张楠退场、支颖接棒，字节 AI 视频从开疆转向兑现",
+          "meta": "36氪·2026-12-03 17:38",
+          "urls": [
+            "https://36kr.com/p/4096207757230857"
+          ],
+          "summary": "字节剪映系换帅：张楠退居顾问，90 后高管支颖接任。报道定性为 AI 视频业务从「开疆拓土」转入「商业化兑现」阶段。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "负责人更替+定位转向，通常预示 KPI 从增长转向收入。AI 视频赛道进入收租期，靠补贴获客的工具型产品将承压。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "人事变动"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+动点科技",
+          "publish_time": "2026-12-03 17:38",
+          "verify_note": "外部检索（动点科技报「字节剪映系换帅：支颖接任，张楠转任顾问」，21财经同报；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "字节跳动",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4096207757230857",
+            "raw_ref": "reports/raw/2026-12-03-2100.json#candidates[63]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-03-2100/09_36kr.com_1eec3402.html",
+            "sha256": "484932854a08d572d8bde150e7b73f5ce285f5eab9ddfddfc7cdefb3e0bcfae5",
+            "fetched_at": "2026-12-03T13:25:37.268Z"
+          }
+        },
+        {
+          "title": "拆解 81 家软件公司账本：AI 的全面红利与「全新代价」",
+          "meta": "36氪·2026-12-03 18:06",
+          "urls": [
+            "https://36kr.com/p/4096269232505601"
+          ],
+          "summary": "以 81 家软件公司财报为样本，量化 AI 带来的收入红利与新增成本（算力、研发、组织重构）的净效应。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "值得记住的结论是「红利真实，但代价也真实」——AI 不是免费杠杆，毛利被推理成本侵蚀的公司会先现原形。选标的时看「AI 收入占比 vs 推理成本占比」的剪刀差。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-03 18:06",
+          "verify_note": "未见独立来源(外查 12-03)",
+          "provenance": {
+            "url": "https://36kr.com/p/4096269232505601",
+            "raw_ref": "reports/raw/2026-12-03-2100.json#candidates[58]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-03-2100/10_36kr.com_fe764fad.html",
+            "sha256": "0bc567515d6d1e95f3ec98df06fd4ffeb338dde052114ba7a6ed8aeb1acf85ae",
+            "fetched_at": "2026-12-03T13:25:37.487Z"
+          }
+        },
+        {
+          "title": "每天花 1300 美元调 Claude 却被突然封禁，反蒸馏治理误伤付费客户引争议",
+          "meta": "36氪·2026-12-03 19:33",
+          "urls": [
+            "https://36kr.com/p/4096334575878917"
+          ],
+          "summary": "一家 AI 公司每日约 1300 美元调用 Claude，跑自动化测试时被判定疑似「模型蒸馏」而遭封号，申诉一周无回应，代码与日志均已提供。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "反滥用风控与正常自动化测试的边界极模糊。对企业而言，单点依赖一家模型 API 存在「误封即停摆」的运营风险。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "多云/多模型路由与「封号熔断降级」正成为刚需中间件；这类合规与连续性工具是被低估的 to-B 机会。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "安全"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·个案",
+          "publish_time": "2026-12-03 19:33",
+          "verify_note": "外部检索（Reuters 同日报 Anthropic 打击 Claude 滥用行为、治理方向同向，个案本身未见独立报道；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4096334575878917",
+            "raw_ref": "reports/raw/2026-12-03-2100.json#candidates[43]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-03-2100/11_36kr.com_91ce9e6d.html",
+            "sha256": "e0e2781c0c7830ec515a938e3ef136c59dc11fac38db560f68efe08e2cae304f",
+            "fetched_at": "2026-12-03T13:25:37.713Z"
+          }
+        },
+        {
+          "title": "2026，AI 广告片迎来「斩杀线」？",
+          "meta": "36氪·2026-12-03 20:26",
+          "urls": [
+            "https://36kr.com/p/4096392014054664"
+          ],
+          "summary": "复盘 AI 广告片从「全员狂欢」到「理性回归」：产能过剩、同质化与投放效果下滑，正在挤压低质 AI 内容的生存空间。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "AI 视频的「产能红利」已被吃干，下一步拼的是创意与投放 ROI，而非生成速度。做 AI 内容工具的要往「效果归因」和「品牌一致性」上走，纯生成工具会被价格战清场。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-03 20:26",
+          "verify_note": "未见独立来源(外查 12-03)",
+          "provenance": {
+            "url": "https://36kr.com/p/4096392014054664",
+            "raw_ref": "reports/raw/2026-12-03-2100.json#candidates[15]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-03-2100/12_36kr.com_66a3d6d6.html",
+            "sha256": "6164d8d94d2c654d323ae77a788fbdbd61dddfb47e73815a2707a1aeb3e70ed3",
+            "fetched_at": "2026-12-03T13:25:37.990Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "工业具身智能的二级市场定价",
+      "text": "（SIG-20261203-2100-1，check 2026-12-17）：微亿智造 2543 倍认购+折价三成并存，盯其挂牌首日破发与否、后续工业 AI 标的估值锚是否被重设",
+      "sigId": "SIG-20261203-2100-1"
+    },
+    {
+      "lead": "Anthropic 印度落地节奏",
+      "text": "（SIG-20261203-2100-2，check 2026-12-17）：应用实验室的伙伴招募、本地化定价与政府合作，是否成为模型厂「出海落地」模板",
+      "sigId": "SIG-20261203-2100-2"
+    },
+    {
+      "lead": "开源驱动解锁硬件的商用化",
+      "text": "（SIG-20261203-2100-3，check 2026-12-17）：Gemini Neon 类开源驱动是否扩散到更多卡型、旧卡租赁价与二手卡价是否被重定价、英伟达授权态度",
+      "sigId": "SIG-20261203-2100-3"
+    },
+    {
+      "lead": "反蒸馏误伤的治理口径",
+      "text": "（SIG-20261203-2100-4，check 2026-12-10）：Anthropic 是否就「自动化测试 vs 蒸馏」给出可操作的判定标准，企业侧多模型冗余是否加速",
+      "sigId": "SIG-20261203-2100-4"
+    }
+  ],
+  "sourceStatus": [
+    "- geekpark：抓取超时（curl 28，98KB 后中断），本期无产出",
+    "- hn：HTTP 502，Algolia 兜底后 0 条入窗",
+    "- openai：HTTP 403，官方博客未取到",
+    "- sohu 镜像（xzy/jqzx/jzgn）：分别 parse_loss 4/4/3 条，正文可达但解析有损"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-03-2100.json",
+    "evidence_file": "reports/raw/2026-12-03-2100.evidence.json",
+    "snapshot_dir": "archives/2026-12-03-2100/",
+    "raw_candidates": 109,
+    "matched": 12
+  }
+}

@@ -1,6 +1,32 @@
 {
-  "count": 194,
+  "count": 195,
   "reports": [
+    {
+      "id": "2026-12-03-2100",
+      "date": "2026-12-03",
+      "time": "21:00",
+      "title": "AI 情报 · 12-03 21:00 场",
+      "itemCount": 12,
+      "coverage": "2026-12-03 15:00→21:05（Asia/Shanghai）",
+      "note": "本日 0900/1500 场已报条目已去重",
+      "overview": [
+        "微亿智造港股招股获 2543 倍认购、暗盘一度涨超 90%，工业具身智能迎二级市场首考",
+        "Anthropic 将于明年初在印度设前沿 AI 应用实验室，应用层出海再落一子",
+        "字节 Seed 首次系统披露大模型技术路线，AGI 叙事与工程取舍同框",
+        "开源 Rust 驱动「破解」英伟达闭源限制，9 年 V100 显存带宽多榨 26%",
+        "Ai2 开源 MolmoWeb 2，视觉 web agent 在浏览测试上反超 Claude Opus 4.6"
+      ],
+      "sectionCounts": {
+        "product": 3,
+        "tech": 3,
+        "policy": 2,
+        "industry": 4
+      },
+      "rawStats": {
+        "candidates": null,
+        "selected": null
+      }
+    },
     {
       "id": "2026-12-03-1500",
       "date": "2026-12-03",
