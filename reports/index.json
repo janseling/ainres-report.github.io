@@ -1,6 +1,32 @@
 {
-  "count": 193,
+  "count": 194,
   "reports": [
+    {
+      "id": "2026-12-03-1500",
+      "date": "2026-12-03",
+      "time": "15:00",
+      "title": "AI 情报 · 12-03 15:00 场",
+      "itemCount": 13,
+      "coverage": "2026-12-03 09:00→15:06（Asia/Shanghai，窗口口径）",
+      "note": "本日 09:00 场已报 Claude 不变子空间、Gemini 4 官宣、黄仁勋闭门听证等，本期不重复",
+      "overview": [
+        "智元机器人两个月内第二笔融资落袋，投后估值跨过 600 亿元人民币，港股递表仍未动。",
+        "字节 PICO Space Pro 以 15999 元起售（首销 13499），264 克分体头显把「重」和「晕」当卖点。",
+        "豆包工作 AI 同事向飞书企业客户全量开放，AI 有了独立工号、入职审批与组织架构位置。",
+        "国产基座三条线同日交卷：openPangu 千卡 MXFP8 训练、DeepSeek 昇腾生产级推理、扫地僧闯过 ExploitGym 200 分线。",
+        "八家科技巨头联署支持后量子迁移，Cloudflare CEO 把这轮密码学换代称作「post-AI standards」。"
+      ],
+      "sectionCounts": {
+        "product": 3,
+        "tech": 4,
+        "policy": 2,
+        "industry": 4
+      },
+      "rawStats": {
+        "candidates": 197,
+        "selected": 13
+      }
+    },
     {
       "id": "2026-12-03-0900",
       "date": "2026-12-03",
