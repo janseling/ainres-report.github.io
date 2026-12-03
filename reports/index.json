@@ -1,6 +1,32 @@
 {
-  "count": 192,
+  "count": 193,
   "reports": [
+    {
+      "id": "2026-12-03-0900",
+      "date": "2026-12-03",
+      "time": "09:00",
+      "title": "AI 情报 · 12-03 09:00 场",
+      "itemCount": 9,
+      "coverage": "2026-12-02 21:05 → 2026-12-03 09:05（Asia/Shanghai）",
+      "note": "本日已报条目（OpenAI 自建数学理论、VibeVideoAgent、Step 5、Amazon Ergo、QBot、B站开源计划、微软高管编程论、两派放缓之争等）不再重收",
+      "overview": [
+        "Claude 再破世纪难题：给出希尔伯特空间「不变子空间问题」反例，70 多年悬案判为「否」，论文仅署名 Claude。",
+        "谷歌官宣 Gemini 4，同步发布 Gemini 4 Live 与 Live Translate：0.39 秒开口、比 OpenAI 最强语音模型快 3.4 倍。",
+        "Jeff Dean 创业公司 Discovery Loop 成立 4 个月拿 12 亿美元种子轮，Hinton、LeCun、李飞飞等 200 余人参投，押注 RSI。",
+        "AWS 首次让企业在自有数据中心运行 Claude，走 AI Factories + Bedrock。",
+        "黄仁勋周二闭门作证近 12 小时，涉「涉嫌中国间谍」、芯片流向中国与复任 CEO。"
+      ],
+      "sectionCounts": {
+        "tech": 2,
+        "product": 3,
+        "policy": 2,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": 126,
+        "selected": 9
+      }
+    },
     {
       "id": "2026-12-02-2100",
       "date": "2026-12-02",
