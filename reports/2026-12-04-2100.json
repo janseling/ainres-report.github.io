@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "time": "21:00",
   "title": "AI 情报 · 12-04 21:00 场",
-  "generatedAt": "2026-12-04T13:37:57.608Z",
+  "generatedAt": "2026-12-04T13:44:43.960Z",
   "coverage": "2026-12-04 15:00 → 2026-12-04 21:05（Asia/Shanghai）",
   "notes": [
     "已报的 Qwen4 权重、微亿智造、八大巨头 PQC 声明不重复；后量子、MiniMax 为后续回访"
@@ -11,7 +11,7 @@
   "itemCount": 10,
   "rawStats": {
     "candidates": 152,
-    "selected": 9
+    "selected": 10
   },
   "overview": [
     "Cognition 再融超 30 亿美元、估值 780 亿美元，86 天涨 62.5%，成全球最贵独立 AI 编程公司。",
