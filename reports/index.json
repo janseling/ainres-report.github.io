@@ -1,6 +1,32 @@
 {
-  "count": 197,
+  "count": 198,
   "reports": [
+    {
+      "id": "2026-12-04-2100",
+      "date": "2026-12-04",
+      "time": "21:00",
+      "title": "AI 情报 · 12-04 21:00 场",
+      "itemCount": 9,
+      "coverage": "2026-12-04 15:00 → 2026-12-04 21:05（Asia/Shanghai）",
+      "note": "已报的 Qwen4 权重、微亿智造、八大巨头 PQC 声明不重复；后量子、MiniMax 为后续回访",
+      "overview": [
+        "Cognition 再融超 30 亿美元、估值 780 亿美元，86 天涨 62.5%，成全球最贵独立 AI 编程公司。",
+        "光互连走到「合体」一步：Marvell 拟 1150 亿美元换股收购 Lumentum，或刷新半导体并购纪录。",
+        "Claude 闭卷 19 分钟复现 Hadwiger「8 束光」证明骨架，AI 数学从「出答案」转向「被审计」。",
+        "Claude 用 5 行合法安全代码捅穿 Rust 类型系统，暴露的是编译器语义漏洞，不是语言被攻破。",
+        "美 NSA 因 AI 密码学发现紧急要求后量子迁移，FT 称触发点来自 OpenAI 与 Anthropic 内部研究。"
+      ],
+      "sectionCounts": {
+        "product": 2,
+        "tech": 3,
+        "policy": 2,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": 152,
+        "selected": 9
+      }
+    },
     {
       "id": "2026-12-04-1500",
       "date": "2026-12-04",
