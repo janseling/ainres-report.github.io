@@ -3,12 +3,12 @@
   "date": "2026-12-04",
   "time": "21:00",
   "title": "AI 情报 · 12-04 21:00 场",
-  "generatedAt": "2026-12-04T13:33:26.240Z",
+  "generatedAt": "2026-12-04T13:37:57.608Z",
   "coverage": "2026-12-04 15:00 → 2026-12-04 21:05（Asia/Shanghai）",
   "notes": [
     "已报的 Qwen4 权重、微亿智造、八大巨头 PQC 声明不重复；后量子、MiniMax 为后续回访"
   ],
-  "itemCount": 9,
+  "itemCount": 10,
   "rawStats": {
     "candidates": 152,
     "selected": 9
@@ -374,7 +374,7 @@
           "urls": [
             "https://36kr.com/p/4097710604322051"
           ],
-          "summary": "他举例数学家 Levent Alpöge 与 Claude 合作的黎曼相关证明展开逾 25 万页、压缩仍有 7 万多行 Lean 代码，人类只能拿纸笔配合 AI 拆解，瓶颈已从「解题」转为「理解解法」。他呼吁重建技术评估办公室（OTA）。NSA 12-02 联合 CISA、ONCD 要求立即加快迁移，罕见使用「超级智能」一词；FT 12-03 引知情人士称触发点是 OpenAI 与 Anthropic 的密码学突破，NSA 已要求两家暂停并收窄至指定团队。同日八家巨头联合表态，Cloudflare 把 PQC 目标从 2029 提前到 2027。",
+          "summary": "他举例数学家 Levent Alpöge 与 Claude 合作的黎曼相关证明展开逾 25 万页、压缩仍有 7 万多行 Lean 代码，人类只能拿纸笔配合 AI 拆解，瓶颈已从「解题」转为「理解解法」。他呼吁重建技术评估办公室（OTA）。",
           "angles": [
             {
               "kind": "tech",
@@ -387,7 +387,50 @@
               "icon": "🛠️",
               "label": "产品/创业",
               "text": "「Math 2.0」落点是教育与实践双改：闭卷默写式训练失效，需培养「能在一处致命错误上嗅出问题」的评估员。这类高维验证能力的培训与工具，是尚未被卷的缺口。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源+聚合佐证",
+          "publish_time": "2026-12-04 18:08",
+          "verify_note": "外部检索（explainx.ai 2026-12-04 整理听证证词要点，无主流媒体同报; https://explainx.ai/blog/terence-tao-congress-testimony-ai-math-slop-dec-2026）",
+          "entities": [
+            {
+              "name": "Terence Tao",
+              "type": "人物"
             },
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4097710604322051",
+            "raw_ref": "reports/raw/2026-12-04-2100.json#candidates[72]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-04-2100/07_36kr.com_5a031d1b.html",
+            "sha256": "cdbc46e0a1545a6f87036e16a89c374b4ed5353101ad2f5548c80317195b24d3",
+            "fetched_at": "2026-12-04T13:36:20.447Z"
+          }
+        },
+        {
+          "title": "后量子迁移的真正推手是 AI，不是量子计算机（后续 SIG-20261204-0900-1）",
+          "meta": "机器之心·2026-12-04 18:24",
+          "urls": [
+            "https://m.sohu.com/a/1110441328_129720"
+          ],
+          "summary": "NSA 12-02 联合 CISA、ONCD 要求立即加快迁移，罕见使用「超级智能」一词；FT 12-03 引知情人士称触发点是 OpenAI 与 Anthropic 的密码学突破，NSA 已要求两家暂停并收窄至指定团队。同日八家巨头联合表态，Cloudflare 把 PQC 目标从 2029 提前到 2027。",
+          "angles": [
             {
               "kind": "invest",
               "icon": "💰",
@@ -401,13 +444,15 @@
               "text": "别把「RSA 已被破解」当事实卖。Rob Joyce 明确说 RSA 未被攻破、ECC 依然可靠；可卖的是「迁移路线图＋资产清点＋双栈过渡」。"
             }
           ],
-          "source_tier": "B",
+          "source_tier": null,
           "type_tags": [
             "政策监管"
           ],
           "confidence": "高",
           "confidence_note": "多源佐证 CNBC+Cyber Magazine+GitGuardian",
           "publish_time": "2026-12-04 18:24",
+          "event_time": "2026-12-02",
+          "event_time_inferred": false,
           "verify_note": "外部检索（CNBC 2026-12-03 10:00 GMT 报科技巨头呼吁 PQC；GitGuardian 12-03 19:36 GMT 复盘 Anthropic 与 NSA 关系; https://www.cnbc.com/2026/12/03/post-quantum-encryption-nsa-warning.html）",
           "entities": [
             {
@@ -431,18 +476,16 @@
               "type": "企业"
             }
           ],
-          "event_time": "2026-12-02",
-          "event_time_inferred": false,
           "provenance": {
-            "url": "https://36kr.com/p/4097710604322051",
-            "raw_ref": "reports/raw/2026-12-04-2100.json#candidates[72]",
-            "source_id": "kr36",
-            "source_name": "36氪"
+            "url": "https://m.sohu.com/a/1110441328_129720",
+            "raw_ref": "reports/raw/2026-12-04-2100.json#candidates[68]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
           },
           "snapshot": {
-            "file": "archives/2026-12-04-2100/07_36kr.com_5a031d1b.html",
-            "sha256": "cdbc46e0a1545a6f87036e16a89c374b4ed5353101ad2f5548c80317195b24d3",
-            "fetched_at": "2026-12-04T13:36:20.447Z"
+            "file": "archives/2026-12-04-2100/08_m.sohu.com_3e8304bf.html",
+            "sha256": "976d95f31b3608cbc9108297ce19b88a003944780379e4afe64a48d7dfa9fbe7",
+            "fetched_at": "2026-12-04T13:38:07.487Z"
           }
         }
       ]
@@ -606,6 +649,6 @@
     "evidence_file": "reports/raw/2026-12-04-2100.evidence.json",
     "snapshot_dir": "archives/2026-12-04-2100/",
     "raw_candidates": 129,
-    "matched": 9
+    "matched": 10
   }
 }

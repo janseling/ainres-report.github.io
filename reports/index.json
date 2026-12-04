@@ -6,7 +6,7 @@
       "date": "2026-12-04",
       "time": "21:00",
       "title": "AI 情报 · 12-04 21:00 场",
-      "itemCount": 9,
+      "itemCount": 10,
       "coverage": "2026-12-04 15:00 → 2026-12-04 21:05（Asia/Shanghai）",
       "note": "已报的 Qwen4 权重、微亿智造、八大巨头 PQC 声明不重复；后量子、MiniMax 为后续回访",
       "overview": [
@@ -19,7 +19,7 @@
       "sectionCounts": {
         "product": 2,
         "tech": 3,
-        "policy": 2,
+        "policy": 3,
         "industry": 2
       },
       "rawStats": {
