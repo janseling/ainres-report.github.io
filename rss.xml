@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 13:26:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:27:35 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 12-03 21:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-12-03-2100.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-03-2100.html</guid>
+      <pubDate>Thu, 03 Dec 2026 13:00:00 GMT</pubDate>
+      <description>微亿智造港股招股获 2543 倍认购、暗盘一度涨超 90%，工业具身智能迎二级市场首考</description>
+    </item>
     <item>
       <title>AI 情报 · 12-03 15:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-12-03-1500.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-27-1500.html</guid>
       <pubDate>Fri, 27 Nov 2026 07:00:00 GMT</pubDate>
       <description>零次方、大衍两笔具身融资同日落地，钱继续往「手」和数据层走。</description>
-    </item>
-    <item>
-      <title>AI 情报 · 11-27 09:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-11-27-0900.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-27-0900.html</guid>
-      <pubDate>Fri, 27 Nov 2026 01:00:00 GMT</pubDate>
-      <description>英伟达暂停向新马泰印尼交付 AI 服务器，管制从「禁售」转向「查货最终去哪」。</description>
     </item>
   </channel>
 </rss>
