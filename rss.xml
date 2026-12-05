@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 01:17:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:20:23 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 12-05 09:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-12-05-0900.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-05-0900.html</guid>
+      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI 年化收入约 500 亿美元、季度增长停滞，口径一出芯片与云股集体下挫。</description>
+    </item>
     <item>
       <title>AI 情报 · 12-04 21:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-12-04-2100.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-28-2100.html</guid>
       <pubDate>Sat, 28 Nov 2026 13:00:00 GMT</pubDate>
       <description>黎曼猜想的 7.6 万行精简证明通过 MIT、滑铁卢等六内核独立验证，零拒绝；Clay 受理尚未见动静。</description>
-    </item>
-    <item>
-      <title>AI 情报 · 11-28 15:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-11-28-1500.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-28-1500.html</guid>
-      <pubDate>Sat, 28 Nov 2026 07:00:00 GMT</pubDate>
-      <description>奥特曼宣布 OpenAI 推出「隐私推理」；GPT-6.2 额度计算错误修复后，同等工作量触顶速度加快 40%。</description>
     </item>
   </channel>
 </rss>

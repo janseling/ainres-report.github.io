@@ -3,14 +3,14 @@
   "date": "2026-12-05",
   "time": "09:00",
   "title": "AI 情报 · 12-05 09:00 场",
-  "generatedAt": "2026-12-05T01:17:32.969Z",
+  "generatedAt": "2026-12-05T01:20:18.613Z",
   "coverage": "2026-12-04 21:00 → 2026-12-05 09:05（Asia/Shanghai）",
   "notes": [
     "12-04 21:00 场后新增；Cursor/马斯克复合、黄仁勋参院听证会已报不重复（听证后续「10-Q 延期」为本期新进展）"
   ],
   "itemCount": 10,
   "rawStats": {
-    "candidates": 100,
+    "candidates": 80,
     "selected": 10
   },
   "overview": [
