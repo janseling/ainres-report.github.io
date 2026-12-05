@@ -1,6 +1,31 @@
 {
-  "count": 200,
+  "count": 201,
   "reports": [
+    {
+      "id": "2026-12-05-2100",
+      "date": "2026-12-05",
+      "time": "21:00",
+      "title": "AI 情报 · 12-05 21:00 场",
+      "itemCount": 11,
+      "coverage": "2026-12-05 15:00 → 2026-12-05 21:05（Asia/Shanghai）",
+      "note": "12-05 15:00 场后新增；Anthropic Loss 曲线（09:00）、P=BQP 辟谣（15:00）、Qwen4 本地实测已报不重复",
+      "overview": [
+        "OpenAI 连发 6 篇论文，宣称用两条独立路线证伪四维光滑庞加莱猜想，并给出 Lean 形式化。",
+        "谷歌未公开的 Gemini 4 证明悬了 42 年的 Cohen–Lenstra 5-挠猜想，261 页论文过 Lean 检查。",
+        "面壁 MiniCPM5-15B 拿下 CMO 123 分、IMO 32 分双金，15B 参数端侧就能跑。",
+        "中国电信开源 2850 亿参数 Xing4.1-Preview，全程 8192 张昇腾 910C、零 CUDA 从零训完。",
+        "音乐平台对 AI 祛魅：Tidal 12-09 起下架纯 AI 生成曲目，预计清理约 2900 万首。"
+      ],
+      "sectionCounts": {
+        "product": 1,
+        "tech": 6,
+        "industry": 4
+      },
+      "rawStats": {
+        "candidates": 138,
+        "selected": 11
+      }
+    },
     {
       "id": "2026-12-05-1500",
       "date": "2026-12-05",

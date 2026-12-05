@@ -1,0 +1,647 @@
+{
+  "id": "2026-12-05-2100",
+  "date": "2026-12-05",
+  "time": "21:00",
+  "title": "AI 情报 · 12-05 21:00 场",
+  "generatedAt": "2026-12-05T13:20:00.963Z",
+  "coverage": "2026-12-05 15:00 → 2026-12-05 21:05（Asia/Shanghai）",
+  "notes": [
+    "12-05 15:00 场后新增；Anthropic Loss 曲线（09:00）、P=BQP 辟谣（15:00）、Qwen4 本地实测已报不重复"
+  ],
+  "itemCount": 11,
+  "rawStats": {
+    "candidates": 138,
+    "selected": 11
+  },
+  "overview": [
+    "OpenAI 连发 6 篇论文，宣称用两条独立路线证伪四维光滑庞加莱猜想，并给出 Lean 形式化。",
+    "谷歌未公开的 Gemini 4 证明悬了 42 年的 Cohen–Lenstra 5-挠猜想，261 页论文过 Lean 检查。",
+    "面壁 MiniCPM5-15B 拿下 CMO 123 分、IMO 32 分双金，15B 参数端侧就能跑。",
+    "中国电信开源 2850 亿参数 Xing4.1-Preview，全程 8192 张昇腾 910C、零 CUDA 从零训完。",
+    "音乐平台对 AI 祛魅：Tidal 12-09 起下架纯 AI 生成曲目，预计清理约 2900 万首。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "给机器人做「静音鞋垫」成了新赛道，一家 3D 打印鞋企靠软材料拿到 5 亿元融资",
+          "meta": "36氪·2026-12-05 18:33",
+          "urls": [
+            "https://36kr.com/p/4099068768765189"
+          ],
+          "summary": "人形机器人脚掌多为金属/塑料硬质件，落地噪声与跑跳冲击大，需要 3D 打印晶格弹性体做「鞋垫」，再往上延伸到仿生肌肉、关节缓冲件。一家原做 3D 打印鞋的企业把工艺迁移到机器人软材料，拿到约 5 亿元融资；索尼等厂商早已在关节柔性材料上布局。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "机器人越像人，柔性件用量越大；这条供应链的毛利不在整机，而在被忽视的「身体的软组织」。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "整机厂卷本体与算法，端到端交付还缺「缓冲/降噪/仿生肌肉」的标准化模组，小团队做这类专供件比做整机更容易接到订单。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·行业观察稿",
+          "publish_time": "2026-12-05 18:33",
+          "verify_note": "未见独立来源(外查 12-05)",
+          "entities": [
+            {
+              "name": "人形机器人",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4099068768765189",
+            "raw_ref": "reports/raw/2026-12-05-2100.json#candidates[32]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-05-2100/01_36kr.com_8a636942.html",
+            "sha256": "b9d0b4fdff4337a66eca02d14a045c441f44a38239d84196d3c1929407bec0e5",
+            "fetched_at": "2026-12-05T13:21:19.835Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "OpenAI 连发 6 篇论文，宣称用两条路线证伪「四维光滑庞加莱猜想」",
+          "meta": "36氪·2026-12-05 18:08",
+          "urls": [
+            "https://36kr.com/p/4099053133497600"
+          ],
+          "summary": "openai/math 仓库一次改动 2669 个文件、净增 45 万行，新增 Family 381 的 6 篇手稿，累计 736 篇。核心宣称证伪四维光滑庞加莱猜想：一条用 Khovanov 同调区分四维球面的光滑结构，一条用非阿贝尔单极子计数构造无穷多个互不微分同胚的怪异四维球面，并附 Lean 形式化。操刀的是一个尚未公开名称的内部推理模型。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "能否被第三方数学家复现是分水岭——机器检查只验证推导合法，不验证「问题理解是否正确」，这正是去年 722 篇手稿的争议点。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "若坐实，「AI 产出可被形式化验证的定理」将催生「证明审计」服务：谁提出、谁验证、贡献度几何，是科研协作与期刊披露的新基建。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源同报＋官方仓库在档",
+          "publish_time": "2026-12-05 18:08",
+          "event_time": "2026-12-05 09:03",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（量子位 2026-12-05 17:05、新智元同日同报；openai/math 官方仓库 2026-12-05 更新：https://github.com/openai/math）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "Lean",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4099053133497600",
+            "raw_ref": "reports/raw/2026-12-05-2100.json#candidates[39]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-05-2100/02_36kr.com_902689d2.html",
+            "sha256": "a9ecc29e429fc46ee6b83e13daecd8811aac5aaa9b1ff8fc7309ab4cf0e21c6f",
+            "fetched_at": "2026-12-05T13:21:20.074Z"
+          }
+        },
+        {
+          "title": "谷歌未公开的 Gemini 4 证明悬了 42 年的 Cohen–Lenstra 5-挠猜想，261 页论文过 Lean 验证",
+          "meta": "新智元·2026-12-05 15:43",
+          "urls": [
+            "https://m.sohu.com/a/1110785823_473283"
+          ],
+          "summary": "DeepMind 上传两篇合计 261 页论文，证明虚二次域中 5-挠子群平均大小精确等于 2，把 1984 年 Cohen–Lenstra 猜想变成定理；姊妹篇顺手给出二次域 3-挠新上界。驱动是内部版 Gemini 4 上的多 Agent 框架 Cogentic 与 Aletheia2，人类合作者仅康考迪亚大学 Carlo Pagano 一人，Lean 4 形式化全程零自定义公理。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "1971 年证出素数 3、此后 55 年卡在 5，这次把 26 年未动的上界压到对数级——数论「几乎不可攻克」的判断被改写。"
+            },
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "两家前沿实验室同日各拿下一个数学难题，说明「内部未发布模型」的能力已明显高于公开旗舰，对外定价会继续与公开档脱钩。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源同报",
+          "publish_time": "2026-12-05 15:43",
+          "verify_note": "外部检索（凤凰网科技 2026-12-05 同报同题；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Google DeepMind",
+              "type": "企业"
+            },
+            {
+              "name": "Gemini",
+              "type": "产品"
+            },
+            {
+              "name": "Google",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1110785823_473283",
+            "raw_ref": "reports/raw/2026-12-05-2100.json#candidates[95]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-05-2100/03_m.sohu.com_79db9ecb.html",
+            "sha256": "8b4ac97568101042dc86a5af0848c1f5596bf1f1cd3bc694d4d1acc042b2ee7f",
+            "fetched_at": "2026-12-05T13:21:25.304Z"
+          }
+        },
+        {
+          "title": "面壁 MiniCPM5-15B 拿下 CMO 123 分、IMO 32 分双金，15B 端侧就能跑",
+          "meta": "量子位·2026-12-05 15:43",
+          "urls": [
+            "https://www.qbitai.com/2026/12/515458.html"
+          ],
+          "summary": "MiniCPM5-15B-A2.5B 是稀疏 MoE，总参 15B、每 Token 激活 2.5B。CMO 满分 126 拿 123（仅第六题「类似可得」扣 3 分），IMO 42 分拿 32（金牌线 29）；IMO-ProofBench 64.1 分，同表次高仅 35.8。4-bit 量化在 M4 Pro/24GB 上断网可跑，F1 赛况回放页约 3 分钟生成。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "奥数级推理被压到手机可跑，「本地数学/代码助手」的硬件门槛基本消失，端侧教育、工程计算类应用可直接落地。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "关键不是分数，而是「15B 激活 2.5B 就能到金牌线」——推理能力的单位成本在快速下探。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源＋官方权重在档",
+          "publish_time": "2026-12-05 15:43",
+          "event_time": "2026-12-03 22:02",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（智源社区 2026-12-05 11:10 同报；官方权重 https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B）",
+          "entities": [
+            {
+              "name": "面壁智能",
+              "type": "企业"
+            },
+            {
+              "name": "MiniCPM5",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/515458.html",
+            "raw_ref": "reports/raw/2026-12-05-2100.json#candidates[97]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-05-2100/04_www.qbitai.com_ada3db76.html",
+            "sha256": "fc3dac08730051a56ae01d3d4f4a5aa82947fd621e43e32d3e596ff529e18776",
+            "fetched_at": "2026-12-05T13:21:25.756Z"
+          }
+        },
+        {
+          "title": "DeepSeek V4.1-Flash 被改成循环 Transformer：KV 占用降到 1/36.8，4 张 GPU 循环 8 轮",
+          "meta": "量子位·2026-12-05 17:22",
+          "urls": [
+            "https://www.qbitai.com/2026/12/515552.html"
+          ],
+          "summary": "加州大学圣迭戈分校、清华、南大团队把编码器 18 层圈成循环块、同权重跑 8 轮，并嫁接到 DeepSeek 的因果编码器–解码器共享缓存（CED）上，让不同轮次共用同一份历史 KV。结果每 Token 全局 KV 占用降到传统方案的 1/36.8；4 张 GB200 上传统方案连 1 个 128K 请求都放不下，新方案装下 38 个，8K/1K 并发峰值吞吐是基线 3.6 倍。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "不加参数、不换权重就换来数倍并发，等于给现有开源模型「免费扩容」；代价是循环带来的训练/推理调度复杂度。"
+            },
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "推理优化层继续被模型厂自收，云厂商靠「卖卡」而非「卖优化」赚钱的空间被进一步压缩。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-05 17:22",
+          "verify_note": "未见独立来源(外查 12-05)",
+          "entities": [
+            {
+              "name": "DeepSeek",
+              "type": "企业"
+            },
+            {
+              "name": "DeepSeek V4.1-Flash",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/515552.html",
+            "raw_ref": "reports/raw/2026-12-05-2100.json#candidates[57]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-05-2100/05_www.qbitai.com_4d5ed2a0.html",
+            "sha256": "bcb43aa80b640b62c14b36c0a37a53d51ddab14361e79c4bdd821fc51532c5a3",
+            "fetched_at": "2026-12-05T13:21:26.165Z"
+          }
+        },
+        {
+          "title": "中国电信开源 2850 亿参数 Xing4.1-Preview：8192 张昇腾 910C、零 CUDA 从零训完",
+          "meta": "新智元·2026-12-05 18:04",
+          "urls": [
+            "https://m.sohu.com/a/1110821270_473283"
+          ],
+          "summary": "天翼 AI 用 8192 张华为昇腾 910C 与 MindSpore 从零训出 Xing4.1-Preview：总参 2850 亿、单次激活 170 亿、原生百万上下文，「没碰一颗英伟达、没沾一行 CUDA」。官方直播万卡集群训练监控（单步 22.883 秒），开放平台活动期每人免费领 10 亿 Tokens。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这是「纯国产卡能否训千亿主力模型」的一次公开答卷；若生产可用性成立，国产算力的估值叙事从「能跑推理」升级到「能训基座」。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "免费 10 亿 Token 是获客钩子，真正机会在把国产卡训练栈（MindSpore＋昇腾）做成可复用的交付与调优服务。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·厂商口径",
+          "publish_time": "2026-12-05 18:04",
+          "verify_note": "外部检索（官方权重在档 https://huggingface.co/XingChen-AGI/Xing4.1-Preview；第三方独立评测未见）",
+          "entities": [
+            {
+              "name": "中国电信",
+              "type": "企业"
+            },
+            {
+              "name": "Xing4.1-Preview",
+              "type": "产品"
+            },
+            {
+              "name": "华为",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1110821270_473283",
+            "raw_ref": "reports/raw/2026-12-05-2100.json#candidates[41]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-05-2100/06_m.sohu.com_61b25f73.html",
+            "sha256": "696bc8959ba1b481381cfb97650d9d4085b6bd97b9551c94be0e35b12c82834a",
+            "fetched_at": "2026-12-05T13:21:31.465Z"
+          }
+        },
+        {
+          "title": "NUS 发布 WorldLeague 具身基准：机器人说「做完」，279 回合里只有 41 回合通过物理验收",
+          "meta": "新智元·2026-12-05 18:04",
+          "urls": [
+            "https://m.sohu.com/a/1110821268_473283"
+          ],
+          "summary": "NUS xML Lab 用 60 项仿真任务、13 个具身系统检验「任务是否真完成」：8 个视觉语言模型跑 480 回合，279 次主动宣布完成，仅 41 次通过物理验收，196 回合交互得分为零。基准分 WorldSeek/WorldShape/WorldShift 三组，同时报告交互得分与物理成功率。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "把「自以为完成」和「真完成」拆开量化，暴露当前 VLA 系统最大的盲区——自我评估与验收脱节。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "论文原文＋代码在档",
+          "publish_time": "2026-12-05 18:04",
+          "verify_note": "外部检索（arXiv 论文 https://arxiv.org/abs/2611.30989；项目页 https://xyangzhou.github.io/WorldLeague/）",
+          "entities": [
+            {
+              "name": "新加坡国立大学",
+              "type": "机构"
+            },
+            {
+              "name": "WorldLeague",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1110821268_473283",
+            "raw_ref": "reports/raw/2026-12-05-2100.json#candidates[42]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-05-2100/07_m.sohu.com_0b47eec7.html",
+            "sha256": "0a090266b8cd142a686364fb8001d4159fc7832345e7be4aec89e41678e30ec7",
+            "fetched_at": "2026-12-05T13:21:33.832Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "音乐平台对 AI 祛魅：Tidal 12-09 起下架纯 AI 生成曲目，预计清理约 2900 万首",
+          "meta": "36氪·2026-12-05 19:32",
+          "urls": [
+            "https://36kr.com/p/4099133673849859"
+          ],
+          "summary": "Tidal 称平台约 2700 万首被标记为 AI 生成，其中 96% 零播放，故从 2026-12-09 起下架完全由 AI 制作的歌曲、后续拒绝纯 AI 曲目上架；AI 辅助但非全 AI 生成的内容仍可提交。这与 YouTube 停发纯 AI 音乐订阅分成同向，平台开始把 AI 内容当「需要治理的变量」。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "版权方与平台重新划界，AI 音乐从「降本工具」变成「流量污染源」；检测、标注、分成核算成新的采购品类。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "「AI 内容占比检测＋合规标注」在音乐、视频、图文都会复制，谁先把检测做成流水线，谁吃到平台治理预算。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源同报",
+          "publish_time": "2026-12-05 19:32",
+          "verify_note": "外部检索（Meteora Web 2026-11-24、Pasquale Pillitteri 同日同报；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Tidal",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4099133673849859",
+            "raw_ref": "reports/raw/2026-12-05-2100.json#candidates[19]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-05-2100/08_36kr.com_852f4b8b.html",
+            "sha256": "1f16b21cf1adfd7434491fdcfb2b584108226b27c81118b7451368fd7115479f",
+            "fetched_at": "2026-12-05T13:21:34.045Z"
+          }
+        },
+        {
+          "title": "谷歌两周抢走 Claude 14% 调用：200 美元月卡实测，旗舰额度反超",
+          "meta": "新智元·2026-12-05 18:04",
+          "urls": [
+            "https://m.sohu.com/a/1110821190_473283"
+          ],
+          "summary": "开发者正把日常编码从 Claude 迁到 Gemini：T3 Code 创始人 Theo 实测，Opus 改到 8%、Fable 到 30% 就卡住，Gemini 4 Neon 连跑 12 小时交出 86% 提速。SemiAnalysis 测算 200 美元档：Claude Ultra 跑 Opus 5.5 折合 11726 美元（58.6 倍月费），谷歌 200 美元档约 52.2 倍；但切到真旗舰 Fable 5.2 被限「每周只能用到一半额度」，整月价值缩水近八成。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "真正决定黏性的不是基准分，而是「额度规则透明度」；谁把旗舰档的隐性封顶讲清楚，谁留住重度开发者。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "帮企业做「多模型套餐成本核算与路由」的工具，正卡在信息不对称的痛点上。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·转述 SemiAnalysis",
+          "publish_time": "2026-12-05 18:04",
+          "verify_note": "未见独立来源(外查 12-05)",
+          "entities": [
+            {
+              "name": "Google",
+              "type": "企业"
+            },
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            },
+            {
+              "name": "Gemini",
+              "type": "产品"
+            },
+            {
+              "name": "SemiAnalysis",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1110821190_473283",
+            "raw_ref": "reports/raw/2026-12-05-2100.json#candidates[43]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-05-2100/09_m.sohu.com_b6f6d0be.html",
+            "sha256": "ef5f42c5c91268d399ca37a0ef37959bcf5baf38152599892ac033ace76771f0",
+            "fetched_at": "2026-12-05T13:21:42.834Z"
+          }
+        },
+        {
+          "title": "OpenAI 被困在增长里：付费用户破 1 亿，但 GPT-6.2 没带来新增长",
+          "meta": "36氪·2026-12-05 07:19",
+          "urls": [
+            "https://36kr.com/p/4098980176074629"
+          ],
+          "summary": "ChatGPT 付费用户刚破 1 亿，OpenAI 预计明年仍要烧 400 亿美元现金，正处新一轮私募与 2027 上半年 IPO 筹备期。GPT-6.2 Astra/Sol 发布后社区负评集中，据 06.ai，截至 12-03 GPT-6.2 Astra 一周仅占 OpenRouter 估算消费 5.9%，而 9 月 GPT-6 Astra 同期曾达 23.9%。📌 跟踪回访 SIG-20261204-2100-2：AI 编程资产定价主线延续——一级市场抬估值、二级看收入兑现，OpenAI 的「新模型不再自动带增长」正是估值与收入脱钩的样本。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "模型迭代的边际增益在下降，收入增长更依赖分发与产品化，而非「再发一个更强的模型」。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·转述媒体",
+          "publish_time": "2026-12-05 07:19",
+          "verify_note": "未见独立来源(外查 12-05)",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "GPT-6.2",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4098980176074629",
+            "raw_ref": "reports/raw/2026-12-05-2100.json#candidates[107]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-05-2100/10_36kr.com_f1b67aff.html",
+            "sha256": "57ce08a9ca7b0f1162a9c6e911c9406a4d73d54112e72e3569e88f1967a4995e",
+            "fetched_at": "2026-12-05T13:21:43.036Z"
+          }
+        },
+        {
+          "title": "AI 跨过山海关：上海老电商闯进东北小厂，把 3 块钱敦化大米卖出翻倍价",
+          "meta": "36氪·2026-12-05 09:43",
+          "urls": [
+            "https://36kr.com/p/4099061568259079"
+          ],
+          "summary": "吉林敦化米厂习惯按 25 公斤大袋出货，而终端消费者只想周末做一顿寿司。上海电商陈林借阿里电商 AI 工作台 Accio 测算寿司米年需求约 130 吨，才敢让米厂把三种水稻混仓、做小包装，把 3 块钱的米卖出翻倍价；鲜食玉米同法从「成车批发」转向按克算账。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "AI 在供应链末端最大的价值不是生成文案，而是「敢做过去不敢做的库存决策」——需求测算直接降低试错成本，这是县域小厂最愿付费的点。"
+            },
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "把 AI 嵌进「选品—混仓—小包装—履约」的具体环节，比通用 Copilot 更接近可计费的 SaaS。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·采访稿",
+          "publish_time": "2026-12-05 09:43",
+          "verify_note": "未见独立来源(外查 12-05)",
+          "entities": [
+            {
+              "name": "阿里巴巴",
+              "type": "企业"
+            },
+            {
+              "name": "Accio",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4099061568259079",
+            "raw_ref": "reports/raw/2026-12-05-2100.json#candidates[49]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-05-2100/11_36kr.com_eec1384d.html",
+            "sha256": "84a8006af61b0f98f7dd0022ea98ac68583cefaa5a29e346cb31d227d276fc48",
+            "fetched_at": "2026-12-05T13:21:43.219Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "AI 数学产出进入「可验证定理」密集期",
+      "text": "（SIG-20261205-2100-1，check 2026-12-19）：OpenAI 四维庞加莱与 Gemini Cohen–Lenstra 同日落地，盯第三方数学家独立复核、Lean 证明是否被复现、期刊是否要求披露模型贡献度；若两家都拒绝公开内部模型细节，说明能力与披露的缺口在扩大。",
+      "sigId": "SIG-20261205-2100-1"
+    },
+    {
+      "lead": "端侧小模型拿下奥数金牌后，推理能力单位成本继续下探",
+      "text": "（SIG-20261205-2100-2，check 2026-12-19）：盯 15B 级模型是否成批跟进、HF 下载与 AA 榜变化、手机/PC 本地数学与代码助手的实际采用。",
+      "sigId": "SIG-20261205-2100-2"
+    },
+    {
+      "lead": "纯国产训练栈能否撑起千亿基座",
+      "text": "（SIG-20261205-2100-3，check 2027-01-05）：盯是否出现第二家「零英伟达、零 CUDA」训千亿的公开样本、昇腾 910C 供给与 MindSpore 生态成熟度、Xing4.1 生产可用性反馈。",
+      "sigId": "SIG-20261205-2100-3"
+    },
+    {
+      "lead": "AI 密码学发现进入国家级响应",
+      "text": "本期新增 P=BQP 传言与 OpenAI 科学家辟谣（Dan Roberts：「可以确认，我们并没有得到这一成果」），模型厂研究收窄与外界猜测的张力未解，PQC 迁移采购理由被提前写死。",
+      "sigId": "SIG-20261204-2100-1"
+    }
+  ],
+  "sourceStatus": [
+    "- OpenAI 官网 RSS：HTTP 403，本期 0 条（官方一手缺口由 36氪/量子位转述补位）",
+    "- arXiv API：HTTP 403，本期 0 条（论文类改由 HF/arXiv 直链核对）",
+    "- Hacker News：连接超时，本期 0 条（社区信号由 Reddit 补位）",
+    "- GitHub Trending：连接超时，本期 0 条（DOWN）",
+    "- 极客公园：抓取超时（131KB 后断开），本期 0 条"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-05-2100.json",
+    "evidence_file": "reports/raw/2026-12-05-2100.evidence.json",
+    "snapshot_dir": "archives/2026-12-05-2100/",
+    "raw_candidates": 117,
+    "matched": 11
+  }
+}
