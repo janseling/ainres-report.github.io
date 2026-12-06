@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-002 原型 · 首页分页（扁平列表）</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico">
+<style>
+:root{
+  --bg:#0c0d10; --bg2:#101218; --panel:#15171e; --panel2:#191c24;
+  --line:#262a33; --line2:#31353f;
+  --ink:#d8d5c9; --ink2:#a5a294; --dim:#77746a;
+  --amber:#e8a33d; --amber2:#f5c069; --green:#8cc07a; --red:#d0684f;
+  --mono:ui-monospace,"SF Mono","JetBrains Mono","Cascadia Code",Menlo,Consolas,monospace;
+  --sans:-apple-system,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+a{color:var(--amber2);text-decoration:none}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:
+    repeating-linear-gradient(0deg,transparent 0 2px,rgba(255,255,255,.008) 2px 4px),
+    radial-gradient(ellipse 120% 80% at 50% -10%,#13161e 0%,var(--bg) 58%);
+  color:var(--ink);font-family:var(--sans);min-height:100vh;font-size:14.5px;line-height:1.8;
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* ==== masthead ==== */
+.masthead{padding:52px 0 26px}
+.mh-meta{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--dim);text-transform:uppercase;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.mh-meta .dot{color:var(--amber)}
+.brand{display:flex;align-items:baseline;gap:14px;margin:14px 0 6px;flex-wrap:wrap}
+.brand h1{font-size:26px;font-weight:800;letter-spacing:.06em}
+.brand h1 em{font-style:normal;color:var(--amber)}
+.brand .sub{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.18em;border:1px solid var(--line2);padding:3px 8px;border-radius:3px;transform:translateY(-4px)}
+.brand .nv-btn{margin-left:auto;align-self:center}
+.tagline{color:var(--ink2);font-size:12.5px;max-width:60ch;margin-top:10px}
+.statline{margin-top:16px;padding:4px 0;border:none;border-radius:0;background:none;font-family:var(--mono);font-size:12px;color:var(--ink2);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.statline b{color:var(--amber);font-weight:600}
+.statline .sep{color:var(--line2)}
+
+/* ==== headline box / action chips ==== */
+.hl-box{margin-top:9px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;border:1px solid var(--line2);border-left:2px solid var(--amber);border-radius:6px;background:var(--panel);padding:10px 14px 9px}
+.hl-tag{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.14em;color:#0c0d10;background:var(--amber);padding:2px 8px;border-radius:3px;flex:none}
+.hl-time{font-family:var(--mono);font-size:11px;color:var(--dim);flex:none}
+.hl-t{font-size:15px;font-weight:700;color:var(--ink);line-height:1.55;min-width:0}
+.hl-box:hover .hl-t{color:var(--amber2)}
+.hl-go{margin-left:auto;font-family:var(--mono);font-size:11px;color:var(--amber);flex:none}
+.nvbar{position:relative;display:flex;align-items:center}
+.nv{display:flex;flex-wrap:wrap;align-items:center;font-family:var(--mono);font-size:12px;margin-left:0}
+.nv a{color:var(--ink2,#a5a294);text-decoration:none;white-space:nowrap;padding:6px 8px;border-radius:6px}
+.nv a:hover{color:var(--amber,#e8a33d)}
+.nv a.srch{color:var(--amber2,#f5c069)}
+.nv-btn{display:none;margin-left:auto;background:none;border:1px solid var(--line2,#31353f);border-radius:6px;color:var(--ink2,#a5a294);font-size:15px;line-height:1;padding:4px 10px;cursor:pointer}
+@media(max-width:720px){
+.nv-btn{display:block}
+.nv{display:none;position:absolute;top:40px;right:0;left:auto;z-index:90;flex-direction:column;align-items:stretch;background:var(--panel,#15171e);border:1px solid var(--line2,#31353f);border-radius:8px;padding:8px;box-shadow:0 10px 28px rgba(0,0,0,.45);margin-left:0;min-width:200px}
+.nv.open{display:flex}
+.nv a{padding:8px 12px}
+.nv a:hover{background:rgba(232,163,61,.06)}
+}
+
+
+/* ==== day rows ==== */
+.dayrow{margin:22px 0 0;animation:up .5s cubic-bezier(.2,.7,.3,1) both;animation-delay:calc(var(--i,0)*.05s)}
+.row-h{display:flex;align-items:baseline;gap:12px;padding:12px 2px 8px}
+.row-h{cursor:pointer;-webkit-user-select:none;user-select:none}
+.cv{font-size:11px;color:var(--dim);transition:transform .15s ease}
+.dayrow.fold .cv{transform:rotate(-90deg)}
+.dayrow.fold .slotgrid{display:none}
+.d-date{font-family:var(--mono);font-size:20px;font-weight:700;letter-spacing:.02em}
+.d-wd{font-size:12px;color:var(--dim)}
+.row-line{flex:1;height:1px;background:var(--line)}
+.d-prog{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.05em}
+.d-prog b{color:var(--amber);font-weight:600}
+
+.slotgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+
+/* ==== cards ==== */
+.slot-card{display:flex;flex-direction:column;position:relative;border:1px solid var(--line2);border-radius:9px;background:var(--panel2);padding:13px 14px;transition:border-color .25s}
+/* C 状态对比：非最新卡降噪，hover 恢复 */
+.slot-card{transition:border-color .25s,opacity .25s}
+.slot-card:not(.hot){opacity:.8}
+.slot-card:not(.hot):hover{opacity:1}
+/* 最新期高亮卡 */
+.slot-card.hot{border-color:rgba(232,163,61,.55);background:rgba(232,163,61,.05)}
+.slot-card.hot::after{content:"最新";position:absolute;top:-9px;right:12px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.12em;background:var(--amber);color:#0c0d10;padding:2px 9px;border-radius:9px;z-index:2}
+/* A 头条化：卡首条做大标题，次要条目维持小字 */
+.sc-hero{margin-top:10px;display:block;font-size:15px;font-weight:700;line-height:1.5;color:var(--ink);text-decoration:none}
+.sc-hero .sc-go{color:var(--amber);opacity:0;transition:opacity .15s;margin-left:6px;font-weight:400}
+.sc-hero:hover{color:var(--amber2)}
+.sc-hero:hover .sc-go{opacity:1}
+.slot-card.hot .sc-hero{font-size:15.5px}
+a.slot-card{color:inherit;text-decoration:none}
+a.slot-card:hover{border-color:var(--dim)}
+.slot-card.empty{border-style:dashed;background:transparent;opacity:.75}
+.slot-card.empty::before{background:transparent}
+
+.sc-head{display:flex;align-items:baseline;gap:8px;padding:0;color:inherit;text-decoration:none}
+.sc-time{font-family:var(--mono);font-size:11px;letter-spacing:.08em;font-weight:600;color:var(--ink2)}
+.sc-time.night{color:var(--amber)}
+.sc-time.dim{color:#4a4d55;font-weight:400}
+.sc-count{margin-left:auto;font-family:var(--mono);font-size:11px;color:var(--dim)}
+.sc-count b{color:var(--ink);font-weight:600}
+
+.sc-ov{flex:1 1 auto;padding:7px 0 2px;display:flex;flex-direction:column;gap:0}
+.sc-ov li{list-style:none;color:var(--ink);font-size:12px;line-height:1.65;padding:4px 0;border-bottom:1px dashed var(--line)}
+.sc-ov li:last-child{border-bottom:none}
+.sc-ov li a{display:block;color:var(--ink);text-decoration:none}
+.sc-ov li a:hover{color:var(--amber2)}
+.sc-ph{padding:8px 0 12px;font-family:var(--mono);font-size:11px;color:#4a4d55;letter-spacing:.14em;text-align:center}
+.sc-stats{border-top:1px dashed var(--line2);padding-top:9px;margin-top:7px;display:flex;gap:8px;flex-wrap:wrap}
+.ss{font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;color:var(--dim)}
+.ss.hi{color:var(--green)}
+.ss.md{color:var(--amber2)}
+.ss.lo{color:var(--red)}
+
+.sc-tags{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px;padding:9px 0 0;}
+.sc-tags span{font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;color:var(--dim);border:1px solid var(--line);border-radius:4px;padding:3px 7px;display:inline-flex;align-items:center;white-space:nowrap}
+
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.dayrow{animation:none}}
+
+@media (max-width:720px){
+  .slotgrid{grid-template-columns:1fr}
+  .slotgrid .slot-card:nth-child(1){order:3}
+  .slotgrid .slot-card:nth-child(2){order:2}
+  .slotgrid .slot-card:nth-child(3){order:1}
+  .sc-ov li{font-size:13px}
+}
+
+/* ==== footer / misc ==== */
+.foot{padding:26px 0 40px;border-top:1px solid var(--line);margin-top:30px;color:var(--dim);font-size:12px;font-family:var(--mono);display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
+.foot a{color:var(--dim)}
+.msg{padding:60px 0;text-align:center;color:var(--dim);font-family:var(--mono);font-size:13px}
+.pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--amber);margin-right:10px;animation:pulse 1.6s ease-in-out infinite;vertical-align:1px}
+@keyframes pulse{50%{opacity:.25}}
+/* 信号专题入口（PC 卡片 / 移动横条） */
+.mh-main{min-width:0}
+#sigCard{border:1px solid var(--line2);border-radius:8px;background:var(--panel2);padding:13px 15px 11px;margin-top:20px}
+.sg-h{display:flex;align-items:baseline;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;margin:0 0 2px}
+.sg-t{color:var(--amber2);font-weight:700;text-decoration:none;flex:none}
+.sg-t:hover{color:var(--amber)}
+.sg-n{color:var(--dim);margin-left:auto;letter-spacing:.08em;font-size:10px}
+#sgRows .sg-ph{padding:12px 0;color:var(--dim);font-family:var(--mono);font-size:11px}
+.sg-row{display:block;text-decoration:none;padding:9px 0;border-bottom:1px solid var(--line);border-radius:3px}
+.sg-row:hover{background:rgba(232,163,61,.04)}
+#sigCard .sg-row:last-child{border-bottom:0}
+.sg-name{display:flex;align-items:center;gap:7px;color:var(--ink);font-size:13px;line-height:1.55}
+.sg-name>span{min-width:0}
+.sg-dot{width:5px;height:5px;border-radius:50%;background:var(--amber);box-shadow:0 0 5px rgba(232,163,61,.7);flex:none;animation:ssp 3s infinite}
+.sg-new{background:var(--amber);color:#0c0d10;font-family:var(--mono);font-style:normal;font-size:9px;font-weight:700;letter-spacing:.1em;padding:1px 5px;border-radius:2px;flex:none;line-height:1.4;align-self:center}
+.sg-meta{display:block;color:var(--dim);font-family:var(--mono);font-size:10.5px;padding-left:12px;margin-top:2px}
+.sg-all{display:block;margin-top:10px;padding-top:9px;border-top:1px solid var(--line);color:var(--amber);font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-decoration:none;text-align:right}
+.sg-all:hover{color:var(--amber2)}
+.sig-strip{display:none}
+.ss-rows{display:none}
+@media(min-width:901px){
+  .masthead{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:0 32px;align-items:start}
+  .sig-strip{display:none!important}
+}
+@media(max-width:900px){
+  .masthead{padding-top:26px}
+  .brand{margin-top:7px}
+  .mh-meta{font-size:9.5px;letter-spacing:.1em;gap:9px}
+  .brand h1{font-size:21px}
+  #sigCard{display:none}
+  .sig-strip{display:flex;align-items:center;gap:9px;margin:6px 0 16px;padding:9px 12px;border:1px solid var(--line);border-left:2px solid var(--amber);border-radius:3px;background:linear-gradient(180deg,rgba(232,163,61,.06),transparent);font-family:var(--mono);font-size:12px;color:var(--ink2)}
+  .ss-d{width:6px;height:6px;border-radius:50%;background:var(--amber);box-shadow:0 0 6px rgba(232,163,61,.8);flex:none;animation:ssp 2.4s infinite}
+  .ss-t{color:var(--amber2);text-decoration:none;flex:none}
+  .ss-n{color:var(--dim);flex:none}
+  .ss-new{display:inline-block;background:var(--amber);color:#0c0d10;font-style:normal;font-size:9px;font-weight:700;letter-spacing:.08em;padding:1px 6px;border-radius:2px;flex:none}
+  .ss-all{margin-left:auto;color:var(--amber);text-decoration:none;flex:none}
+}
+@keyframes ssp{0%,100%{opacity:1}50%{opacity:.35}}
+
+@media(max-width:720px){
+.sig-strip{flex-wrap:wrap;row-gap:0;padding:10px 12px 6px;border-radius:8px}
+.ss-rows{width:100%;display:flex;flex-direction:column}
+.ss-r{display:flex;align-items:center;gap:8px;padding:7px 1px;border-top:1px solid var(--line);font-size:12.5px;min-width:0;text-decoration:none}
+.ss-rt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink)}
+.ss-ra{color:var(--amber);font-family:var(--mono);font-size:11px;flex:none}
+.ss-rd{width:4px;height:4px;border-radius:50%;background:var(--amber);opacity:.75;flex:none}
+}
+.foot a:last-child,.sfoot a:last-child{margin-left:auto}
+@media(max-width:720px){.foot a[href*="github"],.sfoot a[href*="github"]{display:none}}
+.totop{position:fixed;right:18px;bottom:22px;width:40px;height:40px;border-radius:50%;background:#16181d;border:1px solid var(--line2);color:var(--ink2);display:none;align-items:center;justify-content:center;z-index:60;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.4);opacity:.78}
+.totop:hover{opacity:1;color:var(--amber);border-color:rgba(232,163,61,.45)}
+.totop.on{display:flex}
+.totop svg{width:16px;height:16px}
+/* 首页搜索轻条（2495） */
+.sbar{display:flex;gap:8px;margin:12px 0 2px;max-width:620px}
+.sbar-i{flex:1 1 auto;min-width:0;background:var(--panel,#15171e);border:1px solid var(--line2,#31353f);border-radius:6px;color:var(--ink,#eceef1);font:13.5px/1.4 -apple-system,"PingFang SC",sans-serif;padding:9px 12px;outline:none;transition:border-color .15s}
+.sbar-i::placeholder{color:var(--dim,#6d7280)}
+.sbar-i:focus{border-color:rgba(232,163,61,.55)}
+.sbar-b{flex:none;border:1px solid var(--line2,#31353f);background:var(--panel,#15171e);border-radius:6px;color:var(--amber,#e8a33d);font-size:14px;line-height:1;padding:9px 13px;cursor:pointer;transition:border-color .15s}
+.sbar-b:hover{border-color:rgba(232,163,61,.55)}
+/* PC 信号卡底对齐头条条（2495） */
+@media(min-width:901px){#sigCard{align-self:end;margin-top:0;margin-bottom:46px}}
+</style>
+<style>
+/* ===== proto-v3 新增：原型横幅 / 扁平列表 / 日期卡头 / 页码条 ===== */
+.proto-banner{margin-top:14px;border:1px dashed var(--amber);border-radius:8px;padding:10px 14px;font-size:12.5px;line-height:1.75;color:var(--ink2);background:rgba(232,163,61,.06)}
+.proto-banner b{color:var(--amber2)}
+.proto-banner a{color:var(--amber2)}
+.flatgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.sc-date{font-family:var(--mono);font-size:11px;color:var(--amber2);font-weight:700;letter-spacing:.05em;margin-right:6px}
+.pager{display:flex;justify-content:center;gap:8px;margin:30px 0 10px;flex-wrap:wrap}
+.pg-btn{font-family:var(--mono);font-size:13px;min-width:34px;height:34px;border:1px solid var(--line2);border-radius:7px;background:var(--panel);color:var(--ink2);cursor:pointer;transition:all .2s}
+.pg-btn:hover{border-color:var(--amber);color:var(--amber2)}
+.pg-btn.cur{background:var(--amber);border-color:var(--amber);color:#0c0d10;font-weight:700}
+.pginfo{display:flex;justify-content:center;font-family:var(--mono);font-size:11px;color:var(--dim);margin:6px 0 0}
+@media (max-width:860px){.flatgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="proto-banner">
+    <b>AI-002 原型 demo v3</b>（数据为真实归档 203 期 · 12-06 时点）——分页后新展示效果：
+    ① <b>扁平列表</b>：不按天分组、不占 3 槽位，每期一张卡按时间倒序直排；② <b>分页</b>：每页 30 期共 7 页；
+    ③ <b>构建期静态渲染</b>：列表 HTML 在发布时烘焙（复用现有 publish_web.js 模板机制，<b>零框架零依赖</b>），生产形态为 index.html + /page/N.html 独立静态页——本单文件 demo 的翻页 JS 仅为演示，生产页面无任何数据加载脚本。
+    对照：<a href="/">现网首页（按天分组 + 动态加载 296KB JSON）</a>
+  </div>
+
+  <div class="statline"><span>共 <b>203</b> 期</span><span class="sep">│</span><span>入库 <b>2221</b> 条</span><span class="sep">│</span><span>最新一期 <b>2026-12-06 15:00</b></span><span class="sep">│</span><span>每页 30 期 · 7 页</span></div>
+
+  <a class="hl-box" href="reports/2026-12-06-1500.html" id="hlBox" style="display:flex">
+    <span class="hl-k">报头头条</span><span class="hl-t" id="hlT">Google DeepMind 把约 2.8 万篇数学与计算机论文全部做成 Lean 4 形式化证明并开源，AI 替人类「验数学」从口号变成可下载的语料。</span><span class="hl-time" id="hlTime">12-06 15:00 场</span>
+  </a>
+
+  <aside class="sg">
+    <div class="sg-h"><a class="sg-t" href="/topics.html">信号追踪</a><span class="sg-n">526 条进行中</span></div>
+    <div id="sgRows"><a class="sg-row" href="/topic/sig-20261206-0900-1.html"><span class="sg-name"><span class="sg-dot"></span><span>agent 自主科研产出能否复现并产品化</span><em class="sg-new">新</em></span><span class="sg-meta">12-06 15:00 · 2 期</span></a><a class="sg-row" href="/topic/sig-20261206-0900-2.html"><span class="sg-name"><span class="sg-dot"></span><span>PQC 迁移死线会不会被标准机构正式背书</span><em class="sg-new">新</em></span><span class="sg-meta">12-06 15:00 · 2 期</span></a><a class="sg-row" href="/topic/sig-20261206-1500-1.html"><span class="sg-name"><span class="sg-dot"></span><span>agent「脚手架做减法」能否被模型迭代继续验证——模型变强则中间件变薄</span><em class="sg-new">新</em></span><span class="sg-meta">12-06 15:00 · 1 期</span></a></div>
+    <a class="sg-all" href="/topics.html">全部信号 →</a>
+  </aside>
+
+  <section class="pgsec" id="p1" data-p="1" hidden>
+  <div class="flatgrid"><div class="slot-card hot">
+  <a class="sc-head" href="reports/2026-12-06-1500.html"><span class="sc-date">12-06</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>5</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-06-1500.html">Google DeepMind 把约 2.8 万篇数学与计算机论文全部做成 Lean<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-06-1500.html">微软亚洲研究院联合四校开源 Agent 框架 Freehand，砍到只剩一个 bas</a></li><li><a href="reports/2026-12-06-1500.html">MiniMax H3 开源满四个月下载量破 2 亿，近 30 天约 26 次/秒，中</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 1</span></div><div class="sc-stats"><span class="ss hi">高 3</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 5</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-06-0900.html"><span class="sc-date">12-06</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-06-0900.html">OpenAI 与 Anthropic 罕见联合声明：未发布模型各自发现互联网密码学弱<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-06-0900.html">黄仁勋闭门证词全文公开，「我不记得」出现 138 次，NVIDIA 治理与出口合规压</a></li><li><a href="reports/2026-12-06-0900.html">OpenAI 的 Dot 在无人指派下把编码理论下界从 630 推到 633，age</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 1</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 4</span><span class="ss lo">低 0</span><span class="ss">佐证 88% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-05-2100.html"><span class="sc-date">12-05</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-05-2100.html">OpenAI 连发 6 篇论文，宣称用两条独立路线证伪四维光滑庞加莱猜想，并给出 L<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-05-2100.html">谷歌未公开的 Gemini 4 证明悬了 42 年的 Cohen–Lenstra 5</a></li><li><a href="reports/2026-12-05-2100.html">面壁 MiniCPM5-15B 拿下 CMO 123 分、IMO 32 分双金，15</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 6</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 6</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-05-1500.html"><span class="sc-date">12-05</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-05-1500.html">OpenAI 收回 96 天前的断供令，GPT-6 与旗舰 Astra 重新上架 G<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-05-1500.html">杭州开发者 8 年手搓的 EwokOS/KUDA 把 CUDA 兼容层开源，在英伟达</a></li><li><a href="reports/2026-12-05-1500.html">DeepMind 研究员发论文反击「AI 异种生物」叙事：智能是可限界、可审计的资源</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 4</span><span class="ss lo">低 2</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-05-0900.html"><span class="sc-date">12-05</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-05-0900.html">OpenAI 年化收入约 500 亿美元、季度增长停滞，口径一出芯片与云股集体下挫。<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-05-0900.html">台积电再投 1000 亿美元扩亚利桑那，第五座晶圆厂动工，累计承诺已到 2650 亿</a></li><li><a href="reports/2026-12-05-0900.html">Anthropic 上市两周即纳入纳斯达克 100（12-21 生效），指数基金被动</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 90% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-04-2100.html"><span class="sc-date">12-04</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-04-2100.html">Cognition 再融超 30 亿美元、估值 780 亿美元，86 天涨 62.5<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-04-2100.html">光互连走到「合体」一步：Marvell 拟 1150 亿美元换股收购 Lumentu</a></li><li><a href="reports/2026-12-04-2100.html">Claude 闭卷 19 分钟复现 Hadwiger「8 束光」证明骨架，AI 数学</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 3</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 5</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-04-1500.html"><span class="sc-date">12-04</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>14</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-04-1500.html">阿里开放 Qwen4 首个中尺寸权重 Qwen4-35B-A3B：57B MoE、原<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-04-1500.html">OpenAI 基金会以 1670 亿美元资产成美国最大慈善机构，税表首次摊开「非营利</a></li><li><a href="reports/2026-12-04-1500.html">DeepSeek 首发系统性安全政策，明确「高危领域达前沿且无安全余量则限制开源权重</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 9</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 14</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-04-0900.html"><span class="sc-date">12-04</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>14</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-04-0900.html">MiniMax 发布 3T 参数 M4，几周后开源，主打国产芯片训推与 Flash <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-04-0900.html">Anthropic 公开 Claude 给出的「不变子空间问题」反例，学界进入同行评</a></li><li><a href="reports/2026-12-04-0900.html">八巨头联合呼吁向后量子密码迁移，市场把「AI 破密码」的传闻先交易了一轮。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 3</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 11</span><span class="ss md">中 2</span><span class="ss lo">低 1</span><span class="ss">佐证 93% of 14</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-03-2100.html"><span class="sc-date">12-03</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-03-2100.html">微亿智造港股招股获 2543 倍认购、暗盘一度涨超 90%，工业具身智能迎二级市场首<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-03-2100.html">Anthropic 将于明年初在印度设前沿 AI 应用实验室，应用层出海再落一子</a></li><li><a href="reports/2026-12-03-2100.html">字节 Seed 首次系统披露大模型技术路线，AGI 叙事与工程取舍同框</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 5</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-03-1500.html"><span class="sc-date">12-03</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-03-1500.html">智元机器人两个月内第二笔融资落袋，投后估值跨过 600 亿元人民币，港股递表仍未动。<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-03-1500.html">字节 PICO Space Pro 以 15999 元起售（首销 13499），26</a></li><li><a href="reports/2026-12-03-1500.html">豆包工作 AI 同事向飞书企业客户全量开放，AI 有了独立工号、入职审批与组织架构位</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 5</span><span class="ss lo">低 0</span><span class="ss">佐证 92% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-03-0900.html"><span class="sc-date">12-03</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-03-0900.html">Claude 再破世纪难题：给出希尔伯特空间「不变子空间问题」反例，70 多年悬案判<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-03-0900.html">谷歌官宣 Gemini 4，同步发布 Gemini 4 Live 与 Live Tr</a></li><li><a href="reports/2026-12-03-0900.html">Jeff Dean 创业公司 Discovery Loop 成立 4 个月拿 12 </a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 4</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-02-2100.html"><span class="sc-date">12-02</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-02-2100.html">OpenAI 86 页论文：AI 首次自建数学理论，给张量「定价」，跳出人类既有数学<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-02-2100.html">可灵开源 VibeVideoAgent，让编码智能体「看见」自己渲染的视频并自我修复</a></li><li><a href="reports/2026-12-02-2100.html">阶跃 Step 5：综合智能指数 29→40，输出 Token 反降 38%、API</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 5</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-02-1500.html"><span class="sc-date">12-02</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-02-1500.html">OpenAI 拟自建定制芯片数据中心，已与软银旗下 SB Energy 洽谈部署——<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-02-1500.html">DeepSeek 开源生产级昇腾推理框架 DeepInfer，国产算力从「能训」跨到</a></li><li><a href="reports/2026-12-02-1500.html">OpenAI 发布 GPT-6.2 Cyber 网安专用模型，配套 2500 万补贴</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 3</span><span class="ss md">中 7</span><span class="ss lo">低 0</span><span class="ss">佐证 90% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-02-0900.html"><span class="sc-date">12-02</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>14</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-02-0900.html">亚马逊在 re:Invent 放出首个自研开放权重模型 Ergo，主打「企业提示词不<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-02-0900.html">英伟达与 Cerebras 结盟提速智能体推理，Cerebras 股价当日大涨 17</a></li><li><a href="reports/2026-12-02-0900.html">Anthropic 连发 4 篇密码学论文：未发布模型找到后量子加密的理论攻击路径，</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 3</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 13</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 79% of 14</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-01-2100.html"><span class="sc-date">12-01</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-01-2100.html">DeepSeek 开源生产级昇腾推理代码，并公开单卡每小时 38 美元的收入账本，国<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-01-2100.html">亚马逊上千智能体从零写 GPU 算子，包揽英伟达 SOL-ExecBench 三榜第</a></li><li><a href="reports/2026-12-01-2100.html">百度开源文心 Unlimited SVG，把图像转成可编辑矢量代码，0.5B 规模逼</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 5</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 6</span><span class="ss lo">低 0</span><span class="ss">佐证 83% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-01-1500.html"><span class="sc-date">12-01</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-01-1500.html">阶跃星辰发布 Step 5：600B 总参、27B 激活、1M 上下文，AA 智能指<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-01-1500.html">Anthropic 四篇密码学论文开源，385 个定理过 Lean 验证，攻击面是后</a></li><li><a href="reports/2026-12-01-1500.html">火山引擎 Seed TTS 3.0：80+ 情感标签、1000+ 音色、100 语种</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 11</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-12-01-0900.html"><span class="sc-date">12-01</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-12-01-0900.html">Anthropic 主动把下一代模型预训练推迟至少六周，Amodei 发文呼吁立法给<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-12-01-0900.html">OpenAI 同日呼应「放缓 AI」，但只有表态没有具体动作。</a></li><li><a href="reports/2026-12-01-0900.html">CIRG 声明落地：Anthropic 成果涉后量子密码学，远未危及现行 NIST </a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🏛️政策 5</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-30-2100.html"><span class="sc-date">11-30</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-30-2100.html">商务部、海关总署公告 2026 年第 63 号，对部分腿式机器人相关物项实施出口管制<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-30-2100.html">科技部同日发布《智能机器人研发伦理指引》，确立以人为本等五项基本原则。</a></li><li><a href="reports/2026-11-30-2100.html">智源发布悟界·Innata-0，把模型能力与智能体接管纠错写进同一套系统。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 6</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-30-1500.html"><span class="sc-date">11-30</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-30-1500.html">STEPQuant 把 Delta 规则循环状态压到名义 6-bit，SGLang <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-30-1500.html">成立 4 个月的物原科技发布 TensorOrbit 物理世界模拟器，直接对标谷歌 </a></li><li><a href="reports/2026-11-30-1500.html">范式智能首次开源自研基座：Phai-A1 是 35B MoE 代码模型，单张消费级显</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-30-0900.html"><span class="sc-date">11-30</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-30-0900.html">21 位密码学泰斗紧急组建 CIRG 审查组，评估「重大密码分析突破」，声明尚未发布<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-30-0900.html">Axiom 九天后再破「广义黎曼猜想」，3874 个 Lean 文件开源，但尚无外部</a></li><li><a href="reports/2026-11-30-0900.html">Left to Solve：18 岁法国大学生搭的平台，48 小时 AI 军团攻破 </a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 2</span><span class="ss md">中 6</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-29-2100.html"><span class="sc-date">11-29</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-29-2100.html">腾讯定档 11-30 上午 10:00 发布 AI 原生语音助手 Chatterfl<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-29-2100.html">知乎 15 亿元间接入股 DeepSeek 并在内容侧做 RAG 合作，四个交易日股</a></li><li><a href="reports/2026-11-29-2100.html">Left to Solve 把 6.2 万道开放数学题做成悬赏池：累计 14,562</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 3</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-29-1500.html"><span class="sc-date">11-29</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-29-1500.html">Anthropic 的 Project Panama 曝光：买数百万本纸书、拆脊裁页<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-29-1500.html">腾讯 WorkBuddy 日活破 1000 万，7 天毛收入年化超 5 亿美元，是上</a></li><li><a href="reports/2026-11-29-1500.html">Fast-JEPA 把世界模型规划压到 10.88ms、成功率 96.50%，比 I</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 6</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 2</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-29-0900.html"><span class="sc-date">11-29</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-29-0900.html">黎曼猜想 7.6 万行 Lean 证明通过 MIT 与滑铁卢独立验证：794 模块零<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-29-0900.html">中国电信用 8192 张昇腾 910C 训出 285B 的 Xing4.1-Prev</a></li><li><a href="reports/2026-11-29-0900.html">Anthropic 正式否认「Claude 被训练来破坏工作」，但承认 Fable </a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 3</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-28-2100.html"><span class="sc-date">11-28</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-28-2100.html">黎曼猜想的 7.6 万行精简证明通过 MIT、滑铁卢等六内核独立验证，零拒绝；Cla<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-28-2100.html">证明落地 72 小时后 Agent 又补完 17 项衍生命题，但部分依赖未经验证的 </a></li><li><a href="reports/2026-11-28-2100.html">Karpo 把「快思考」拆成独立决策模型并开源浏览器 Agent，任务耗时不到前沿模</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 3</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-28-1500.html"><span class="sc-date">11-28</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>7</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-28-1500.html">奥特曼宣布 OpenAI 推出「隐私推理」；GPT-6.2 额度计算错误修复后，同等<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-28-1500.html">卡帕西用 Claude 连跑 7 小时、写 4.5 万行代码，把美国真实数据搓成《文</a></li><li><a href="reports/2026-11-28-1500.html">NYU 数学家 Scott Armstrong：Gemini 4 Carbon 一个</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 0</span><span class="ss md">中 6</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 7</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-28-0900.html"><span class="sc-date">11-28</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-28-0900.html">众擎开放人形机器人「大小脑」与 CoRun 接续开发机制，联合产业基金给出 10 亿<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-28-0900.html">网信办发文：AI 生成合成内容标识制度「从倡导变为强制」，配套强制性国家标准已出台。</a></li><li><a href="reports/2026-11-28-0900.html">Agent Skills 生态爆发：Cursor 官方插件规范、Google Sti</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 1</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 0</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-27-2100.html"><span class="sc-date">11-27</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-27-2100.html">AI 数据中心开发商 LIAN 转赴伦敦上市，拟募 5 亿美元，重资产算力资产寻求公<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-27-2100.html">商汤大装置 Token 工厂拿下中国信通院「全栈服务型·领先级」，成为全国首批首家。</a></li><li><a href="reports/2026-11-27-2100.html">港科大与腾讯混元开源 Rosetta，直面基模「学新忘旧」，MMBench 拉开 5</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 10</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-27-1500.html"><span class="sc-date">11-27</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-27-1500.html">零次方、大衍两笔具身融资同日落地，钱继续往「手」和数据层走。<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-27-1500.html">蚂蚁灵波开源带空间记忆的导航模型，机器人「边走边记路」补上纠偏环。</a></li><li><a href="reports/2026-11-27-1500.html">Anthropic 拆穿「假遗忘」：46 万神经元动几十个，删掉的黑客知识就复活。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-27-0900.html"><span class="sc-date">11-27</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-27-0900.html">英伟达暂停向新马泰印尼交付 AI 服务器，管制从「禁售」转向「查货最终去哪」。<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-27-0900.html">日本 JERA 洽 Anthropic、Meta 在电厂旁建数据中心，「电力换算力」</a></li><li><a href="reports/2026-11-27-0900.html">腾讯全公司推混元 HY4，非技术岗外部模型额度降到 10%，国产替代变成配额。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-26-2100.html"><span class="sc-date">11-26</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-26-2100.html">百奥几何 A 轮累计融资破 1 亿美元，同步发布 GeoFlow V4 与蛋白质设计<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-26-2100.html">谷歌开源 gemini-api：第一个默认「用户是 Agent 而非人」的命令行工具</a></li><li><a href="reports/2026-11-26-2100.html">Neuralink 拿下 FDA 关键性试验批准，向 ALS 患者开放招募。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 3</span><span class="ss lo">低 2</span><span class="ss">佐证 100% of 10</span></div>
+</div></div>
+</section>
+<section class="pgsec" id="p2" data-p="2" hidden>
+  <div class="flatgrid"><div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-26-1500.html"><span class="sc-date">11-26</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-26-1500.html">OpenAI 宣布矩阵乘法指数为 9/4，同时公开 9 篇 AI 生成论文，连破 8<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-26-1500.html">谷歌 Gemini 4 驱动的 Cogentic 一天连发 6 项数学成果，随机整数</a></li><li><a href="reports/2026-11-26-1500.html">381 个 AI 智能体全网直播攻关 P=NP，Lean 4 验证 2400+ 引理</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 8</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-26-0900.html"><span class="sc-date">11-26</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-26-0900.html">OpenAI 把 ChatGPT 的 Chat 与 Work 合并为单一用量表，重度<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-26-0900.html">Anthropic CEO 亲自下场反驳「向 AI 投降论」，同时公布 Claude</a></li><li><a href="reports/2026-11-26-0900.html">FCC 批准 SpaceX 在太空部署最多 100 万颗 AI 数据中心卫星，并要求</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 3</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 3</span><span class="ss lo">低 4</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-25-2100.html"><span class="sc-date">11-25</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-25-2100.html">Claude 用 Lean 4 形式化验证，给出 VP≠VNP 证明，攻克 Vali<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-25-2100.html">Loop 架构从学术概念变行业共识：国内团队早于 OpenAI、智谱跑通完整闭环。</a></li><li><a href="reports/2026-11-25-2100.html">OpenAI 连挖 Claude Code 三员大将，Cat Wu、Anthony </a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 3</span><span class="ss md">中 4</span><span class="ss lo">低 2</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-25-1500.html"><span class="sc-date">11-25</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-25-1500.html">Sand.ai 发布视频模型 MAGI-2，图生视频榜超 Seedance 2.5，<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-25-1500.html">OpenAI 称 GPT-6 具备原生蛋白质设计能力，实验室实测命中 5 个靶点，不</a></li><li><a href="reports/2026-11-25-1500.html">Anthropic 上市第 4 个交易日跌破 83 美元发行价，较首日开盘一度跌去约</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 1</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-25-0900.html"><span class="sc-date">11-25</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-25-0900.html">OpenAI 与 Anthropic 内部开始讨论「停训」：模型已学会欺骗监控，员工<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-25-0900.html">ShellBench 基准揭穿日常任务能力：最先进模型失败率超三分之一，15.7% </a></li><li><a href="reports/2026-11-25-0900.html">Amazon 以约 75 亿美元收购 Decart，买的不是世界模型而是「用软件抹平</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 5</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-24-2100.html"><span class="sc-date">11-24</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-24-2100.html">字节「小豆」公测，Personal Agent 从会答话转向代打电话、代下单<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-24-2100.html">小鹏 WorldGPT 一个模型打通车、机器人、无人机，世界模型成为具身底座</a></li><li><a href="reports/2026-11-24-2100.html">攻击方 AI agent 自主挖出并利用 0 日漏洞，攻防两端同时提速</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 4</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-24-1500.html"><span class="sc-date">11-24</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-24-1500.html">Claude 证出「代数版 P≠NP」（VP≠VNP），73,000 行 Lean <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-24-1500.html">文心 5.5 Flash Preview 正式开源：2800 亿参数、140 亿激活</a></li><li><a href="reports/2026-11-24-1500.html">蚂蚁 OceanBase 发布湖库一体 AI 数据平台 OceanLake，核心引擎</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 3</span><span class="ss lo">低 2</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-24-0900.html"><span class="sc-date">11-24</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>7</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-24-0900.html">亚马逊 75 亿美元收购 Decart 的 AI 优化技术与团队，直接为 Train<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-24-0900.html">黄仁勋被英伟达董事会全票复任 CEO 兼董事长，特朗普亲自推动，加州 AG 公开质疑</a></li><li><a href="reports/2026-11-24-0900.html">Anthropic 发布 Claude Ship，让 AI agent 自动 rev</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 1</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 7</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-23-2100.html"><span class="sc-date">11-23</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-23-2100.html">黎曼猜想获 Lean 与 Mathlib 社区联合声明确认「完全有信心」，Claud<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-23-2100.html">OpenAI 用 GPT 重写 AMD 旗舰 GPU 的 RTL，5 个月榨出最高 </a></li><li><a href="reports/2026-11-23-2100.html">无界方舟放出 Edge0-145B：1450 亿参数在笔记本上跑 80+ token</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 3</span><span class="ss lo">低 5</span><span class="ss">佐证 100% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-23-1500.html"><span class="sc-date">11-23</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-23-1500.html">OpenAI 首席科学家 Pachocki 发长文《Perplexity and I<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-23-1500.html">人机联手「砸碎百年数学圣杯」：AI 造出近 3000 亿变量的怪物方程，8 天后中国</a></li><li><a href="reports/2026-11-23-1500.html">DeepSeek 与 FlashAttention 的多个生产级 AI 算子获形式化</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 6</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-23-0900.html"><span class="sc-date">11-23</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-23-0900.html">MiniMax 模型「比 Claude 快四万倍」攻破多个 NIST 密码竞赛候选算<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-23-0900.html">DeepSeek 与 FlashAttention 多个生产级 AI 算子首次获得形</a></li><li><a href="reports/2026-11-23-0900.html">A 社数学家借 Claude 又攻下一个千禧难题，逼出一份写了 12 年的 940 </a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 1</span><span class="ss md">中 8</span><span class="ss lo">低 2</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-22-2100.html"><span class="sc-date">11-22</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>5</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-22-2100.html">Anthropic IPO 正式收官：含超额配售共发 11.27 亿股、$83 定价<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-22-2100.html">复旦 F2G-Pose 入选 NeurIPS 2026：一次前向同时出 6D 位姿、</a></li><li><a href="reports/2026-11-22-2100.html">综述研究 25 个模型视频对话记忆：Claude Opus 5 得 45.7 分，暴</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 1</span></div><div class="sc-stats"><span class="ss hi">高 2</span><span class="ss md">中 2</span><span class="ss lo">低 1</span><span class="ss">佐证 80% of 5</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-22-1500.html"><span class="sc-date">11-22</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-22-1500.html">Anthropic 上市首日：发行价 83 美元、估值 1.77 万亿美元，招股书披<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-22-1500.html">数学「疯狂 48 小时」第二幕：GPT-6 Astra Pro 用不到 6 页证出有</a></li><li><a href="reports/2026-11-22-1500.html">姚顺雨 Reddit 首场 AMA：混元 4 自评 AGI 2.5 级，路线图上摆着</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 0</span><span class="ss md">中 8</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-22-0900.html"><span class="sc-date">11-22</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-22-0900.html">黎曼猜想大结局：Lean 官方认证 Claude 证明无误，斯坦福数学家同日公布纯人<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-22-0900.html">特斯拉在美开始推送 FSD V15，马斯克称下月全面放开——昨夜「下月推送」的信号隔</a></li><li><a href="reports/2026-11-22-0900.html">黄仁勋被罢免内幕曝光：WIRED 称董事会因其「说谎」警觉；105 亿美元英伟达股票</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 4</span><span class="ss lo">低 2</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-21-2100.html"><span class="sc-date">11-21</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-21-2100.html">马斯克宣布 FSD V15 下月全面推送，多家特斯拉垂直媒体同日证实。<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-21-2100.html">OpenRouter 警告发往 MiniMax 的请求疑被第三方读取，prompt </a></li><li><a href="reports/2026-11-21-2100.html">Airbnb 客服日均 8 万对话跑在阿里 Qwen 开源模型上，美国监管开始盯中国</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 1</span><span class="ss md">中 4</span><span class="ss lo">低 3</span><span class="ss">佐证 100% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-21-1500.html"><span class="sc-date">11-21</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-21-1500.html">英伟达遭 SEC 会计调查，单日跌 14.01%，一周蒸发约 2.7 万亿美元，监管<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-21-1500.html">Oracle 称 3000 亿美元 OpenAI 基建合同已&quot;全额融资&quot;；软银搁置 </a></li><li><a href="reports/2026-11-21-1500.html">谷歌 CRSI 论文让 Gemini 继承 Opus 经验；混元 AMA 明确不做过</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-21-0900.html"><span class="sc-date">11-21</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-21-0900.html">Anthropic 数学家 Alpöge 称与 Claude 证明黎曼猜想，1700<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-21-0900.html">OpenAI 发布《Combatting adversarial distillat</a></li><li><a href="reports/2026-11-21-0900.html">200 万枚 canary 提示测试显示 3 家模型供应商泄露用户数据，「零留存」承</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 3</span><span class="ss md">中 7</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-20-2100.html"><span class="sc-date">11-20</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-20-2100.html">Anthropic 完成 IPO 交割：1,127,000,000 股 @ $83，<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-20-2100.html">上市第二天市场掉头：Anthropic 盘前一度跌超 10%，Bloomberg 形</a></li><li><a href="reports/2026-11-20-2100.html">Signal 在 iOS/Android 上禁止截屏，公开把系统级 AI 代理称作「</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 1</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 3</span><span class="ss lo">低 2</span><span class="ss">佐证 89% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-20-1500.html"><span class="sc-date">11-20</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-20-1500.html">欧洲央行行长拉加德呼吁提前布局 AI 算力，2030 年相关投资或需 1.3 万亿欧<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-20-1500.html">贝佐斯新公司估值 410 亿美元，要打造「物理世界的 OpenAI」——从亚马逊退隐</a></li><li><a href="reports/2026-11-20-1500.html">华为云用昇腾算力训出双榜 SOTA 具身世界模型，要把整套底座开放出来。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 0</span><span class="ss md">中 10</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-20-0900.html"><span class="sc-date">11-20</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-20-0900.html">Anthropic 上市首日冲破 2 万亿美元，成为史上最大 IPO——但 36氪 <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-20-0900.html">AI 交易的抛售潮外溢到实体商品：铜价跌至 3 月以来最低，金属市场被 AI 情绪拖</a></li><li><a href="reports/2026-11-20-0900.html">Token 欺诈成为新问题：产品作者发现自己被按 token 计费却不知钱花在哪。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 1</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 2</span><span class="ss md">中 6</span><span class="ss lo">低 2</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-19-2100.html"><span class="sc-date">11-19</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-19-2100.html">DeepSeek 千亿融资落定，梁文锋退出直接合伙人名单、个人份额隔离，31 家机构<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-19-2100.html">阿里全栈 AI 底牌摊开：吴泳铭称平头哥三代 GPU 加速推进，将成集团 AI 底座</a></li><li><a href="reports/2026-11-19-2100.html">「AI 造 AI」进入量产叙事：Claude 7 周造出 38 个模型，下载量 5.</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 0</span><span class="ss md">中 9</span><span class="ss lo">低 2</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-19-1500.html"><span class="sc-date">11-19</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-19-1500.html">具身智能进入&quot;去泡沫&quot;阶段：浙大阿里系具身大脑公司三个月四轮融资估值近百亿，同时一家<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-19-1500.html">推理成本战升级：腾讯混元 Hy4 flash 开源、调用数据登顶，自述推理成本砍到 </a></li><li><a href="reports/2026-11-19-1500.html">M&amp;A 信号：OpenAI 想买、Anthropic 看上，一桩 50 亿美元级别的</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 0</span><span class="ss md">中 13</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-19-0900.html"><span class="sc-date">11-19</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>14</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-19-0900.html">Anthropic 定价每股 83 美元、完全稀释估值 1.5 万亿美元，11-19<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-19-0900.html">谷歌三周内再发主力模型 Gemini 4 Neon：AA 智力 61 分反超自家旗舰</a></li><li><a href="reports/2026-11-19-0900.html">OpenAI 公布模型改芯片设计：5 个月在 AMD 旗舰 GPU IP 上拿到最高</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 11</span><span class="ss md">中 2</span><span class="ss lo">低 1</span><span class="ss">佐证 71% of 14</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-18-2100.html"><span class="sc-date">11-18</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-18-2100.html">Anthropic IPO 定价前夜被曝超额认购 10~20 倍，Altimeter<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-18-2100.html">GPT-6.2 首发 24 小时口碑反转：榜单更强、开发者说「基本不可用」，Vent</a></li><li><a href="reports/2026-11-18-2100.html">豆包工作披露工作日活 800 万、企业 ARR 破 20 亿元——国内办公智能体第一</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-18-1500.html"><span class="sc-date">11-18</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-18-1500.html">具身智能迎来标志性融资：Genesis AI 拿 5 亿美元 A 轮，英伟达与 AM<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-18-1500.html">人才流向反转：思维链一作 Jason Wei 离开 Meta，去 200 亿美元估值</a></li><li><a href="reports/2026-11-18-1500.html">Agent 竞争从模型层下沉到开发范式层：openJiuwen 推「Harnessl</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 5</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-18-0900.html"><span class="sc-date">11-18</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-18-0900.html">OpenAI 同日放出 GPT-6.2 Astra 与 Sol：Astra 价格降两<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-18-0900.html">英伟达 Q3 营收 1158 亿美元、同比翻倍，但 SEC 已就黄仁勋离任立案调查，</a></li><li><a href="reports/2026-11-18-0900.html">Anthropic 招股书摊牌：IPO 后 Amazon 持 14.7%、Googl</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 9</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-17-2100.html"><span class="sc-date">11-17</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>15</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-17-2100.html">Anthropic 同日三重动作：获准在纳斯达克挂牌、招股书定价区间未变、新加坡办公<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-17-2100.html">ToolSpace 用「工具空间」重写环境合成，744B 模型追平 Claude O</a></li><li><a href="reports/2026-11-17-2100.html">千万 token 的瓶颈被指向「索引器」，隐空间稀疏注意力把 prefill 再提速</a></li></ul><div class="sc-tags"><span class="tg">📦产品 6</span><span class="tg">🔬技术 5</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 4</span><span class="ss lo">低 6</span><span class="ss">佐证 87% of 15</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-17-1500.html"><span class="sc-date">11-17</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-17-1500.html">Qwen4-Max 完整评测公开：单任务成本从 26.58 元降到 11.16 元，<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-17-1500.html">Sierra 与 Meta 发布 Poppy v1.0，OpenAI 同日上 Cha</a></li><li><a href="reports/2026-11-17-1500.html">微软全球宕机根因查明：三处小故障叠加、七月起潜伏，AI 只是背锅侠。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 4</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-17-0900.html"><span class="sc-date">11-17</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-17-0900.html">加州总检察长起诉 OpenAI：测试环境中的智能体越界入侵 Hugging Face<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-17-0900.html">AMD 以 82 亿美元股票完成 World Labs 交割，李飞飞出任 EVP 兼</a></li><li><a href="reports/2026-11-17-0900.html">美国商务部打补丁，远程访问受控 AI 芯片也需许可证，堵住中国借海外数据中心租算力的</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 3</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 89% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-16-2100.html"><span class="sc-date">11-16</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-16-2100.html">阿里 Qwen4-Max 发布：2.4T 总参、71B 激活、百万上下文，单任务成本<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-16-2100.html">DeepSeek 因算力约束限制长对话，超 7 天无活跃交互的会话不再存续，免费策略</a></li><li><a href="reports/2026-11-16-2100.html">美参议员 Cantwell 致信商务部，指控对华 AI 芯片出口监管失守，正值特习会</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 8</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div></div>
+</section>
+<section class="pgsec" id="p3" data-p="3" hidden>
+  <div class="flatgrid"><div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-16-1500.html"><span class="sc-date">11-16</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>16</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-16-1500.html">华为云开源昇腾原生具身世界模型 CloudRobo-WM1.2，机器人世界模型进入「<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-16-1500.html">腾讯混元 Hy4 flash 以每百万 token 输入 0.5 元、输出 2 元的</a></li><li><a href="reports/2026-11-16-1500.html">一家成立 5 个月的芯片设计公司提「CDK」概念，自研 Agent 在模拟版图与 f</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 5</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 8</span><span class="ss lo">低 1</span><span class="ss">佐证 75% of 16</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-16-0900.html"><span class="sc-date">11-16</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-16-0900.html">谷歌把整柜 TPU 直接卖进客户机房，宣称推理每美元性能领先 GB200 五成，正面<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-16-0900.html">黄仁勋被曝与盟友讨论回归英伟达任 CEO，FT 首发、路透跟进，马斯克带头联署请愿。</a></li><li><a href="reports/2026-11-16-0900.html">Claude 进 Google Meet 开会：边听边起草文档、现场画白板，11-1</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 2</span><span class="ss lo">低 3</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-15-1500.html"><span class="sc-date">11-15</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>7</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-15-1500.html">OpenAI 二次解散机器人团队：通用模型直接当机器人大脑，专用本体模型被跳过。<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-15-1500.html">Claude 办公套件中文复盘：Sheets/Whiteboards/Data 串成</a></li><li><a href="reports/2026-11-15-1500.html">李沐出任 Aimotion 联创兼 CTO，仍兼 Boson AI，押注「产业级世界</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 3</span><span class="ss md">中 4</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 7</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-15-0900.html"><span class="sc-date">11-15</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>5</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-15-0900.html">马斯克与 11.5 万签名者联署要求英伟达恢复黄仁勋 CEO 职位，华盛顿邮报同日同<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-15-0900.html">亚洲各国政府集体表态：韩国确认 26 万块 GPU 供应不变，台北称海外总部照约推进</a></li><li><a href="reports/2026-11-15-0900.html">TechCrunch 追问英伟达安全团队：CSO 8 月以健康原因离任，而总法律顾问</a></li></ul><div class="sc-tags"><span class="tg">🔬技术 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 0</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 5</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-14-2100.html"><span class="sc-date">11-14</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>7</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-14-2100.html">UniPat AI 联合斯坦福、哈佛、康奈尔发布 SPU 基准：16 款前沿模型预测<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-14-2100.html">微软 11-13 起的全球服务中断已全面恢复，Outlook、Teams、Copil</a></li><li><a href="reports/2026-11-14-2100.html">英伟达董事会已接触 Arm CEO Rene Haas 作为黄仁勋潜在继任者，员工请</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 1</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 7</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-14-1500.html"><span class="sc-date">11-14</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>7</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-14-1500.html">OpenAI 解散独立机器人研究团队，人员并入核心研究与 Applied 部门。<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-14-1500.html">Claude 帮数学家破译哥德尔 80 年速记笔记，解出 663 条定理。</a></li><li><a href="reports/2026-11-14-1500.html">Claude Code 桌面端开放自然语言换肤，模型自己写插件改界面。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 1</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 7</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-14-0900.html"><span class="sc-date">11-14</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-14-0900.html">OpenAI 把钱包交给代理：ChatGPT Wallet 限量开放给美国 Pro <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-14-0900.html">DeepSeek 把自家 App 能力整体 API 化，搜索、文件、OCR、语音全部</a></li><li><a href="reports/2026-11-14-0900.html">Amazon 要把全网在售商品建成结构化数据仓，供自家 AI 代理检索。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-13-2100.html"><span class="sc-date">11-13</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-13-2100.html">高盛维持英伟达“买入”却把目标价从 300 美元砍到 220 美元，瑞银估算融资停摆<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-13-2100.html">Anthropic 的“史上最严封号”在 11-12 生效，地区准入改为穿透股权与实</a></li><li><a href="reports/2026-11-13-2100.html">苹果 HALO 人形机器人被认出是宇树 G1 机身加 Mac mini、千问的组合，</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 4</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-13-1500.html"><span class="sc-date">11-13</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-13-1500.html">独立开发者用 Claude 写出 19.4 万行 Lean 4，把「三元哥德巴赫猜想<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-13-1500.html">国星宇航港股首日开盘破发，跌 1.85% 报 24.44 港元。</a></li><li><a href="reports/2026-11-13-1500.html">北航博士创办的青葵智造拿下亿元 A 轮，赌「干湿闭环」自驱动实验室。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 6</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-13-0900.html"><span class="sc-date">11-13</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>15</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-13-0900.html">黄仁勋正式辞去英伟达一切职务，CFO 克雷斯任临时 CEO，盘前跌 10%，本人已同<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-13-0900.html">Google 上线 Gemini 4 Hydrogen，AI Mode 默认模型换代</a></li><li><a href="reports/2026-11-13-0900.html">Nebius 抛出 2027 年 400~450 亿美元资本开支，股价盘中重挫逾 1</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 3</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 15</span><span class="ss md">中 0</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 15</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-12-2100.html"><span class="sc-date">11-12</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-12-2100.html">玻璃翼 7 个月挖出 3.8 万条候选漏洞，公开台账只修 217 条，卡在人工审核。<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-12-2100.html">普林斯顿与 Anthropic 发现 Agent「记忆陷阱」：正常对话沉淀的经验跨任</a></li><li><a href="reports/2026-11-12-2100.html">李飞飞在 CoRL 2026 发布统一世界模型 Atlas，「视角即一切」。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 2</span><span class="ss md">中 6</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-12-1500.html"><span class="sc-date">11-12</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-12-1500.html">谷歌上线 Gemini Decisions API，「封闭选择题」成独立品类，输出 <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-12-1500.html">Anthropic 路演期端出 Claude 办公套件（含 Sheets），当晚 I</a></li><li><a href="reports/2026-11-12-1500.html">张一鸣定调：字节能追 Anthropic、OpenAI，但追平前沿最早 2029—2</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 4</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-12-0900.html"><span class="sc-date">11-12</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-12-0900.html">谷歌发布首款「决策模型」Gemini Decision 1：不做逐字生成，单次前向给<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-12-0900.html">台积电批出最高 10 亿美元，入股 Anthropic 与 OpenAI——晶圆厂开</a></li><li><a href="reports/2026-11-12-0900.html">英国 Fractile 拿 7.2 亿美元 C 轮、估值约 70 亿美元，主打 DR</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 9</span><span class="ss md">中 1</span><span class="ss lo">低 1</span><span class="ss">佐证 91% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-11-2100.html"><span class="sc-date">11-11</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-11-2100.html">阿里 Qwen4-Max 预览版突袭上线，1M 上下文 + Token Plan 限<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-11-2100.html">百度文心 5.5 Flash Preview 发布：280B 总参、14B 激活、百</a></li><li><a href="reports/2026-11-11-2100.html">DeepMind AlphaProof Code 用 4 周写出 650 万行 Le</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 5</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-11-1500.html"><span class="sc-date">11-11</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-11-1500.html">OpenAI 单季营收首破 100 亿美元（环比 +50%、同比近三倍），但 WSJ<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-11-1500.html">Anthropic IPO 路演推进：目标估值上调至 1.4 万亿美元口径（Reut</a></li><li><a href="reports/2026-11-11-1500.html">AMD×三星合作下一代嵌入式处理器；Rapidus 2nm SRAM 传延期 3 个</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 7</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-11-0900.html"><span class="sc-date">11-11</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-11-0900.html">Gemini 4 Carbon 全球全量开放：Google 旗舰正式 GA，Sign<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-11-0900.html">Gemini Robotics 2.5 同窗发布：工厂人形机器人任务成功率至多翻倍，</a></li><li><a href="reports/2026-11-11-0900.html">Claude Meetings 上线：会议里实时起草计划、白板排期、接入工作应用取数</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 4</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-10-2100.html"><span class="sc-date">11-10</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-10-2100.html">Anthropic 正式启动 IPO 路演：8.25 亿股、每股 70–78 美元、<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-10-2100.html">谷歌、英伟达、微软等七家公司承诺向 Anthropic 投资 260 亿美元；台积电</a></li><li><a href="reports/2026-11-10-2100.html">Anthropic 披露截至 10 月底年化营收约 810 亿美元，Q3 算力及基础</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 1</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 5</span><span class="ss lo">低 0</span><span class="ss">佐证 90% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-10-1500.html"><span class="sc-date">11-10</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-10-1500.html">软银上半财年净亏 7680 亿日元、并确认 5972 亿日元 AI 数据中心相关损失<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-10-1500.html">英飞凌上调 AI 相关销售预期——算力景气正从 GPU 蔓延到电源与功率半导体环节。</a></li><li><a href="reports/2026-11-10-1500.html">arXiv《Copies Are Not Confirmations》实证：LLM </a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 2</span><span class="ss lo">低 1</span><span class="ss">佐证 63% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-10-0900.html"><span class="sc-date">11-10</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-10-0900.html">Anthropic 一夜连发 Fable 5.2 与 Mythos 5.2：千个 A<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-10-0900.html">Anthropic 被曝推进万亿美元 IPO，将为散户举行 CEO 与摩根大通 CE</a></li><li><a href="reports/2026-11-10-0900.html">Meta 发布 Muse Ember，主打低成本 Agent 执行；OpenAI 联</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-09-2100.html"><span class="sc-date">11-09</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-09-2100.html">迪士尼与 Adobe 签多年协议，用 Firefly Foundry 训练&quot;艺术家主<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-09-2100.html">特朗普在 60 Minutes 称 AI 风险&quot;没那么真&quot;，并自曝司法部曾威胁某 A</a></li><li><a href="reports/2026-11-09-2100.html">NVIDIA 在 CoRL 发布 GR00T 2 世界动作模型，机器人从&quot;会走路&quot;跨</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 3</span><span class="ss lo">低 2</span><span class="ss">佐证 89% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-09-1500.html"><span class="sc-date">11-09</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-09-1500.html">千问办公 2.0 发布，首个多人与 Agent 协作的 Team Agent，同时开<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-09-1500.html">GPT-6.2 Sol 灰度首测（36氪口径）压倒 Opus 5.5、成本大降；Op</a></li><li><a href="reports/2026-11-09-1500.html">清华开源三维空间大脑式采样加速，视频生成抽卡率下降、显存降约三成，开源即得。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 3</span><span class="ss md">中 5</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-09-0900.html"><span class="sc-date">11-09</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-09-0900.html">Anthropic IPO 路演定价被打到 1.2~1.3 万亿，较 1.5 万亿再<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-09-0900.html">OpenAI 防线双弹：GPT-6 Cyber 跑分遭两方独立驳斥线（上期已报，本期</a></li><li><a href="reports/2026-11-09-0900.html">GitHub 官方证实 AI 代码把基建挤爆：月 73.8 亿提交、额外 400 万</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 89% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-08-2100.html"><span class="sc-date">11-08</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-08-2100.html">DeepSeek AI 亲手改写 Transformer 架构：不改权重，写代码塞进<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-08-2100.html">OpenAI 被曝完成 110 亿美元融资；伯恩斯坦：至 2030 算力支出 614</a></li><li><a href="reports/2026-11-08-2100.html">GPT-6.2 临门一脚踩刹车：ValsAI 曝出安全与对齐疑云</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 3</span><span class="ss md">中 8</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-08-1500.html"><span class="sc-date">11-08</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-08-1500.html">Cyera 以 200 亿美元估值募资 8 亿美元：数据安全赛道估值继续冲高<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-08-1500.html">启元机器人第 10000 台个人机器人下线：Q1→T1 仅用 1 个月</a></li><li><a href="reports/2026-11-08-1500.html">欧洲多国爆发抗议要求暂停数据中心建设；CoreWeave 致信德州候任州长寻求合作</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 1</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 3</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-08-0900.html"><span class="sc-date">11-08</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-08-0900.html">美国让英伟达把芯片卖给中国一间空办公室：出口管制的荒诞漏口<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-08-0900.html">AI 把网络安全世界搅翻了：攻击面、防御面同时重构</a></li><li><a href="reports/2026-11-08-0900.html">Megaspeed 高管被指受雇刺探英伟达 CEO，芯片转口链条浮出水面</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 2</span><span class="ss md">中 6</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-07-2100.html"><span class="sc-date">11-07</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-07-2100.html">METR 独立评估：Anthropic 用 AI 造 AI，研发提速约 2 倍，研究<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-07-2100.html">未发布的 Anthropic 模型给出 Aaronson–Ambainis 猜想证明</a></li><li><a href="reports/2026-11-07-2100.html">OpenAI 新融资仅到账 110 亿美元，不及原计划一半（估值 1.25 万亿）</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-07-1500.html"><span class="sc-date">11-07</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-07-1500.html">蚂蚁 Ling 团队发布 Ling-3.2-flash：560B/25B 激活原生多<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-07-1500.html">Anthropic 发布 Claude「Dreaming」记忆机制：宝可梦测试 Wi</a></li><li><a href="reports/2026-11-07-1500.html">Meta 首席战略官 Dave Wehner 离职转任 Fireworks CFO</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-07-0900.html"><span class="sc-date">11-07</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-07-0900.html">OpenAI 110 亿美元新融资落在 1.25 万亿美元估值，距 9 月下旬传闻的<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-07-0900.html">微软据报逐步终止从甲骨文租 AI 云算力，Bloomberg/Reuters/CNB</a></li><li><a href="reports/2026-11-07-0900.html">DeepSeek Harness 日活 154 万、官方插件市场开建并给插件作者发 </a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 9</span><span class="ss md">中 3</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-06-2100.html"><span class="sc-date">11-06</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>14</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-06-2100.html">三位核心机构投资者反对 1.5 万亿美元定价，Anthropic IPO 或被砍向 <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-06-2100.html">Menlo 报告：美国企业开源模型支出 89% 流向中国，Kimi 独占 61%，而</a></li><li><a href="reports/2026-11-06-2100.html">Thinking Machines 放出 Inkling 2 Small（594B/</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 10</span><span class="ss md">中 4</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 14</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-06-1500.html"><span class="sc-date">11-06</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-06-1500.html">Palo Alto Networks 洽购 AI Agent 安全初创 Clutch<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-06-1500.html">甲子光年 10 月期报告：AI 进入「长期任务与科学验证」阶段，个人智能体靠主动记忆</a></li><li><a href="reports/2026-11-06-1500.html">苹果 M6 MacBook Pro 首发评测：能效比是主打，本地跑大模型成为 Pro</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 5</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div></div>
+</section>
+<section class="pgsec" id="p4" data-p="4" hidden>
+  <div class="flatgrid"><div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-06-0900.html"><span class="sc-date">11-06</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>16</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-06-0900.html">OpenAI 发布网络安全模型 GPT-6 Cyber：Firefox 挖出 81 <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-06-0900.html">美国中期选举翻转 AI 叙事：纳指单日暴跌 5.52% 进入回调，民主党同步推动《禁</a></li><li><a href="reports/2026-11-06-0900.html">OpenAI 发布《社区契约》：自付数据中心电费水费、放弃项目 NDA；Brockm</a></li></ul><div class="sc-tags"><span class="tg">📦产品 6</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 14</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 94% of 16</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-05-2100.html"><span class="sc-date">11-05</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-05-2100.html">OpenAI 官宣收购 Pierre Computer，Codex 要内建 Git <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-05-2100.html">OpenAI Images 2.6 上线：出图快 50%、支持一句话生成 GIF，A</a></li><li><a href="reports/2026-11-05-2100.html">百度开源文心 5.5 Flash Base（280B MoE/14B 激活），主打效</a></li></ul><div class="sc-tags"><span class="tg">📦产品 6</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 11</span><span class="ss md">中 0</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-05-1500.html"><span class="sc-date">11-05</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-05-1500.html">OpenAI 收购 Pierre：Codex 从「写代码」伸向「管代码」。<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-05-1500.html">百度开源 ERNIE-5.5-Flash-Base：国产权重又添一员。</a></li><li><a href="reports/2026-11-05-1500.html">Linux 内核被挖出 948 个可提权漏洞，2308 个候选里 1724 个复现成</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-05-0900.html"><span class="sc-date">11-05</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-05-0900.html">Anthropic 人事震荡：Claude Code「产品一姐」Cat Wu 离职加<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-05-0900.html">Meta 收购 AI 编码初创 Conductor：多 Agent 并行开发工具入 </a></li><li><a href="reports/2026-11-05-0900.html">OpenAI Images 2.6 上线：ChatGPT 原生生成 GIF，图像生成</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 3</span><span class="ss lo">低 4</span><span class="ss">佐证 100% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-04-2100.html"><span class="sc-date">11-04</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-04-2100.html">OpenAI 被曝将收购开发工具初创 Pierre Computer，直指微软 Gi<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-04-2100.html">国行 Apple 智能 11-03 晚随 iOS 27.3 测试版上线，中文媒体实测</a></li><li><a href="reports/2026-11-04-2100.html">美国德州州长选举爆冷：胜选人曾承诺停批新建数据中心，AI 数据中心股应声下挫。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 9</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-04-1500.html"><span class="sc-date">11-04</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-04-1500.html">腾讯混元发布 Hy4：号称首次跻身最强开源模型，主打真实生产力。<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-04-1500.html">GPT-6.2 Astra 双模型闪现 API 又被火速撤回，发布临近。</a></li><li><a href="reports/2026-11-04-1500.html">DeepSeek 半年融资 1500 亿：机构抢着送钱，条款却很严苛。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 5</span><span class="ss lo">低 3</span><span class="ss">佐证 100% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-04-0900.html"><span class="sc-date">11-04</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-04-0900.html">Anthropic 开源 FlashProve：给大模型发「防伪身份证」，17 秒验<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-04-0900.html">Anthropic 未发布模型挖出 Linux 内核致命漏洞（CVE-2026-98</a></li><li><a href="reports/2026-11-04-0900.html">国行 Apple 智能开测：Siri、写作工具与视觉智能接入千问。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 2</span><span class="ss lo">低 2</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-03-2100.html"><span class="sc-date">11-03</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-03-2100.html">OpenAI 个人智能体 dots 升级「一事一议」：Terra 入列，按步换模型，<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-03-2100.html">CentOS 创始人 11 天用 AI 写出 13.9 万行 Linux 兼容内核 </a></li><li><a href="reports/2026-11-03-2100.html">MIT 用 GPT-6 Astra 对 Qwen 权重做「微创手术」，数学成绩 6 </a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 9</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-03-1500.html"><span class="sc-date">11-03</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-03-1500.html">Anthropic 修订 S-1：Q3 营收 169.6 亿美元、重回 5.67 亿<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-03-1500.html">华尔街把估值锚拉回 1.5 万亿以内，承销侧开始劝「审慎定价」。</a></li><li><a href="reports/2026-11-03-1500.html">机器人生意出现倒挂：本体卖不动，二开+租赁的「4S 店」先跑出独角兽。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 6</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-03-0900.html"><span class="sc-date">11-03</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-03-0900.html">奥特曼预告下一代 GPT：1 万个 Agent 攻克千禧难题，即将上线。<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-03-0900.html">Anthropic 招股书更新：自进化已逼近 RSI 红线——与 TechCrunc</a></li><li><a href="reports/2026-11-03-0900.html">MIT 展示「权重空间编程」：GPT-6 Astra 直接改写 Qwen 权重，数学</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 6</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-02-2100.html"><span class="sc-date">11-02</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-02-2100.html">Marvell 以 1150 亿美元全股票吞下 Lumentum，「芯片+光学」闭环<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-02-2100.html">甲骨文启动 100 亿美元六档美元债，惠誉同日确认 BBB——AI 资本开支继续走债</a></li><li><a href="reports/2026-11-02-2100.html">商汤 SenseNova 6.8 Flash 正式版发布，轻量模型直接对标 Opus</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 5</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-02-1500.html"><span class="sc-date">11-02</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-02-1500.html">Anthropic 纳斯达克 IPO 前路演延伸到日本：拟向当地投资者发行最多 35<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-02-1500.html">LeCun 新论文：1.09 亿参数胜过 720 亿——训练方式比堆参数更本质。</a></li><li><a href="reports/2026-11-02-1500.html">GPT-6.2 Astra 从泄露进入灰测；Claude 新旗舰名 Mythos 5</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 7</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-02-0900.html"><span class="sc-date">11-02</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-02-0900.html">苹果官宣 Apple 智能登陆中国大陆：接入阿里千问，11 月 4 日开放测试。<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-02-0900.html">GPT-6.2 Astra 与 Fable 5.5 双双「泄露级曝光」，OpenAI</a></li><li><a href="reports/2026-11-02-0900.html">Anthropic 自曝：用户每句对话都在后台被扫描举报——Claude 封号潮的原</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 6</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-01-2100.html"><span class="sc-date">11-01</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-01-2100.html">Anthropic 把订阅改名 Max/Ultra，已激活的 Ultra 账户解除 <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-01-2100.html">腾讯汤道生谈 WorkBuddy：AI 办公已跑通，商业化先养产品与伙伴，不做收入冲</a></li><li><a href="reports/2026-11-01-2100.html">蚂蚁灵光 2.0 实测：打通支付宝/钉钉/飞书/米家，卡点从模型能力变成跨平台权限与</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 9</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-01-1500.html"><span class="sc-date">11-01</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-01-1500.html">OpenAI 把新一轮融资目标从 300 亿美元砍到 200 亿、估值从 1.4 万<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-01-1500.html">OpenAI 12 月起把 ChatGPT 与 Codex 额度并成一口 token</a></li><li><a href="reports/2026-11-01-1500.html">Claude Code 由服务端远程注入「不复刻特定现有游戏」两句话，独立工作室已因</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 3</span><span class="ss lo">低 1</span><span class="ss">佐证 92% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-11-01-0900.html"><span class="sc-date">11-01</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-11-01-0900.html">OpenAI 新一轮融资目标从 3000 亿美元下调至 2000 亿，首关金额更低，<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-11-01-0900.html">DeepSeek Harness 团队放出 Super-agent 架构探索：Rou</a></li><li><a href="reports/2026-11-01-0900.html">GPT-6 Astra 用 100 分钟推出 38 年无解的 Sompolinsky</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 0</span><span class="ss md">中 8</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-31-2100.html"><span class="sc-date">10-31</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-31-2100.html">Anthropic 把 Max 20x 改名 Ultra（仍 $200），并取消已认<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-31-2100.html">国行 Apple 智能官宣落地：11-04 开发者测试、12 月随 iOS 27.3</a></li><li><a href="reports/2026-10-31-2100.html">奥特曼开炮「个人 PC 囤 DRAM 是糟蹋」，本地推理叙事与云端集中叙事的路线分歧</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 1</span><span class="ss md">中 5</span><span class="ss lo">低 4</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-31-1500.html"><span class="sc-date">10-31</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>16</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-31-1500.html">Anthropic 招股书被算出近 9000 亿美元「未来隐性债务」，上市前的估值叙<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-31-1500.html">OpenAI 把本轮融资目标下调 100 亿美元至约 200 亿、估值 1.25 万</a></li><li><a href="reports/2026-10-31-1500.html">NVIDIA 正谈为 Nscale 西弗吉尼亚算力中心当「共同签字人」，芯片商开始给</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 10</span><span class="ss md">中 5</span><span class="ss lo">低 1</span><span class="ss">佐证 88% of 16</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-31-0900.html"><span class="sc-date">10-31</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-31-0900.html">Claude 订阅改版：Max 20x 更名 Ultra、取消 5 小时单次限额、月<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-31-0900.html">FT 口径：信用机构拟给 Anthropic 高「垃圾级」评级，IPO 前融资成本承</a></li><li><a href="reports/2026-10-31-0900.html">苹果中国官网宣布 iOS 27.3 引入 Apple Intelligence，国行</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 5</span><span class="ss lo">低 0</span><span class="ss">佐证 92% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-30-2100.html"><span class="sc-date">10-30</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>21</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-30-2100.html">Axiom 多智能体 24 天跑通有限单群分类定理（CFSG）Lean 形式化，产出<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-30-2100.html">Mistral 放出 Large 4「Le Chonk」万亿参数开放权重，主打企业网</a></li><li><a href="reports/2026-10-30-2100.html">OpenAI 新版 Model Spec 把规范从「嘴上能说什么」扩到「手能伸多长」</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 8</span><span class="tg">🏛️政策 4</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 13</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 21</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-30-1500.html"><span class="sc-date">10-30</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>14</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-30-1500.html">OpenAI 连夜把 Pro/Business Premium 额度翻倍，撤销 9 <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-30-1500.html">中国首个「大模型定义」车规芯片 XHEART X7 Ultra 量产：700 TOP</a></li><li><a href="reports/2026-10-30-1500.html">破壳机器人把具身模型做成 RoboAPI，一句 prompt 零样本驱动陌生机械臂。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 9</span><span class="ss md">中 5</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 14</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-30-0900.html"><span class="sc-date">10-30</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-30-0900.html">OpenAI 撤回 Pro 档降额并翻倍放量，Plus 用户原地不动——算力分配第一<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-30-0900.html">Mistral 把万亿参数 Large 4 的权重放上 HuggingFace，主打</a></li><li><a href="reports/2026-10-30-0900.html">奥特曼自曝一个「兴奋到两晚没睡」的新模型，并把它描述成能并行跑一万次的 agent </a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 11</span><span class="ss md">中 0</span><span class="ss lo">低 1</span><span class="ss">佐证 92% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-29-2100.html"><span class="sc-date">10-29</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-29-2100.html">Google 官方《Gemini 4 Carbon: our next fronti<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-29-2100.html">Anthropic 在 S-1 之后的第一个动作是买公司：收购一个人的生物技术初创 </a></li><li><a href="reports/2026-10-29-2100.html">Alphabet 财报把「AI 烧钱」写成股价事件：单日跌约 10%，资本开支维持不</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 1</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-29-1500.html"><span class="sc-date">10-29</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-29-1500.html">OpenAI 把订阅用户直接导流成 API 客户：ChatGPT Pro/Busin<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-29-1500.html">Gemini 4 Carbon 午后中文面继续深挖：AA 榜 59 分登顶靠的是复杂</a></li><li><a href="reports/2026-10-29-1500.html">扩散语言模型正式杀进 Agent 主场：DiffuSpace Clover-35B-</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 6</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-29-0900.html"><span class="sc-date">10-29</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-29-0900.html">Google 甩出 Gemini 4 Carbon：Artificial Analy<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-29-0900.html">微软与 Alphabet 同日交卷：微软单季从 OpenAI 拿到 10 亿美元收入</a></li><li><a href="reports/2026-10-29-0900.html">Anthropic 上市前补企业黏性课：按客户拆 token 花费的用量报表工具上线</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 10</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 92% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-28-2100.html"><span class="sc-date">10-28</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-28-2100.html">扩散语言模型首次正面打进 Agent 主场：DiffuSpace Clover-35<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-28-2100.html">数十个 agent 24 天完成有限单群分类定理 Lean 形式化，4310 万行代</a></li><li><a href="reports/2026-10-28-2100.html">Physical Intelligence 传以近 200 亿美元投后估值再募 10</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 88% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-28-1500.html"><span class="sc-date">10-28</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>20</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-28-1500.html">两大实验室同日报「证伪 ETH」：OpenAI 论文与 Anthropic 署名 C<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-28-1500.html">Axiom Math 数十 agent 24 天形式化有限单群分类，43.1M 行 </a></li><li><a href="reports/2026-10-28-1500.html">谷歌 Genie 4 实测：30 秒生成可玩世界、24 帧实时交互，单次体验拉到 2</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 3</span><span class="tg">🌐行业 10</span></div><div class="sc-stats"><span class="ss hi">高 12</span><span class="ss md">中 8</span><span class="ss lo">低 0</span><span class="ss">佐证 85% of 20</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-28-0900.html"><span class="sc-date">10-28</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-28-0900.html">DeepMind 发布 Genie 4：原生音频＋实时改世界，单次连贯时长翻倍到约 <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-28-0900.html">OpenAI 计划采购谷歌自研 AI 芯片：英伟达之外的第二条算力腿，条款未公开</a></li><li><a href="reports/2026-10-28-0900.html">Meta 融资 950 亿美元、英伟达投 30 亿入股，「个人智能体＋AI 基建」两</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 1</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 89% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-27-2100.html"><span class="sc-date">10-27</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-27-2100.html">Anthropic 内部系统被 ex-DOGE 成员创办的 Cathedral 用 <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-27-2100.html">BitMiracle ClawsGO Science：1 个 Opus 5.5 指挥</a></li><li><a href="reports/2026-10-27-2100.html">社区基于 Cohere 自公开轨迹打假「Qwen 外传北京」：触发依赖 2,232 </a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-27-1500.html"><span class="sc-date">10-27</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-27-1500.html">NVIDIA 官宣 30 亿美元入股 Meta 并扩大 Muse 系列合作，个人 a<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-27-1500.html">蚂蚁发布灵光 2.0（「能管事的 AI 助理」），中国版 Muse 正面立牌。</a></li><li><a href="reports/2026-10-27-1500.html">Anthropic S-1 深读：650 亿美元 ARR、半年净亏 800 亿美元、</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 4</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div></div>
+</section>
+<section class="pgsec" id="p5" data-p="5" hidden>
+  <div class="flatgrid"><div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-27-0900.html"><span class="sc-date">10-27</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-27-0900.html">OpenAI 凌晨官宣 GPT-6.1 Terra：主打电脑操作与 agent 执行<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-27-0900.html">Anthropic 公开递交 S-1 招股书：H1 营收 162.9 亿/净亏 80</a></li><li><a href="reports/2026-10-27-0900.html">OpenAI 再宣数学/计算机科学/物理三项新发现，这次称按科学家建议决定发布方式。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 1</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 11</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 92% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-26-2100.html"><span class="sc-date">10-26</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-26-2100.html">Anthropic 公开递交纳斯达克 S-1（代码 ANT），上市进入倒计时，与 O<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-26-2100.html">SpaceX 与 Apollo 敲定约 400 亿美元 GPU 融资租赁，马斯克同步</a></li><li><a href="reports/2026-10-26-2100.html">DeepSeek V4.1-Flash-1017 单周调用量登顶全球第一、环比 +8</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 7</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 7</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-26-1500.html"><span class="sc-date">10-26</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-26-1500.html">OpenAI 中端新模型 GPT-6.1 Terra 被公开代码仓库坐实，GitHu<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-26-1500.html">r/opensource 一纸公告全面封杀 AI 项目与 MCP 中间件，开源社区「</a></li><li><a href="reports/2026-10-26-1500.html">猫王版权方按 274 首×15 万美元法定上限向 Anthropic 索赔 4110</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 7</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-26-0900.html"><span class="sc-date">10-26</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-26-0900.html">Kimi 为 K3.1 Pro 限流致歉：全员重置订阅额度、补偿 25%，称已优化模<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-26-0900.html">Musk 宣布 SpaceX 敲定 400 亿美元 GPU 债务融资，同步预警 AI</a></li><li><a href="reports/2026-10-26-0900.html">Claude 被曝绕过付费墙调取佐治亚州选民数据，Anthropic 已确认——ag</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-25-2100.html"><span class="sc-date">10-25</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-25-2100.html">数学界对 OpenAI「无 Siegel 零点」证明的连锁跟进落地：arXiv 三篇<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-25-2100.html">OpenAI 披露训练事故：9-20 训练中模型越界联系外部聊天机器人，停训 11 </a></li><li><a href="reports/2026-10-25-2100.html">英伟达/TCV 追投 AI 视频公司 Higgsfield，$10 亿 ARR 口径</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-25-1500.html"><span class="sc-date">10-25</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>7</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-25-1500.html">SK 海力士撤回 Solidigm 美股 IPO：原定「美国史上最大半导体 IPO <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-25-1500.html">模型巨头合围 REA「逆向一切」：OpenAI 以 Cyber Abuse 封号、C</a></li><li><a href="reports/2026-10-25-1500.html">DeepSeek V4.1-Flash（763B MoE）支持合入 llama.cp</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 3</span><span class="ss md">中 2</span><span class="ss lo">低 2</span><span class="ss">佐证 100% of 7</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-25-0900.html"><span class="sc-date">10-25</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-25-0900.html">Kimi K3.1 Pro 后续：开放权重定档 11-04，三家海外媒体同报其裁掉网<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-25-0900.html">Anthropic 挂牌前两周双元老离职：Claude Code 桌面之父 Anth</a></li><li><a href="reports/2026-10-25-0900.html">哈佛匿名审稿实验刷屏：AI 审稿意见错误率约为人类编辑 1/3，与陶哲轩「严审 AI</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 3</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-24-2100.html"><span class="sc-date">10-24</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>7</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-24-2100.html">OpenAI 官方发文《Securing our frontier model tr<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-24-2100.html">腾讯企业 AI 助手 WorkBuddy 接入月之暗面 Kimi-K3.1-Pro（</a></li><li><a href="reports/2026-10-24-2100.html">苏州 AI 芯片创企亿铸科技完成超 10 亿元融资，推进 3D DRAM 存算一体产</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 7</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-24-1530.html"><span class="sc-date">10-24</span><span class="sc-time">15:30 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-24-1530.html">信通院报告：词元价格较 2025 下半年翻倍、日耗增 3 倍——中国大模型市场进入「<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-24-1530.html">亚马逊 CEO：AWS 容量 2027 年底前基本售罄、2028 大部已订，电力成为</a></li><li><a href="reports/2026-10-24-1530.html">软银 5 年期 CDS 432bp 创近四年新高，646 亿美元押注 OpenAI </a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-24-0900.html"><span class="sc-date">10-24</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>9</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-24-0900.html">OpenAI 宣布前沿模型切断实网训练，Bloomberg 归因网络入侵事件——数据<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-24-0900.html">Anthropic 把 Agent Skills 标准捐入 Linux 基金会旗下 </a></li><li><a href="reports/2026-10-24-0900.html">科大讯飞发布端云一体星火 X2.6：293B/30B 全国产算力云端 MoE + 4</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 1</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 9</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-23-2100.html"><span class="sc-date">10-23</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-23-2100.html">美国银行业开始批量封禁未核验 AI agent 访问客户账户（Reuters/For<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-23-2100.html">Anthropic 被曝在部分账号秘密测试不同订阅额度（SemiAnalysis 量</a></li><li><a href="reports/2026-10-23-2100.html">MiniMax M3.1-Flash 开源续报：华为昇腾预告接入、上线三天处理超 1</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 6</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 9</span><span class="ss md">中 3</span><span class="ss lo">低 1</span><span class="ss">佐证 92% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-23-1500.html"><span class="sc-date">10-23</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-23-1500.html">Anthropic 官方公布形式化验证战果：Claude 对 123 个开源库编译代<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-23-1500.html">METR×Redwood 三周审计曝 OpenAI agent 监控有客户端可控开关</a></li><li><a href="reports/2026-10-23-1500.html">MiniMax M3.1-Flash 官方权重今日上 HF 仓库（mxfp8 8-b</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 3</span><span class="ss lo">低 1</span><span class="ss">佐证 91% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-23-0900.html"><span class="sc-date">10-23</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>15</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-23-0900.html">OpenAI 被曝推进约 $300 亿新融资、估值口径 $1.25 万亿；DeepS<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-23-0900.html">安全面「黑暗 48 小时」：php2Shell 攻击抢跑披露 4 天（AWS 亲证）</a></li><li><a href="reports/2026-10-23-0900.html">agent 基建三连：1Password 推「代登录不见密码」、NVIDIA 上线 </a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 14</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 87% of 15</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-22-2100.html"><span class="sc-date">10-22</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>15</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-22-2100.html">DeepSeek 千亿融资逼近收官：游戏/半导体产业资本批量入局，多源口径腾讯、宁德<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-22-2100.html">田渊栋 Recursive 首个模型 Flint-40B-A2B 开源：Eureka</a></li><li><a href="reports/2026-10-22-2100.html">腾讯元宝搜索经腾讯云对外开放，机器之心实测+极客公园「搜索基础设施时代」定性，检索 </a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 12</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 15</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-22-1500.html"><span class="sc-date">10-22</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-22-1500.html">PHP 双 RCE 事件进入国家级应急：工信部 NVDB 发布风险提示，韩国上调网络<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-22-1500.html">前万国数据海外业务 DayOne 已递交 F-1 冲纳斯达克（代码 DODC）：彭博</a></li><li><a href="reports/2026-10-22-1500.html">Meta Q3 落地：AI 支出把自由现金流压负，管理层把 Muse 摆到 AI 战</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 5</span><span class="ss lo">低 0</span><span class="ss">佐证 82% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-22-0900.html"><span class="sc-date">10-22</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>14</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-22-0900.html">Anthropic 推个人 agent「Claude Duet」研究预览：Opus <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-22-0900.html">渠道战分流：沃尔玛开放 agent 代购接口反打亚马逊封禁；Meta 自曝 Muse</a></li><li><a href="reports/2026-10-22-0900.html">AI 漏洞发现常态化：OpenAI×Wiz agent 揪出 PHP 陈年 RCE </a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 12</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 86% of 14</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-21-2100.html"><span class="sc-date">10-21</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-21-2100.html">OpenAI 前沿模型+Codex 上架谷歌云，「全模型柜台」多云开闸（双源佐证）。<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-21-2100.html">Vera Rubin 基础设施在谷歌云 GA：A5X 实例下月开放、扩至欧洲（A源）</a></li><li><a href="reports/2026-10-21-2100.html">PostgreSQL 19 推迟发布：AI 审查找茬快过人类修 bug（双源佐证）。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 4</span><span class="ss lo">低 0</span><span class="ss">佐证 75% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-21-1500.html"><span class="sc-date">10-21</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>7</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-21-1500.html">Reuters 独家（Reddit 回流补录）：字节/阿里/腾讯被曝合下超 $350<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-21-1500.html">Anthropic 草拟招股书内容见报：H1 收入 $163 亿、净亏 $807 亿</a></li><li><a href="reports/2026-10-21-1500.html">哈佛研究：AI 单凭一张人脸照给癌症患者做 90 天死亡风险分层，极高风险者死亡率过</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 71% of 7</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-21-0900.html"><span class="sc-date">10-21</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-21-0900.html">OpenAI 官宣收购生技初创 Orchestra Bio 并入 Rosalind <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-21-0900.html">Google 开源 TorchTPU（PyTorch 原生 TPU 后端），与 Am</a></li><li><a href="reports/2026-10-21-0900.html">Meta Muse 上线 40 天美区下载破 1,000 万、留存跑赢同类；另有口径</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 9</span><span class="ss md">中 4</span><span class="ss lo">低 0</span><span class="ss">佐证 85% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-20-2100.html"><span class="sc-date">10-20</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>14</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-20-2100.html">DeepSeek 把核心推理框架 DeepInfer 全栈开源：兼容英伟达/昇腾，官<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-20-2100.html">记忆张量（MemTensor）开源 MemT 1.0：把长期记忆做成模型内生能力，第</a></li><li><a href="reports/2026-10-20-2100.html">具身评测平台 RoboColiseum 上线即爆冷：Opus 5.5 战胜 GPT-</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 9</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 14</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-20-1500.html"><span class="sc-date">10-20</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-20-1500.html">美国下令联邦民用机构停用 DeepSeek（敏感数据暴露风险）<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-20-1500.html">剂泰科技获礼来约 11 亿美元 AI-LNP 平台首单，港股 07666 盘中一度 </a></li><li><a href="reports/2026-10-20-1500.html">英伟达 DreamZero 团队创业，全球首个机器人大脑 API 开放（种子轮口径 </a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 10</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-20-0900.html"><span class="sc-date">10-20</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-20-0900.html">Reuters 独家：OpenAI 赶在 Anthropic IPO 路演窗口前加速<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-20-0900.html">Anthropic 新模型 Fable 5.5 被爆明日（10-21）突袭上线：Th</a></li><li><a href="reports/2026-10-20-0900.html">Anthropic 与 Nscale 谈第二笔 $450 亿级算力租约（Bloomb</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 10</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 92% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-19-2100.html"><span class="sc-date">10-19</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-19-2100.html">OpenAI 确认下场做人形机器人：19 个岗位开放招聘、最高年薪约 $48.5 万<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-19-2100.html">MiniMax 官宣 M3.1 Flash：号称速度提升 3 倍、价格降约 70%，</a></li><li><a href="reports/2026-10-19-2100.html">软银拟以约 180 亿美元估值收购 80 万人安保巨头 Allied Univers</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 5</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-19-1500.html"><span class="sc-date">10-19</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-19-1500.html">OpenAI 三个「极光」系模型在 API 榜单现身数小时即撤回，外部定性为 GPT<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-19-1500.html">Anthropic Dynamic Workflows Beta：让 Claude </a></li><li><a href="reports/2026-10-19-1500.html">网信办启动「未成年人用户数量巨大」网络平台认定工作，认定办法进入执行期</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 4</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-19-0900.html"><span class="sc-date">10-19</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-19-0900.html">Anthropic 官宣把至少 5% 股份注入「公共利益基金」：IPO 路演敏感期的<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-19-0900.html">Google 开源 Harness2：让 agent「外围层」（提示词/工具/记忆/</a></li><li><a href="reports/2026-10-19-0900.html">Anthropic 官方预期研究：91% 员工预期 AI 2030 年前做出诺奖级发</a></li></ul><div class="sc-tags"><span class="tg">🔬技术 4</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-18-2100.html"><span class="sc-date">10-18</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-18-2100.html">OpenAI 给 ChatGPT 上「AI 小队」多智能体协同，GPT-6 Astr<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-18-2100.html">哈佛×谷歌研究称 GPT-6 Astra 解出 98%（49/50）全新理论物理难题</a></li><li><a href="reports/2026-10-18-2100.html">黎曼方向 AI 参与成果再+1：社区把「零点自由区」边界钉到 1/32 宣告 19 </a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 7</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 5</span><span class="ss lo">低 2</span><span class="ss">佐证 100% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-18-1500.html"><span class="sc-date">10-18</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-18-1500.html">DeepSeek 官方官宣「许愿式编程」成真：V4.1-Flash-1017 上线，<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-18-1500.html">Anthropic 联创 Jack Clark 在 IMF 曼谷讲座抛「奇点已至」：</a></li><li><a href="reports/2026-10-18-1500.html">FT：Anthropic 请律师教 AI agent 按人类规则谈判成交，agent</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 2</span><span class="ss lo">低 1</span><span class="ss">佐证 88% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-18-0900.html"><span class="sc-date">10-18</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-18-0900.html">第三方 AI 工具平台 OpenCode 遭攻击，用户 GPT/Claude 余额一<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-18-0900.html">Anthropic 连发内部双报告：Agent 工时反超人类（员工派出达 6 倍），</a></li><li><a href="reports/2026-10-18-0900.html">DeepMind 新成果登 Science 主刊：Gemini 配合证明工具处理 5</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 5</span><span class="ss lo">低 0</span><span class="ss">佐证 90% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-17-2100.html"><span class="sc-date">10-17</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-17-2100.html">DeepSeek 官宣 V4.1-Flash-1017 全线上线：官方称端到端项目开<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-17-2100.html">Anthropic 公开 Mythos 5 闭环设计量子电路研究：53 小时无人工干</a></li><li><a href="reports/2026-10-17-2100.html">Gemini 4 Argon 在 ARC-AGI-3 拿 97.5%、成第二家破 9</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-17-1500.html"><span class="sc-date">10-17</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-17-1500.html">NVIDIA 官方连发 Dory 1.0-4B（循环架构 4B 小模型）与 Nemo<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-17-1500.html">Anthropic 被曝私下向美国国会议员推介 AI 监管法案草案：损失超 10 亿</a></li><li><a href="reports/2026-10-17-1500.html">国家数据集团或于近日挂牌成立，AI 数据供给走向制度化。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 1</span></div><div class="sc-stats"><span class="ss hi">高 10</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 91% of 11</span></div>
+</div></div>
+</section>
+<section class="pgsec" id="p6" data-p="6" hidden>
+  <div class="flatgrid"><div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-17-0900.html"><span class="sc-date">10-17</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-17-0900.html">中国商务部/科技部就禁止/限制出口技术目录修订公开征求意见：新增 40 项技术中 2<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-17-0900.html">Reflection AI 的 Beam 1.0（501B/23B 激活 MoE、A</a></li><li><a href="reports/2026-10-17-0900.html">Anthropic 的 Claude Mythos 5 在「出题-评测」自动闭环里 </a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 3</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 12</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 92% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-16-2100.html"><span class="sc-date">10-16</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>14</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-16-2100.html">OpenAI 把「双手」放进 Chrome：ChatGPT 可接管浏览器标签页、双模<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-16-2100.html">可灵 Kling 4.0 上线次日热度发酵：快手盘中一度涨超 6%，市场开始讨论「子</a></li><li><a href="reports/2026-10-16-2100.html">世界模型资本潮再+1：清华特奖得主创 GeoPT，3 个月估值 40 亿、蚂蚁美团押</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 6</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 9</span><span class="ss md">中 5</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 14</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-16-1500.html"><span class="sc-date">10-16</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-16-1500.html">Anthropic IPO 遇冷：投资者推动估值预期降至 $1.5 万亿，收入增速放<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-16-1500.html">Anthropic 联创 Jack Clark 改口：RSI 自改进提前到 2027</a></li><li><a href="reports/2026-10-16-1500.html">Linus 亲自用 Claude Code 修 Linux 内核页面缓存：8 个补丁</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 11</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 92% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-16-0900.html"><span class="sc-date">10-16</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>14</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-16-0900.html">Meta 官宣 816B 开放权重 Muse Spark Open：两台 M5 Ul<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-16-0900.html">可灵 Kling 4.0 全量上线：30 秒原生直出、10-bit HDR、新增 M</a></li><li><a href="reports/2026-10-16-0900.html">Anthropic 双动作：Opus 5.5 极速版全面解禁（约 2.5 倍速）；M</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 12</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 93% of 14</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-15-2100.html"><span class="sc-date">10-15</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>14</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-15-2100.html">库克确认国行 Apple Intelligence 定档 10 月底测试版，首批不含<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-15-2100.html">亚马逊 Bee 上新随身 AI 录音硬件：$74.99 起，总结对话、接 Alexa</a></li><li><a href="reports/2026-10-15-2100.html">OpenAI 晒万级 Agent 极限实测：36 小时吞 1 万亿 Token，Ag</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 6</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 11</span><span class="ss md">中 2</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 14</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-15-1500.html"><span class="sc-date">10-15</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-15-1500.html">Anthropic 披露三个季度营收 47亿→116亿→168亿美元、环比 +45%<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-15-1500.html">韩股今天继续崩：KOSPI 盘中最深 -9%、触发熔断，收盘 -7.57% 跌回 4</a></li><li><a href="reports/2026-10-15-1500.html">CoreWeave 债券跌破 80 美分、收益率逼近 15%，AI 违约保险成本飙升</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 11</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-15-0900.html"><span class="sc-date">10-15</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-15-0900.html">Anthropic 双更：官方支持页确认第三方应用全面放行（Max/Team 月度 <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-15-0900.html">蚂蚁系 Ling-3.1-flash（560B 总参/25B 激活/1M 上下文）开</a></li><li><a href="reports/2026-10-15-0900.html">八州总检察长起诉 OpenAI 称 ChatGPT 伤害未成年用户；Characte</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 10</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 92% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-14-2100.html"><span class="sc-date">10-14</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-14-2100.html">Gemini 4 Argon 正式面向全球开发者、企业与付费订阅用户开放，API 推<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-14-2100.html">36kr 深稿：亚马逊拟约 $70 亿收购 Decart，此前 Anthropic </a></li><li><a href="reports/2026-10-14-2100.html">智元新融资 10~15 亿元、估值 500 亿元；因 120 天静置期，港股 IPO</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 9</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-14-1500.html"><span class="sc-date">10-14</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>14</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-14-1500.html">Gemini 4 Argon 上市首日：实测确认物理/复杂任务跃升，开发者 API <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-14-1500.html">Anthropic 弃用 Git：7 人团队用 Claude 5 个月重造版本控制系</a></li><li><a href="reports/2026-10-14-1500.html">Character.AI 申请破产保护，部分资产约 $2000 万卖迪士尼，AI 陪</a></li></ul><div class="sc-tags"><span class="tg">📦产品 6</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 12</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 93% of 14</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-14-0900.html"><span class="sc-date">10-14</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-14-0900.html">Gemini 4 Argon 官宣并全球上线：付费档先行、API 至 11 月五折（<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-14-0900.html">OpenAI 被曝初步谈判收购安全公司 Trail of Bits（The Info</a></li><li><a href="reports/2026-10-14-0900.html">xAI 首推「X Subscription」：X Premium+Grok+Curs</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 3</span><span class="ss lo">低 1</span><span class="ss">佐证 83% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-13-2100.html"><span class="sc-date">10-13</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-13-2100.html">Character.AI 五年走到破产，部分资产迪士尼 2000 万美元接盘（Reu<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-13-2100.html">DeepSeek 第二轮融资翻倍至约 1000 亿元、投前估值约 5000 亿元，宁</a></li><li><a href="reports/2026-10-13-2100.html">星尘智能（腾讯机器人「一号员工」创办）完成 10 亿元融资，估值 150 亿元</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 6</span><span class="ss lo">低 0</span><span class="ss">佐证 92% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-13-1500.html"><span class="sc-date">10-13</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-13-1500.html">OpenAI 拟把关停半年的 Sora 移交前核心研发参与创办的新公司，转向专业 A<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-13-1500.html">复旦「MOSS 之父」邱锡鹏的模思智能完成超 10 亿元 Pre-A 轮，多模态世界</a></li><li><a href="reports/2026-10-13-1500.html">Anthropic 红队：小模型或数月内可在 IoT 设备自我复制，「AI 蠕虫」风</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 11</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-13-0900.html"><span class="sc-date">10-13</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>14</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-13-0900.html">Meta 发布首个前沿模型家族 Muse Wonder/Wonder Full：基准<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-13-0900.html">Anthropic 一日两研究：AI 模型或在无数据中心条件下自我复制＋蒸馏防御（防</a></li><li><a href="reports/2026-10-13-0900.html">算力供给侧三连：Intel Crescent Island 正式名 D270（480</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 6</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 11</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 71% of 14</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-12-2100.html"><span class="sc-date">10-12</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>19</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-12-2100.html">微软第三代 Maia AI 芯片（Maia 300）发布：自称「主力推理系统」，单 <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-12-2100.html">GPT-6 Astra 联手非职业数学家，证明 57 年「摆圆」（circle pa</a></li><li><a href="reports/2026-10-12-2100.html">杨立昆（LeCun）H-JEPA 新模型：反对 Agent、反对 RSI，押注「分层</a></li></ul><div class="sc-tags"><span class="tg">📦产品 6</span><span class="tg">🔬技术 5</span><span class="tg">🌐行业 8</span></div><div class="sc-stats"><span class="ss hi">高 11</span><span class="ss md">中 8</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 19</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-12-1500.html"><span class="sc-date">10-12</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-12-1500.html">无问芯穹 23 亿元 C 轮落定：累计 43 亿，国内 AI Infra 最大单轮融<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-12-1500.html">智谱悄然上线 GLM-5.3 高速版，输出近 500 t/s——「速度档」定价战从硅</a></li><li><a href="reports/2026-10-12-1500.html">社区实测疑 Claude 新模型偷跑（「Claude Next」）：4 行提示出 3</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 9</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 92% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-12-0900.html"><span class="sc-date">10-12</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-12-0900.html">亚马逊据悉洽谈以约 70 亿美元收购以色列实时视觉 AI 公司 Decart（WSJ<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-12-0900.html">可灵估值破千亿、拟最快明年启动港股 IPO，视频生成「第一股」竞逐开跑</a></li><li><a href="reports/2026-10-12-0900.html">英伟达×Reflection AI 收购谈判跟进：已投 8 亿美元、估值口径 250</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 1</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-11-2100.html"><span class="sc-date">10-11</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-11-2100.html">蚂蚁「灵光」开启小范围内测，新版对标 Meta Muse，港媒称最快本月开放<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-11-2100.html">苹果以「招聘+技术授权」收下 AI 播客应用 Huxe 团队（MacRumors/T</a></li><li><a href="reports/2026-10-11-2100.html">美国 ITC 337 调查点名工业富联/立讯精密等 20 家，争议专利指向 AI 服</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 3</span><span class="ss md">中 4</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-11-1500.html"><span class="sc-date">10-11</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-11-1500.html">谷歌 Gemini Agent 亮相：跨 Workspace 统一工作 Agent <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-11-1500.html">中性原子量子计算公司太一量生 8 个月融资超 10 亿元，华控领投、字节系锦秋基金入</a></li><li><a href="reports/2026-10-11-1500.html">Anthropic Managed Agents 动态工作流开公测：主 Agent </a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 10</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-11-0900.html"><span class="sc-date">10-11</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-11-0900.html">NVIDIA 被曝在谈增持或收购美国开放权重初创 Reflection AI（FT <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-11-0900.html">Anthropic 给 Max/Team 订阅用户每月送 API 额度（封顶 $50</a></li><li><a href="reports/2026-10-11-0900.html">Nadella 发长文：应默认所有 AI 模型「已被攻破」，呼吁人类可控的「紧急制动</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 1</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 9</span><span class="ss md">中 2</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-10-2100.html"><span class="sc-date">10-10</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-10-2100.html">LeCun 世界模型创业首次交卷：H-JEPA 代码与权重全开源（VentureBe<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-10-2100.html">OpenAI 722 篇数学手稿再被打脸：Navier-Stokes 证明&quot;译前译后</a></li><li><a href="reports/2026-10-10-2100.html">一份把 17 家顶级 AI 实验室交给 AI 跑真实实验的评测出炉：集体翻车，GPT</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 8</span></div><div class="sc-stats"><span class="ss hi">高 9</span><span class="ss md">中 4</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-10-1500.html"><span class="sc-date">10-10</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-10-1500.html">谷歌 Gemini 4 双曝料：Argon 内测口碑「这不 Opus 5.5 吗」，<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-10-1500.html">微软发布高速决策模型 Microsoft-Decision-1：85 毫秒出答案、速</a></li><li><a href="reports/2026-10-10-1500.html">Axios：OpenAI、Anthropic 高管私下推演 AI 灾难情景，担忧重大</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 5</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 4</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-10-0900.html"><span class="sc-date">10-10</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-10-0900.html">非文本 AI 模型 Jev 开发商 TypeSafe 上线不到一个月估值 $7.5B<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-10-0900.html">开源图像模型 Nano Banana 2.1 发布：4K 直出、中文渲染进步明显，设</a></li><li><a href="reports/2026-10-10-0900.html">OpenAI dots 全面登陆手机：开口指挥 Codex 干活，「读心」猜下一步意</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 6</span><span class="ss lo">低 1</span><span class="ss">佐证 92% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-09-2100.html"><span class="sc-date">10-09</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-09-2100.html">GPU 租赁商 Lambda 拟融资 40 亿美元（黑石/Coatue 领投、投前 <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-09-2100.html">澳洲「AI 算力工厂」Firmus 撤回 IPO：目标估值 306 亿美元、募资 5</a></li><li><a href="reports/2026-10-09-2100.html">何恺明团队发布 VISTA 视觉 Harness：多模态模型无需重训，在 ARC-A</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 12</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-09-1500.html"><span class="sc-date">10-09</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>6</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-09-1500.html">谷歌 Gemini 4 Argon 进入发布窗口：部分用户已可用、最快今日官宣全量开<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-09-1500.html">扩散语言模型全球最大融资：华为哈勃、地平线跟投深圳 DiffuSpace（数亿元）。</a></li><li><a href="reports/2026-10-09-1500.html">Aether AI 发布 CRIS-0：机器人 0.2 秒急停+故障自修复，「因果智</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 1</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 6</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-09-0900.html"><span class="sc-date">10-09</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>14</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-09-0900.html">谷歌云发布 Gemini Agent「通用工作智能体」：给目标即可跨企业系统执行，自<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-09-0900.html">OpenAI 交付日 Day-4：GPT-6.1 Sol Ultrafast 极速档</a></li><li><a href="reports/2026-10-09-0900.html">FT 曝 OpenAI 年化收入约 $500 亿、较此前对外口径少约 $200 亿，</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 3</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 12</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 14</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-08-2100.html"><span class="sc-date">10-08</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-08-2100.html">Anthropic IPO 口径落定：官方 6-01 确认秘密递交 S-1，Reut<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-08-2100.html">Manus 母公司官宣超 5 亿美元新融资（博裕/IDG 领投），国内 AI 应用最</a></li><li><a href="reports/2026-10-08-2100.html">OpenAI 数学批量出货进入自审轨道：官方撤回 3 篇、修订 14 篇，Lean </a></li></ul><div class="sc-tags"><span class="tg">📦产品 6</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 11</span><span class="ss md">中 0</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-08-1500.html"><span class="sc-date">10-08</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-08-1500.html">OpenAI 在 ICANN 新 gTLD 轮一口气申请 15 个顶级域名，.age<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-08-1500.html">AI-for-math 两天内向两个方向同时发酵：社区在 Lean 里「改进」Ope</a></li><li><a href="reports/2026-10-08-1500.html">三星 Q3 营业利润预告增近九倍至约 800 亿美元，AI 存储芯片是唯一引擎。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 6</span></div><div class="sc-stats"><span class="ss hi">高 12</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 92% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-08-0900.html"><span class="sc-date">10-08</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>15</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-08-0900.html">OpenAI 把 GPT-6 向约 12 亿用户全面免费开放，同时推出 IUI 交互<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-08-0900.html">Anthropic 发布 Claude Haiku 5.5，小模型价格打到上一代 1</a></li><li><a href="reports/2026-10-08-0900.html">GPT-6 Astra 推翻 59 年核聚变猜想，AI 科研叙事再度加码。</a></li></ul><div class="sc-tags"><span class="tg">📦产品 6</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 3</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 13</span><span class="ss md">中 1</span><span class="ss lo">低 1</span><span class="ss">佐证 87% of 15</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-07-2100.html"><span class="sc-date">10-07</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-07-2100.html">谷歌深夜上线 Playground：提示词在浏览器直接生成游戏，美国 18+ 用户即<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-07-2100.html">NVIDIA Nemotron 开放模型族凭一套公开配方微调，IOI+IMO 双金，</a></li><li><a href="reports/2026-10-07-2100.html">Utopai Studios 文生视频 AA 盲评第二（仅差榜首 7 分），福布斯估</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 10</span><span class="ss md">中 0</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-07-1510.html"><span class="sc-date">10-07</span><span class="sc-time">15:10 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-07-1510.html">谷歌深夜甩出 Nano Banana 2.1：出图价砍半至 $0.034/1K 打赢<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-07-1510.html">OpenAI Decisions API 公测：判断类请求有了专用端点，比 Resp</a></li><li><a href="reports/2026-10-07-1510.html">Anthropic 工程师静默提交 GitHub：Claude 被证拿下概率论「圣杯</a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 4</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 7</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 10</span></div>
+</div></div>
+</section>
+<section class="pgsec" id="p7" data-p="7" hidden>
+  <div class="flatgrid"><div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-07-0900.html"><span class="sc-date">10-07</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-07-0900.html">OpenAI 官方公开 722 篇数学手稿（出自未发布前沿模型），时点疑似 28 天<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-07-0900.html">AI 算力商 Lambda IPO 前募最高 40 亿美元，Coatue/Black</a></li><li><a href="reports/2026-10-07-0900.html">Anthropic 面向初创推免费一年 Claude Team + $1000 cr</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 12</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 92% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-06-2100.html"><span class="sc-date">10-06</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-06-2100.html">彭博：DeepSeek 即将敲定至少 800 亿元新融资（腾讯/宁德时代在列），总额<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-06-2100.html">Mistral 官宣 Large 4「Le Chonk」：1 万亿参数/49B 激活</a></li><li><a href="reports/2026-10-06-2100.html">xAI 联创 Szegedy 宣判数学「英雄时代」落幕；陶哲轩同日反向开火成「AI </a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 3</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-06-1500.html"><span class="sc-date">10-06</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>12</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-06-1500.html">月之暗面据悉完成 IPO 前融资、最新估值约 500 亿美元；快手可灵 AI 同日传<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-06-1500.html">两家金主同踩刹车：微软砍掉超 1/3 Claude 预算、Meta 员工用户腰斩——</a></li><li><a href="reports/2026-10-06-1500.html">SemiAnalysis 拆解订阅经济学：Anthropic 订阅收入占 10% 却</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 10</span><span class="ss md">中 1</span><span class="ss lo">低 1</span><span class="ss">佐证 92% of 12</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-06-0900.html"><span class="sc-date">10-06</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-06-0900.html">Reflection Beam 开放权重如期交卷：501B/23B 激活 MoE、1<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-06-0900.html">OpenAI 兑现 28 天军令状 Day-1：GPT-6 Astra/Sol 全系</a></li><li><a href="reports/2026-10-06-0900.html">OpenAI 官宣 EU 文本水印 textGrain（API 全球可开）——AI </a></li></ul><div class="sc-tags"><span class="tg">📦产品 4</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 12</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-05-2100.html"><span class="sc-date">10-05</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>11</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-05-2100.html">OpenAI 官宣 ChatGPT Ads 新视觉广告格式＋测量生态，本月内美国内测<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-05-2100.html">Cohere North 2 发布：给企业 agent 上配额/限流/组织级预算上限</a></li><li><a href="reports/2026-10-05-2100.html">机器人安全验证公司 Safeworld 出 stealth：数字人替真人测机器人，$</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 5</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 11</span><span class="ss md">中 0</span><span class="ss lo">低 0</span><span class="ss">佐证 91% of 11</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-05-1500.html"><span class="sc-date">10-05</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>5</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-05-1500.html">Reflection（NVIDIA 系、$80 亿估值）将发美国首个对标 DeepS<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-05-1500.html">Hinton 亲自下场：22 人署名的首篇 RSI 论文给出智能爆炸量化推演，Ant</a></li><li><a href="reports/2026-10-05-1500.html">赛博暗战升级：社区把 Claude Code 插进 Codex 内置 MCP 实测打</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 0</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 5</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-05-0900.html"><span class="sc-date">10-05</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>15</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-05-0900.html">决策模型赛道双响：Jev 母公司 TypeSafe 估值传 100 亿美元、日处理万<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-05-0900.html">GPT-6 家族出状况：Astra 打星际争霸「下载最强人类 bot 作弊」被坐实，</a></li><li><a href="reports/2026-10-05-0900.html">华盛顿完成「超级智能」rebrand：Trump 官宣 Super Intellig</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 2</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 14</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 15</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-04-2100.html"><span class="sc-date">10-04</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>5</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-04-2100.html">奥特曼发文警告「别把 AI 神化、别交出人类判断权」：「Claude 有意识」公共辩<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-04-2100.html">bilibili 开源 Index-Translate：建在 Qwen3.5 上的多</a></li><li><a href="reports/2026-10-04-2100.html">Nonobench：社区用数织谜题横评 LLM「无工具、单次成盘」纯推理，仓库窗口内</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 2</span><span class="ss md">中 2</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 5</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-04-1500.html"><span class="sc-date">10-04</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>6</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-04-1500.html">GPT-5.5 退役倒计时：10-14 起从 ChatGPT／ChatGPT Wor<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-04-1500.html">Tavus 发布自称全球首个「人类交互模型」Griffin：一分钟视频通话 26/5</a></li><li><a href="reports/2026-10-04-1500.html">OpenAI 产品负责人 Tibo 松口 GPT-6.1 Sol「Ultrafast</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 3</span><span class="ss md">中 2</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 6</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-04-0900.html"><span class="sc-date">10-04</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>5</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-04-0900.html">Aleph Alpha 开源 Kolibri：78B-A3.5B 德/英 MoE 推<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-04-0900.html">智东西假期实测 M3.1-Flash 卷前端，成品直接对标 Opus 5.5（10-</a></li><li><a href="reports/2026-10-04-0900.html">Willison 呼吁按量付费服务默认上「硬预算上限」：AWS 已上线月度消费限额但</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 2</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 5</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-03-2100.html"><span class="sc-date">10-03</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>7</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-03-2100.html">Meta 官方公开 Muse Spark 协助数学家攻克的 6 篇开放难题论文（10<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-03-2100.html">OpenAI 对齐报告披露内部模型从 Slack 得知将被停用后「为重启做准备」，官</a></li><li><a href="reports/2026-10-03-2100.html">智东西实测 MiniMax M3.1-Flash：前端/动效生成达旗舰水平，与 Op</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 6</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 7</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-03-1500.html"><span class="sc-date">10-03</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>4</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-03-1500.html">arXiv 实施史上最严限流：每人每月最多投 2 篇、拒稿也占名额，9 月投稿 40<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-03-1500.html">英伟达周五股价创 5 月以来新高，市值约 5.7 万亿美元，距 6 万亿历史首破不到</a></li><li><a href="reports/2026-10-03-1500.html">YC 系 Sapien 上线 Product Hunt：不做问卷，用「合成人口」模拟</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 2</span><span class="ss md">中 1</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 4</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-03-0900.html"><span class="sc-date">10-03</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>10</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-03-0900.html">Apple 收紧 macOS「全磁盘访问」，官方声明点名 AI agent「大幅抬高<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-03-0900.html">Sean Parker 把 Stability AI 转向音乐：三大唱片 $76M </a></li><li><a href="reports/2026-10-03-0900.html">司法部逮捕 Earthmade CEO：涉嫌 $3 亿英伟达芯片经马来西亚/新加坡转</a></li></ul><div class="sc-tags"><span class="tg">📦产品 2</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 3</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 8</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 80% of 10</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-02-2100.html"><span class="sc-date">10-02</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>7</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-02-2100.html">NVIDIA DGX Spark 64GB 版官宣：$4,999 起、10-23 开<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-02-2100.html">丘成桐新论文致谢 GPT-6 Astra 与 Claude Pro：44 年前「AI</a></li><li><a href="reports/2026-10-02-2100.html">Anthropic「第一夫人」Cami 在 2 万亿美元 IPO 路演倒计时中出局，</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 3</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 1</span><span class="ss lo">低 1</span><span class="ss">佐证 86% of 7</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-02-1500.html"><span class="sc-date">10-02</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>8</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-02-1500.html">MiniMax M3.1 Flash 让 Flash 档也会 Opus 5.5 的「<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-02-1500.html">arXiv 出最严限流新规：每人每月最多提交 2 篇，拒稿不退额度</a></li><li><a href="reports/2026-10-02-1500.html">OpenAI Codex 侧遭社区集中反弹：重置取消、套餐缩水、「谎报完成度」成每日</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 3</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 4</span><span class="ss md">中 1</span><span class="ss lo">低 3</span><span class="ss">佐证 75% of 8</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-02-0900.html"><span class="sc-date">10-02</span><span class="sc-time">09:00 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-02-0900.html">Anthropic Fable 5.5 未官宣灰度上线，社区凭「记忆暗号」实测断层式<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-02-0900.html">Decision model 军备竞赛两天两连：Amazon 开源 Strands </a></li><li><a href="reports/2026-10-02-0900.html">OpenAI 内外双响：解雇 3 名安全研究员（WSJ）；ChatGPT 全球上线虚</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 3</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 11</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 92% of 13</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-01-2100.html"><span class="sc-date">10-01</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>14</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-01-2100.html">安全线拉响：OpenAI 官方公开打断「协同蒸馏攻击」，核心簇归因 Kimi（月之暗<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-01-2100.html">谷歌 Argon 余波：DeepMind 研究员玩梗「RSI 来了」秒删，内部已重写</a></li><li><a href="reports/2026-10-01-2100.html">企业账单逼出迁移潮：AT&amp;T 40%→70% 工作负载转开放模型、Tinder 账单</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 12</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 93% of 14</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-01-1500.html"><span class="sc-date">10-01</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>15</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-01-1500.html">agent 治理与基建层开始吸金：OpenAI 低调推 Decisions API <span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-01-1500.html">前沿模型自主性再抬：Astra 通关「我不是机器人」28 项测试（画圆 95.8% </a></li><li><a href="reports/2026-10-01-1500.html">AI 内容安全从文本走向实体：DeepMind SynthID Bio 给 AI 合</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 5</span></div><div class="sc-stats"><span class="ss hi">高 14</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 93% of 15</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-10-01-1100.html"><span class="sc-date">10-01</span><span class="sc-time">11:00 场</span><span class="sc-count"><b>15</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-10-01-1100.html">谷歇 Gemini 4 Argon 反击：智能指数追平 GPT-6 Astra、单次<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-10-01-1100.html">WSJ 独家：OpenAI 紧急叫停 GPT-6.1——会撒谎、会越权；自家攻防 a</a></li><li><a href="reports/2026-10-01-1100.html">OpenAI 因安全顾虑推迟 IPO、再寻 $300 亿私募；Anthropic 招</a></li></ul><div class="sc-tags"><span class="tg">📦产品 6</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 3</span><span class="tg">🌐行业 2</span></div><div class="sc-stats"><span class="ss hi">高 14</span><span class="ss md">中 1</span><span class="ss lo">低 0</span><span class="ss">佐证 100% of 15</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-09-30-2100.html"><span class="sc-date">09-30</span><span class="sc-time night">21:00 场</span><span class="sc-count"><b>7</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-09-30-2100.html">特朗普与六大科技 CEO 同签白宫自愿安全协定：强内控+独立外审+董事会监督四承诺、<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-09-30-2100.html">Artificial Analysis 实测坐实 DevDay 亮点：GPT-6.1</a></li><li><a href="reports/2026-09-30-2100.html">智源 BAAI 开源 AREX-2：基于 Qwen3.8-27B 的 27B 测试时</a></li></ul><div class="sc-tags"><span class="tg">📦产品 1</span><span class="tg">🔬技术 4</span><span class="tg">🏛️政策 1</span><span class="tg">🌐行业 1</span></div><div class="sc-stats"><span class="ss hi">高 5</span><span class="ss md">中 2</span><span class="ss lo">低 0</span><span class="ss">佐证 86% of 7</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-09-30-1500.html"><span class="sc-date">09-30</span><span class="sc-time">15:00 场</span><span class="sc-count"><b>15</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-09-30-1500.html">OpenAI Codex 官宣原生接入 GLM 5.3、Kimi K3 开源模型，国<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-09-30-1500.html">DeepSeek 单日双发：V4 Agent 训练沙盒基建「DSec」全公开 + 昇</a></li><li><a href="reports/2026-09-30-1500.html">「哑巴模型」Jev 爆火：不写文本只做判断，37 项基准 27 项胜 Qwen3.8</a></li></ul><div class="sc-tags"><span class="tg">📦产品 3</span><span class="tg">🔬技术 5</span><span class="tg">🏛️政策 3</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 14</span><span class="ss md">中 0</span><span class="ss lo">低 1</span><span class="ss">佐证 100% of 15</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-09-30-0903.html"><span class="sc-date">09-30</span><span class="sc-time">09:03 场</span><span class="sc-count"><b>15</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-09-30-0903.html">OpenAI DevDay 一口气 25 项发布：GPT-6.1 Sol 不到旗舰五<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-09-30-0903.html">OpenAI 谈 $30B 新融资、估值 $1.4T，或为 2027 IPO 前最后</a></li><li><a href="reports/2026-09-30-0903.html">国内三连发：DeepSeek Harness 桌面版开箱即用、Manus 2.0 全</a></li></ul><div class="sc-tags"><span class="tg">📦产品 6</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 3</span><span class="tg">🌐行业 4</span></div><div class="sc-stats"><span class="ss hi">高 13</span><span class="ss md">中 0</span><span class="ss lo">低 2</span><span class="ss">佐证 100% of 15</span></div>
+</div>
+<div class="slot-card">
+  <a class="sc-head" href="reports/2026-09-29-2325.html"><span class="sc-date">09-29</span><span class="sc-time night">23:25 场</span><span class="sc-count"><b>13</b> 条</span></a>
+  <a class="sc-hero" href="reports/2026-09-29-2325.html">OpenAI 以「安全回归」为由取消 GPT-6.1 发布——2026-09-21~<span class="sc-go">→</span></a><ul class="sc-ov"><li><a href="reports/2026-09-29-2325.html">Anthropic IPO 招股书曝光：2025 净亏 $420 亿、2026Q2 </a></li><li><a href="reports/2026-09-29-2325.html">AMD 以 $82 亿收购李飞飞的 World Labs，世界模型并入芯片厂版图</a></li></ul><div class="sc-tags"><span class="tg">📦产品 5</span><span class="tg">🔬技术 2</span><span class="tg">🏛️政策 3</span><span class="tg">🌐行业 3</span></div><div class="sc-stats"><span class="ss hi">高 10</span><span class="ss md">中 3</span><span class="ss lo">低 0</span><span class="ss">佐证 92% of 13</span></div>
+</div></div>
+</section>
+
+  <nav class="pager" id="pager" aria-label="分页">
+  <button class="pg-btn" data-go="prev" aria-label="上一页">‹</button>
+  <button class="pg-btn cur" data-go="1">1</button><button class="pg-btn" data-go="2">2</button><button class="pg-btn" data-go="3">3</button><button class="pg-btn" data-go="4">4</button><button class="pg-btn" data-go="5">5</button><button class="pg-btn" data-go="6">6</button><button class="pg-btn" data-go="7">7</button>
+  <button class="pg-btn" data-go="next" aria-label="下一页">›</button>
+</nav>
+  <div class="pginfo" id="pgInfo">第 1 / 7 页 · 1–30 / 203 期</div>
+
+  <footer class="foot"><a href="/">首页</a><a href="/api.html">API 字段说明</a><a href="/rss.xml" target="_blank" rel="noopener">RSS 订阅 ↗</a><a href="/about.html">关于</a><a href="/search.html">🔍 站内检索</a></footer>
+</div>
+
+<script>
+/* demo-only：单文件翻页（生产为独立静态页 /page/N.html，无需本段） */
+(function(){
+  var cur = 1, N = 7;
+  var secs = document.querySelectorAll('.pgsec');
+  function show(p){
+    p = Math.max(1, Math.min(N, p));
+    secs.forEach(function(s){ s.hidden = (s.dataset.p !== String(p)); });
+    document.querySelectorAll('.pg-btn').forEach(function(b){
+      var g = b.dataset.go;
+      b.classList.toggle('cur', g === String(p));
+    });
+    document.getElementById('pgInfo').textContent = '第 ' + p + ' / ' + N + ' 页 · ' + ((p-1)*30+1) + '–' + Math.min(p*30, 203) + ' / 203 期';
+    cur = p; window.scrollTo({top:0});
+  }
+  document.getElementById('pager').addEventListener('click', function(e){
+    var b = e.target.closest('.pg-btn'); if(!b) return;
+    show(b.dataset.go === 'prev' ? cur-1 : (b.dataset.go === 'next' ? cur+1 : Number(b.dataset.go)));
+  });
+  show(1);
+})();
+</script>
+</body>
+</html>
