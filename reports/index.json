@@ -1,6 +1,32 @@
 {
-  "count": 202,
+  "count": 203,
   "reports": [
+    {
+      "id": "2026-12-06-1500",
+      "date": "2026-12-06",
+      "time": "15:00",
+      "title": "AI 情报 · 12-06 15:00 场",
+      "itemCount": 5,
+      "coverage": "2026-12-06 09:05 → 2026-12-06 15:10（Asia/Shanghai）",
+      "note": "鹿明机器人 A+ 已在 09:00 场收录不重复；OpenAI/Anthropic 后量子声明为 12-04 场信号的正式兑现，本期只作回访不作新条",
+      "overview": [
+        "Google DeepMind 把约 2.8 万篇数学与计算机论文全部做成 Lean 4 形式化证明并开源，AI 替人类「验数学」从口号变成可下载的语料。",
+        "微软亚洲研究院联合四校开源 Agent 框架 Freehand，砍到只剩一个 bash 终端，跑分反而压过 OpenAI/Anthropic/Google 官方原生 Harness。",
+        "MiniMax H3 开源满四个月下载量破 2 亿，近 30 天约 26 次/秒，中国开源模型首次跑到这个量级。",
+        "脑机接口明星 Synchron 拿了 3.45 亿美元后，最「微创」方案却卡在引线难题上——资本热度撞上工程天花板。",
+        "多地密集出台智能网联汽车产业新政，把 L3、L4 级高阶自动驾驶写进地方产业规划。"
+      ],
+      "sectionCounts": {
+        "product": 2,
+        "tech": 2,
+        "policy": 1,
+        "industry": 0
+      },
+      "rawStats": {
+        "candidates": 76,
+        "selected": 5
+      }
+    },
     {
       "id": "2026-12-06-0900",
       "date": "2026-12-06",

@@ -1,0 +1,323 @@
+{
+  "id": "2026-12-06-1500",
+  "date": "2026-12-06",
+  "time": "15:00",
+  "title": "AI 情报 · 12-06 15:00 场",
+  "generatedAt": "2026-12-06T07:08:30.610Z",
+  "coverage": "2026-12-06 09:05 → 2026-12-06 15:10（Asia/Shanghai）",
+  "notes": [
+    "鹿明机器人 A+ 已在 09:00 场收录不重复；OpenAI/Anthropic 后量子声明为 12-04 场信号的正式兑现，本期只作回访不作新条"
+  ],
+  "itemCount": 5,
+  "rawStats": {
+    "candidates": 76,
+    "selected": 5
+  },
+  "overview": [
+    "Google DeepMind 把约 2.8 万篇数学与计算机论文全部做成 Lean 4 形式化证明并开源，AI 替人类「验数学」从口号变成可下载的语料。",
+    "微软亚洲研究院联合四校开源 Agent 框架 Freehand，砍到只剩一个 bash 终端，跑分反而压过 OpenAI/Anthropic/Google 官方原生 Harness。",
+    "MiniMax H3 开源满四个月下载量破 2 亿，近 30 天约 26 次/秒，中国开源模型首次跑到这个量级。",
+    "脑机接口明星 Synchron 拿了 3.45 亿美元后，最「微创」方案却卡在引线难题上——资本热度撞上工程天花板。",
+    "多地密集出台智能网联汽车产业新政，把 L3、L4 级高阶自动驾驶写进地方产业规划。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "MiniMax H3 开源满四个月下载量破 2 亿，近 30 天约 26 次/秒",
+          "meta": "新浪·2026-12-06 14:17",
+          "urls": [
+            "https://www.minimax.cn"
+          ],
+          "summary": "H3 于 08-03 正式开源，至今四个月累计下载破 2 亿次，近 30 天稳定约 26 次/秒。这是国产开源权重模型第一次跑到「亿级日活跃下载」量级，此前锚点停在 Llama 系列和 Qwen 的千万级。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "下载量本身就是护城河的读数。开源不再只是「发权重换心智」，而是能直接换算成推理调用量与云分成——MiniMax 把开源做成了获客漏斗，2 亿次下载背后是 API、企业版和增值服务的入口。对变现路径的启示：开源模型的商业天花板在推理侧，不在授权侧。"
+            }
+          ],
+          "source_tier": null,
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 新浪引用闫俊杰口径 + minimax.cn 官方",
+          "publish_time": "2026-12-06 14:17",
+          "verify_note": "外部检索（新浪 2026-12-06 06:17:05 GMT《MiniMax创始人闫俊杰：H3开源四个月下载量破2亿，近30天约26次/秒》直接引用创始人口径；https://www.minimax.cn 08-03 正式开源；H3 Image 另见智源社区 11-12）",
+          "entities": [
+            {
+              "name": "MiniMax",
+              "type": "企业"
+            },
+            {
+              "name": "H3",
+              "type": "产品"
+            },
+            {
+              "name": "闫俊杰",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.minimax.cn",
+            "raw_ref": "reports/raw/2026-12-06-1500.json#candidates[76]",
+            "source_id": "kr36",
+            "source_name": "新浪/量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-06-1500/01_www.minimax.cn_609aff46.html",
+            "sha256": "db9b82af1843b24803a35207577452dd001e1b899b0629aa6323eeab0429c235",
+            "fetched_at": "2026-12-06T07:07:30.059Z"
+          }
+        },
+        {
+          "title": "脑机接口明星 Synchron 融资 3.45 亿美元后，最「微创」方案却卡在引线难题",
+          "meta": "36氪·2026-12-05 17:04",
+          "urls": [
+            "https://36kr.com/p/4099988633191431"
+          ],
+          "summary": "Synchron 在拿到 3.45 亿美元融资后，其主打的「最微创」植入式方案被曝卡在引线（电极导线的长期稳定性）难题上——资本已经到位，工程良率还没跟上。这类「融资额越大、落地预期越高」的落差，往往出现在硬科技向工程化过渡的拐点。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "对 AI 变现的含义不在脑机本身，而在「叙事融资 vs 可交付工程」之间的裂缝：投资人在给管线估值时，已经开始区分「论文/样机可行」与「可量产可长期植入」。做 ToB 医疗 AI 的团队，谁能把临床验证周期讲清楚，谁就能在这一轮拿到更实的估值。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展",
+            "融资交易"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·36氪，36kr 12-05 09:04 GMT 同报",
+          "publish_time": "2026-12-05 17:04",
+          "event_time": "2026-12-05",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（36Kr 2026-12-05 09:04:00 GMT《融资3.45亿美元后 脑机接口明星Synchron陷技术瓶颈：最\"微创\"方案竟卡在引线难题》同报；无第三方独立源，直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Synchron",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4099988633191431",
+            "raw_ref": "reports/raw/2026-12-06-1500.json#candidates[56]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-06-1500/02_36kr.com_10718dba.html",
+            "sha256": "a03e307067dbd3b08ae0c14ce1c18b78a6138e8e7451bf945f7fd825787ed557",
+            "fetched_at": "2026-12-06T07:07:30.311Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "Google DeepMind 把约 2.8 万篇论文做成 Lean 4 形式化证明并开源",
+          "meta": "36氪·2026-12-06 12:51",
+          "urls": [
+            "https://36kr.com/p/4100198635734275"
+          ],
+          "summary": "Google DeepMind 将横跨约 20 年、约 2.8 万篇数学与计算机科学论文，用 Lean 4 做形式化（机器可验证的证明）后全部公开到 GitHub。这是把「AI 检验人类全部数学遗产」从演示推论变成可下载语料的一次性落地。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "价值不在于又一批数据集，而在于「形式化」把模糊的自然语言证明变成机器可逐行核验的对象——这为自动证明验证、教材纠错和科研质检提供了地基。若能持续增量更新，等于给整个数学社区装了一层自动审校。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "变现切口在「证明即服务」：面向高校与研究所的形式化代写、旧文献自动转 Lean、以及给 Lean 项目做 CI 级校验，都是能按席位或按项目收费的产品形态。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36Kr+OfficeChai+Pillitteri 多源",
+          "publish_time": "2026-12-06 12:51",
+          "verify_note": "外部检索（36Kr 2026-12-06 04:51:17 GMT 同题报道《28,000 Papers Spanning 20 Years...》 https://36kr.com/p/4100198635734275 ；OfficeChai 2026-12-05、Pasquale Pillitteri 2026-12-04 同报）",
+          "entities": [
+            {
+              "name": "Google DeepMind",
+              "type": "企业"
+            },
+            {
+              "name": "Lean 4",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4100198635734275",
+            "raw_ref": "reports/raw/2026-12-06-1500.json#candidates[13]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-06-1500/03_36kr.com_ef4d6989.html",
+            "sha256": "4d02ab55c0e1273ecb7a8dfba1521f994987c8ff17609be68724c099ef1a004b",
+            "fetched_at": "2026-12-06T07:07:30.547Z"
+          }
+        },
+        {
+          "title": "微软亚洲研究院联合四校开源 Agent 框架 Freehand：一个 bash 跑赢御三家官方 Harness",
+          "meta": "量子位·2026-12-06 12:13",
+          "urls": [
+            "https://www.qbitai.com/2026/12/515599.html"
+          ],
+          "summary": "MSRA 联合西安交大、浙大、复旦推出开源 Agent Harness「Freehand」，反其道把动辄几千词的系统提示词、几十个预设专用工具、固定阈值的上下文压缩全拆掉，只留约 200 词运行说明加一个 bash 终端，跑分反而超过 OpenAI、Anthropic、Google 三家的官方原生框架。文章标题里的「苦涩的教训」直指 agent 工程越堆越重。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "技术信号很直接：agent 能力的上限可能不在脚手架的厚度，而在模型本身变强后，繁文缛节反而成了拖累。这跟「模型吃掉中间件」的老判断一脉相承。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "对做 agent 产品的团队是减负信号：能用一个通用终端 + 少量提示跑通，就不必为每家模型重搭一整套工具链。自建 harness 的维护成本和 token 账单都能砍一截，也给了中小团队用开源框架追平大厂 agent 体验的可能。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·量子位一手报道",
+          "publish_time": "2026-12-06 12:13",
+          "verify_note": "未见独立来源(外查 12-06)（Google News 未检到非量子位同报源）",
+          "entities": [
+            {
+              "name": "微软亚洲研究院",
+              "type": "企业"
+            },
+            {
+              "name": "Freehand",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/515599.html",
+            "raw_ref": "reports/raw/2026-12-06-1500.json#candidates[22]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-06-1500/04_www.qbitai.com_bdb49b1c.html",
+            "sha256": "8edfecc2fbe6cf959050eb9ad01bfee5b51171e85d2b7f5f594693effb9b72d2",
+            "fetched_at": "2026-12-06T07:07:30.979Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "icon": "🏛️",
+      "title": "政策监管",
+      "items": [
+        {
+          "title": "多地密集出台智能网联汽车产业新政，把 L3、L4 级高阶自动驾驶写进地方规划",
+          "meta": "凤凰网财经 / 大河财立方·2026-12-06 10:04",
+          "urls": [
+            "https://36kr.com/p/4100124058665987"
+          ],
+          "summary": "多个地方在同一时间窗口内出台智能网联汽车产业专项政策，把 L3、L4 级高阶自动驾驶明确纳入地方产业布局。政策从「示范运营」转向「产业扶持 + 路权开放」的组合拳。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "地方抢的是「自动驾驶第一城」的名片和产业链落地税收。政策密集出台意味着路测牌照、数据合规、责任划分的地方细则会陆续落地——对做车载感知、规控和车路协同的团队，这是订单窗口打开的前奏。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "变现上，L3/L4 合规的关键卡点是「责任归属」和「数据闭环」。能把感知-决策-数据回流做成可交付模块、并帮车企过合规审查的供应商，会在这轮地方招标里先拿到钱。"
+            }
+          ],
+          "source_tier": null,
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 凤凰网财经+大河财立方",
+          "publish_time": "2026-12-06 10:04",
+          "verify_note": "外部检索（凤凰网财经 2026-12-06 02:04:44 GMT、大河财立方 2026-12-06 02:17:32 GMT 双源同报；https://36kr.com/p/4100124058665987 ）",
+          "entities": [
+            {
+              "name": "智能网联汽车",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4100124058665987",
+            "raw_ref": "reports/raw/2026-12-06-1500.json#candidates[44]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-06-1500/05_36kr.com_140651c4.html",
+            "sha256": "13c1c5182d68fbf36b22441459fbc16df349015c6355097bad5030d60c59a884",
+            "fetched_at": "2026-12-06T07:07:31.222Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": []
+    }
+  ],
+  "signals": [
+    {
+      "lead": "agent「脚手架做减法」能否被模型迭代继续验证",
+      "text": "（SIG-新增，check 2026-12-20）：MSRA Freehand 用约 200 词 + 一个 bash 终端跑赢御三家官方 Harness，与本期 Google 2.8 万篇形式化一起，指向「模型变强→中间件变薄」。盯：OpenAI/Anthropic/Google 是否在自家新版框架里持续删减工具与系统提示；第三方是否有团队用极简 harness 复现「减法红利」；「agent 工程外包/维护」这个市场会不会因框架开源化而萎缩。",
+      "sigId": null
+    },
+    {
+      "lead": "agent 自主科研产出能否复现并产品化",
+      "text": "本期 Google 2.8 万篇论文 Lean 形式化开源，是「把 AI 科研产出做成可下载、可复用资产」的又一实证；633 码字的第三方复现仍未见，check 维持 2026-12-20。",
+      "sigId": "SIG-20261206-0900-1"
+    },
+    {
+      "lead": "（延续，已兑现）PQC 迁移死线是否被正式背书",
+      "text": "12-05 两家官方联合声明已正式背书，见本期覆盖时段说明；下一步看 NIST 是否改时间表、银行/交易所迁移公告是否跟随 2027 上半年，check 2026-12-20。",
+      "sigId": "SIG-20261206-0900-2"
+    }
+  ],
+  "sourceStatus": [
+    "- 量子位 geekpark：geekpark 本期 curl 超时（25s，已收到部分字节解析失败），量子位正常",
+    "- techcrunch / theverge / ars / arxiv / openai / hn：本期窗口内 0 候选（openai 403、arxiv 403、hn 502 网络错误），非故障，官方源更新窗口错位",
+    "- 36氪 / Anthropic / reddit / gh-trending：正常，本期 AI 相关候选主要出自 36氪"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-06-1500.json",
+    "evidence_file": "reports/raw/2026-12-06-1500.evidence.json",
+    "snapshot_dir": "archives/2026-12-06-1500/",
+    "raw_candidates": 77,
+    "matched": 5
+  }
+}
