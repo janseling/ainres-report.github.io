@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:16:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:53:18 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 12-07 09:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-12-07-0900.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-07-0900.html</guid>
+      <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
+      <description>拿到 1 亿美元估值的 vibe-coding 公司 Anything 关停应用构建器，并把用户往 Replit 赶。</description>
+    </item>
     <item>
       <title>AI 情报 · 12-06 21:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-12-06-2100.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-30-2100.html</guid>
       <pubDate>Mon, 30 Nov 2026 13:00:00 GMT</pubDate>
       <description>商务部、海关总署公告 2026 年第 63 号，对部分腿式机器人相关物项实施出口管制。</description>
-    </item>
-    <item>
-      <title>AI 情报 · 11-30 15:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-11-30-1500.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-11-30-1500.html</guid>
-      <pubDate>Mon, 30 Nov 2026 07:00:00 GMT</pubDate>
-      <description>STEPQuant 把 Delta 规则循环状态压到名义 6-bit，SGLang 里状态压缩超 5 倍、总显存最高降 68.7%。</description>
     </item>
   </channel>
 </rss>

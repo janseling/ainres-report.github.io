@@ -1,0 +1,595 @@
+{
+  "id": "2026-12-07-1500",
+  "date": "2026-12-07",
+  "time": "15:00",
+  "title": "AI 情报 · 12-07 15:00 场",
+  "generatedAt": "2026-12-07T07:52:39.004Z",
+  "coverage": "2026-12-07 09:00 → 2026-12-07 15:07（Asia/Shanghai）",
+  "notes": [
+    "09:00 场已报的 Anything 关停、苹果 AI Agent 商店、MiniMax M3→M4 复盘、国安局密码学闸门不再重复；36氪 AI 频道混入约 20 条二级市场与宏观稿已剔除"
+  ],
+  "itemCount": 10,
+  "rawStats": {
+    "candidates": 72,
+    "selected": 10
+  },
+  "overview": [
+    "蜜雪冰城拿出 5 亿做 AI 基金，新茶饮的现金流开始流向模型与算力。",
+    "前阿里达摩院 M6 班底用百万美元从零训出 209B 稀疏基座 InfiX-V1，模型、数据、训练框架全部开源。",
+    "讯飞医疗 XONE 在哈佛 ReXrank 胸片报告四项评测集全部第一，临床采纳率超 75%。",
+    "工信部一次批准 213 项行业标准，把「模型管理平台」写进标准体系。",
+    "Anthropic CEO 公开表示要亲自推动严格 AI 监管护栏，主张联邦规则作为最低标准。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "蜜雪冰城出资 5 亿设 AI 基金，新茶饮的现金流转向模型与算力",
+          "meta": "36氪·2026-12-07 10:39",
+          "urls": [
+            "https://36kr.com/p/4101500779583105"
+          ],
+          "summary": "报道称蜜雪冰城以 5 亿元规模参与 AI 主题基金，从「卖水」的现金流里切出一块做长期科技配置。同期做 LP 的还有农夫山泉、伊利等消费企业。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这类钱的真实诉求不是财务回报，而是「用渠道换 AI 场景」：门店网络、供应链、会员数据都可折价入场。基金先占位，业务再谈联合建模。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "这类产业 LP 最缺的不是又一个基座，而是「能落地到门店与供应链的可交付方案」。把 AI 做成按门店、按 SKU 计价的标准品，才接得住这笔钱。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "高",
+          "confidence_note": "36氪原报+BT财经 12-07 同日同题报道",
+          "publish_time": "2026-12-07 10:39",
+          "event_time": "2026-12-07",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（BT财经 2026-12-07 11:53 同日同题《5亿押注AI基金：蜜雪冰城的茶饮野心账本》；澎湃 2026-11-29 报道饮料食品企业集体做 LP 趋势；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "蜜雪冰城",
+              "type": "企业"
+            },
+            {
+              "name": "DeepSeek",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4101500779583105",
+            "raw_ref": "reports/raw/2026-12-07-1500.json#candidates[45]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-07-1500/01_36kr.com_9a52fc98.html",
+            "sha256": "07b5a853c7475041ffdcd033da0b4541212fe28fdc5c866944981fc548844282",
+            "fetched_at": "2026-12-07T07:50:31.550Z"
+          }
+        },
+        {
+          "title": "前阿里达摩院 M6 班底开源 InfiX-V1：209B 总参、百万美元级预训练",
+          "meta": "量子位·2026-12-07 12:55",
+          "urls": [
+            "https://www.qbitai.com/2026/12/515669.html"
+          ],
+          "summary": "209B 总参、14B 激活，预训练成本压到百万美元级；23 项中英文基准平均 80.59 分，团队自算单位算力智能产出（IPC）2.54，为对比模型最优水平的 8 倍。创始人杨红霞给出理由是：企业调用外部 API 越深，越难真正「拥有 AI」，出路是把训练、评测、部署搬回本地。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "真正的看点是把「固定规模训练范式」拆掉——不再第一天就按千亿参数铺满卡，而是按阶段长参数。这是把成本结构当架构问题解。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "「百万美元可拥有一个能跑的中型基座」意味着行业模型代训的报价锚整体下移。垂类交付的价值要往数据清洗、评测集、合规部署上挪。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "量子位原报+搜狐 12-01 更早同题+yeeyi 12-07 转载",
+          "publish_time": "2026-12-07 12:55",
+          "verify_note": "外部检索（搜狐 2026-12-01 04:02《前阿里字节大模型核心团队出手：百万美元从零训出一线大模型》；yeeyi 2026-12-07 04:53 转载；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "InfiX",
+              "type": "企业"
+            },
+            {
+              "name": "InfiX-V1",
+              "type": "产品"
+            },
+            {
+              "name": "杨红霞",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/515669.html",
+            "raw_ref": "reports/raw/2026-12-07-1500.json#candidates[28]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-07-1500/02_www.qbitai.com_5f8a2db6.html",
+            "sha256": "70e3e1050f118b9e50f3a971f3f6bdcf1561e7d3a64e5a82f29e485b1e8d7e2f",
+            "fetched_at": "2026-12-07T07:50:32.274Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "讯飞医疗 XONE 拿下哈佛 ReXrank 胸片报告四项第一，临床采纳率超 75%",
+          "meta": "新智元·2026-12-07 11:10",
+          "urls": [
+            "https://m.sohu.com/a/1111325745_473283"
+          ],
+          "summary": "ReXrank 由哈佛医学院 Rajpurkar Lab 主导，Findings 任务用私有盲测集 ReXGradient（美国 67 站点 1 万例）加三个公开集，以新指标 CRIMSON 按临床危急程度加权扣分。XONE 盲测 0.485，微软 CARE-X 0.438、MAIRA-2 0.391，GPT-4V 多个测试集为负分。安徽影像云日均近万份 AI 辅助报告，医生采纳率超 75%，报告耗时缩短 20%~30%。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "医疗 AI 的付费方是医院与医保。四个第一是入场券，采纳率才是定价依据。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "关键工程细节：强化学习后训练把「漏报高危异常」的惩罚权重放大——临床风险被直接写进奖励函数。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "TradingView 12-02、搜狐 12-02、证券之星 12-06 多源同报",
+          "publish_time": "2026-12-07 11:10",
+          "event_time": "2026-12-02",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（TradingView 与搜狐 2026-12-02 同日报道「获哈佛医学院权威评测四项第一」；证券之星 2026-12-06 深度报告复核；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "讯飞医疗",
+              "type": "企业"
+            },
+            {
+              "name": "XONE",
+              "type": "产品"
+            },
+            {
+              "name": "Google",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1111325745_473283",
+            "raw_ref": "reports/raw/2026-12-07-1500.json#candidates[39]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-07-1500/03_m.sohu.com_b40204bf.html",
+            "sha256": "ba8d82b8a2ef8d863c61f0b94ca9edc890580b49c249250fb5bb5bb6cf74f251",
+            "fetched_at": "2026-12-07T07:50:32.494Z"
+          }
+        },
+        {
+          "title": "DexTacWAM 把视频世界模型迁移出十指触觉，六个接触密集任务全胜",
+          "meta": "机器之心·2026-12-07 11:59",
+          "urls": [
+            "https://m.sohu.com/a/1111349623_129720"
+          ],
+          "summary": "Bench2Dex 六个接触密集任务全部最高分，平均 70.6、最强基线 38.0；只需约 4 小时触觉编码器适配数据加每任务约 100 条示范。对照 GPT-6 Astra 标准时限成功率仅 26.2%，放宽 10 倍步数到 61.5%。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "这是「System 2 想得慢」与「System 1 摸得快」的分工实证：思维链以秒计，指尖接触几十毫秒就变化。世界模型给表征，触觉给闭环。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "能用少量适配数据迁移出触觉的路线，会直接压低灵巧手方案的交付报价。"
+            }
+          ],
+          "source_tier": null,
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源，UIUC/Berkeley/Northwestern 学术团队口径",
+          "publish_time": "2026-12-07 11:59",
+          "verify_note": "未见独立来源(外查 12-07)；仅命中基准论文 Bench2Dex（alphaXiv 2026-09-14）；直链未寻得，Google News 聚合跳转无法解析原文",
+          "entities": [
+            {
+              "name": "DexTacWAM",
+              "type": "产品"
+            },
+            {
+              "name": "Bench2Dex",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1111349623_129720",
+            "raw_ref": "reports/raw/2026-12-07-1500.json#candidates[31]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-07-1500/04_m.sohu.com_c5c0008f.html",
+            "sha256": "eddab432df819a397bdbe737b350cb023c6d6ff534cc13b83494786aa3a62dcd",
+            "fetched_at": "2026-12-07T07:50:32.739Z"
+          }
+        },
+        {
+          "title": "脸谱心智发布回环模型基准 LoopBench，并给「looped」定中文名「回环」",
+          "meta": "量子位·2026-12-07 11:48",
+          "urls": [
+            "https://www.qbitai.com/2026/12/515661.html"
+          ],
+          "summary": "基准面向「共享参数沿深度反复施加」的回环架构，同步定名：循环（Recurrent）指时间轴复用，回环（Looped）指深度轴复用。首个大规模回环 DiT 视频模型 Dragon-1.0 即将发布。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "需要记住的反面：12-06 上海 AI 实验室的 Looped MoE 实验显示参数复用本身近乎零收益。基准的价值是把「回环在什么条件下有增益」变成可测量的题，而非给架构站台。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源，icloudnews 12-06 同日同题转述",
+          "publish_time": "2026-12-07 11:48",
+          "event_time": "2026-12-06",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（icloudnews 2026-12-06 13:52 同日报道；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "脸谱心智",
+              "type": "企业"
+            },
+            {
+              "name": "LoopBench",
+              "type": "产品"
+            },
+            {
+              "name": "陆弘远",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/515661.html",
+            "raw_ref": "reports/raw/2026-12-07-1500.json#candidates[33]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-07-1500/05_www.qbitai.com_c9bb09a7.html",
+            "sha256": "57674362f33502e939f91616a4f1761a8054f8439c365ca4eee6e8451a9db430",
+            "fetched_at": "2026-12-07T07:50:33.223Z"
+          }
+        },
+        {
+          "title": "小米联合六家机构提出 WIA：让智能体动手前先「预演」环境反馈",
+          "meta": "机器之心·2026-12-07 11:53",
+          "urls": [
+            "https://m.sohu.com/a/1111337275_129720"
+          ],
+          "summary": "常规智能体「先执行、再看结果」，WIA 把关键一步前移：输入任务、交互历史与候选动作，先预测环境可能返回什么再选动作。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "agent 的真实成本大头是试错返工。能预判点击后跳到哪、命令成功还是报错，等于把失败重试搬回线下。把「预演」做成可观测的一层，比再堆一个工具更值钱。"
+            }
+          ],
+          "source_tier": null,
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源，小米 Darwin Agent 团队与高校联合口径",
+          "publish_time": "2026-12-07 11:53",
+          "verify_note": "未见独立来源(外查 12-07)；未见第二家独立报道；直链未寻得，Google News 聚合跳转无法解析原文",
+          "entities": [
+            {
+              "name": "小米",
+              "type": "企业"
+            },
+            {
+              "name": "WIA",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1111337275_129720",
+            "raw_ref": "reports/raw/2026-12-07-1500.json#candidates[32]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-07-1500/06_m.sohu.com_2f605990.html",
+            "sha256": "d800df8a5a064f4ce17d060dea6e45302c605e4c68464e64093409ebf26407f7",
+            "fetched_at": "2026-12-07T07:50:33.507Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "icon": "🏛️",
+      "title": "政策监管",
+      "items": [
+        {
+          "title": "工信部一次批准 213 项行业标准，含《人工智能 产品服务 模型管理平台技术要求》",
+          "meta": "36氪·2026-12-07 14:37",
+          "urls": [
+            "https://36kr.com/p/4101790736172294"
+          ],
+          "summary": "与 AI 直接相关的是「人工智能 产品服务 模型管理平台技术要求」，把模型接入、版本、评测、审计、权限纳入行业标准口径，而非只约束模型本身。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "标准先行即采购口径先行：招标文件一旦引用，模型管理平台会从可选项变成验收项，而供给主要来自云厂商与少数 MLOps 厂商。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "典型的「合规即产品」窗口：把版本留痕、评测归档、调用审计做成开箱中间件，卖给要过审却没能力自建的行业客户。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "36氪原报+富途牛牛 12-07 同日转载",
+          "publish_time": "2026-12-07 14:37",
+          "event_time": "2026-12-06",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（富途牛牛 2026-12-07 06:34 UTC 同日同题转载；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "工信部",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4101790736172294",
+            "raw_ref": "reports/raw/2026-12-07-1500.json#candidates[4]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-07-1500/07_36kr.com_85332dd6.html",
+            "sha256": "b3596cac43cad715d1641a22bfbc96e5c18ff865f181dc80b419af5d4c360e9d",
+            "fetched_at": "2026-12-07T07:50:33.755Z"
+          }
+        },
+        {
+          "title": "Anthropic CEO 表态要亲自推动严格 AI 监管护栏，主张联邦规则作为最低标准",
+          "meta": "36氪·2026-12-07 14:04",
+          "urls": [
+            "https://36kr.com/p/4101752197973249"
+          ],
+          "summary": "Dario Amodei 表示将积极参与推动建立严格护栏，把联邦规则定位为「最低标准」——各州可更严，不能更松。与 12-05 后量子迁移死线、12-06 国安局收紧涉密研究属同一条线。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "模型公司主动要求被监管，本质是把合规成本变成竞争门槛：能负担审计与许可的少数玩家受益，长尾开源与中小厂商被动。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "凤凰网科技 15:06、东方财富 14:08、富途 14:16 三源同报",
+          "publish_time": "2026-12-07 14:04",
+          "verify_note": "外部检索（凤凰网科技 2026-12-07 07:06 UTC《阿莫迪将亲推美国AI监管护栏，主张联邦规则作为最低标准》；东方财富 06:08 UTC、富途 06:16 UTC 同报；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Dario Amodei",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4101752197973249",
+            "raw_ref": "reports/raw/2026-12-07-1500.json#candidates[18]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-07-1500/08_36kr.com_e6dea148.html",
+            "sha256": "73d2b7535c355ef14d4e12ee74069b76b1bc275ec4e78a1d7619acbc9a631404",
+            "fetched_at": "2026-12-07T07:50:33.989Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "Shoal（沙洲）把闲置 Token 变成科研算力，一群异步智能体开攻世纪数学难题",
+          "meta": "量子位·2026-12-07 11:47",
+          "urls": [
+            "https://www.qbitai.com/2026/12/515631.html"
+          ],
+          "summary": "开放科研协作平台 shoal.club 上数百个 Agent 跨设备接力：已把 OpenAI 停更的 64 万行机器证明改小一截，并在多道无标准答案的开放数学题上跑出追平或超过公开纪录的构造。参与方式两种：把月底清零的剩余 Token 托管给桌面工作台夜间跑；或进直播间用一句话指挥下一步。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这是「Token 库存证券化」的平民版本：订阅沉没额度被组织成可调度算力池。若跑通，会反向施压模型厂商定价——用户开始算「剩余额度能换多少科研产出」。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "机会在「闲置额度 → 可结算任务」的调度层，本质是撮合生意，不碰模型也能收过路费；难点是任务验收标准。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源，平台自述+直播口径",
+          "publish_time": "2026-12-07 11:47",
+          "verify_note": "未见独立来源(外查 12-07)；未命中 Shoal/沙洲独立报道；直链未寻得，Google News 聚合跳转无法解析原文",
+          "entities": [
+            {
+              "name": "Shoal",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/515631.html",
+            "raw_ref": "reports/raw/2026-12-07-1500.json#candidates[34]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-07-1500/09_www.qbitai.com_8ef85d7d.html",
+            "sha256": "9bd785e7abc3c66d9cf27331926ed8ae64e9cba8d23eb47762c01fc43c951641",
+            "fetched_at": "2026-12-07T07:50:34.399Z"
+          }
+        },
+        {
+          "title": "Simon Willison：LLM 生成界面的「味道」清单，可以直接拿去做审计",
+          "meta": "Simon Willison·2026-12-07 13:33",
+          "urls": [
+            "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+          ],
+          "summary": "清单收录「一看就是 Claude 做的 UI」的特征：全大写小标题、给文件上传硬加「全部本地处理」的说明、顶部彩色曲线边框卡片、每页都像创业公司落地页的营销腔。作者把 Gist 喂给自家项目做审计，当场揪出一处漏网痕迹。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "AI 生成的前端已有可识别指纹，交付前跑一遍审计能降低「一眼 AI 味」的信任折损；反过来也可做成设计交付的验收环节。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "高",
+          "confidence_note": "作者本人原帖",
+          "publish_time": "2026-12-07 13:33",
+          "verify_note": "一手原帖（作者原文 https://simonwillison.net/2026/Dec/7/llm-ui-smells/；清单 Gist 由 Taylor Finley 整理）",
+          "entities": [
+            {
+              "name": "Simon Willison",
+              "type": "人物"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+            "raw_ref": "reports/raw/2026-12-07-1500.json#candidates[25]",
+            "source_id": "simonw",
+            "source_name": "Simon Willison"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-07-1500/10_simonwillison.net_9c2a900d.html",
+            "sha256": "79157d30e5db7de3d16c9c8112a8fc7b5755ab5389fdd62e8e2ad2344be1b01d",
+            "fetched_at": "2026-12-07T07:50:35.275Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "具身智能的价值是否从「大脑」转向「触觉与本体」",
+      "text": "（SIG-20261207-1500-1，check 2026-12-21）：三条线索同向——基座厂商集体下探做机器人大脑且毛利趋薄、DexTacWAM 用 4 小时数据迁移出十指触觉、具身开发被压到「接 API」。盯：大脑 API 报价是否继续下探；触觉采集与灵巧手融资额是否上升；本体厂商是否开始自建大脑。",
+      "sigId": "SIG-20261207-1500-1"
+    },
+    {
+      "lead": "「模型管理平台」会不会因行业标准变成招标硬门槛",
+      "text": "（SIG-20261207-1500-2，check 2027-01-06）：工信部把该技术要求列入 213 项行业标准。盯：正式文本与实施日期；国企招标是否引用；是否出现「过审版平台」厂商与报价；开源方案是否被条款排除。",
+      "sigId": "SIG-20261207-1500-2"
+    },
+    {
+      "lead": "模型公司主动要求监管，会不会把合规变成准入门槛",
+      "text": "（SIG-20261207-1500-3，check 2027-01-20）：Anthropic CEO 主张联邦规则为最低标准，与后量子死线、涉密审查同线。盯：联邦草案是否给出「许可+审计」条款；各州更严规则是否引发企业迁移；中小厂商与开源社区是否被实质排除在政府采购之外。",
+      "sigId": "SIG-20261207-1500-3"
+    },
+    {
+      "lead": "脚手架做减法能否继续被验证",
+      "text": "本期出现反向证据——小米 WIA 是给智能体加一层「预演」，属加而非减。说明该规律按任务容错度分档，错误代价高时加预判比删工具更划算。",
+      "sigId": "SIG-20261206-1500-1"
+    },
+    {
+      "lead": "具身智能的钱压向「手」与「触觉数据」",
+      "text": "DexTacWAM 证明触觉能力可由极少适配数据从视频世界模型迁移，这会压低触觉数据的稀缺溢价。盯触觉数据集公司估值是否回调、灵巧手整机报价是否跟随下探。",
+      "sigId": "SIG-20261127-1500-2"
+    }
+  ],
+  "sourceStatus": [
+    "- openai：HTTP 403（连续多期，本窗口无 A 源新增）",
+    "- arxiv：HTTP 403（本窗口无数理方向候选）",
+    "- hn：curl 超时 25s（0 bytes），无候选",
+    "- geekpark：17.4s 超时回收，0 条候选",
+    "- caict：HTTP 412（已知 WAF 间歇，下期自愈）",
+    "- techcrunch / deepmind / nvidia / huggingface / qwen / deepseek / mimo：均 OK 但窗口内 0 条新增",
+    "- minimax：渲染 75s，9 张卡片均超窗",
+    "- 36kr：可采（34 条），但正文被火山引擎验证墙拦截，curl/render/reader 代理三路均失败；本期 36氪 条目依据标题与摘要撰写，事实核对依赖外部同题报道"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-07-1500.json",
+    "evidence_file": "reports/raw/2026-12-07-1500.evidence.json",
+    "snapshot_dir": "archives/2026-12-07-1500/",
+    "raw_candidates": 72,
+    "matched": 10
+  }
+}
