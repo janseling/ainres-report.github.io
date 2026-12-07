@@ -1,6 +1,31 @@
 {
-  "count": 206,
+  "count": 207,
   "reports": [
+    {
+      "id": "2026-12-07-2100",
+      "date": "2026-12-07",
+      "time": "21:00",
+      "title": "AI 情报 · 12-07 21:00 场（main 补刊）",
+      "itemCount": 10,
+      "coverage": "2026-12-07 15:05 → 21:05（Asia/Shanghai）",
+      "note": "⚠️ cron 模型中断：`status=error`，模型 `magpie/qiniu/conatus-free` 请求失败，dur=819s、msgSent=0。raw 已落盘（68KB，135 候选）但 evidence/md 未生成。main 复用 raw 补齐全链。",
+      "overview": [
+        "OpenAI 与 Anthropic 罕见联合确认：未公开模型发现现有密码体系底层数学弱点，后量子迁移计划从原定数年提前至 2027 年上半年。",
+        "奥特曼的个人 Agent Dot 主动刷新编码理论世界纪录——A(32,12,15) 构造包含 633 个码字，比 Brouwer 表多 3 个，并附上完整离线验算脚本。",
+        "中国电信星辰大模型 Xing4.1-Preview 正式发布：285B 总参 / 17B 激活，纯用 8192 张昇腾训出。",
+        "Anything 停止 AI 应用构建与托管业务，150 万用户面临 12 月 11 日关闭编辑器、2027 年 1 月 4 日关闭托管服务的迁移窗口。",
+        "NeurIPS 2026 最佳论文公布，四篇覆盖尺度敏感学习、可学习性与可评测性。"
+      ],
+      "sectionCounts": {
+        "tech": 3,
+        "product": 3,
+        "industry": 4
+      },
+      "rawStats": {
+        "candidates": 135,
+        "selected": 10
+      }
+    },
     {
       "id": "2026-12-07-1500",
       "date": "2026-12-07",
