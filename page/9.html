@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script defer src="/analytics.js?v=2"></script>
+<title>AI 情报日报</title>
+<meta name="description" content="面向创业者的 AI 行业情报简报——产品发布/融资、技术突破、政策监管、行业动向与应用玩法。每天 09:00 / 15:00 / 21:00 三期，由 Agent 自动采集定稿。">
+<meta property="og:title" content="AI 情报日报">
+<meta property="og:description" content="面向创业者的 AI 行业情报简报——产品发布/融资、技术突破、政策监管、行业动向与应用玩法。每天 09:00 / 15:00 / 21:00 三期，由 Agent 自动采集定稿。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ainews.im-max.com/">
+<meta property="og:image" content="https://ainews.im-max.com/icon.png">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="600">
+<meta property="og:site_name" content="AI 情报日报">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" href="/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="AI 情报日报" href="/rss.xml">
+<style>
+:root{
+  --bg:#0c0d10; --bg2:#101218; --panel:#15171e; --panel2:#191c24;
+  --line:#262a33; --line2:#31353f;
+  --ink:#d8d5c9; --ink2:#a5a294; --dim:#77746a;
+  --amber:#e8a33d; --amber2:#f5c069; --green:#8cc07a; --red:#d0684f;
+  --mono:ui-monospace,"SF Mono","JetBrains Mono","Cascadia Code",Menlo,Consolas,monospace;
+  --sans:-apple-system,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+a{color:var(--amber2);text-decoration:none}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:
+    repeating-linear-gradient(0deg,transparent 0 2px,rgba(255,255,255,.008) 2px 4px),
+    radial-gradient(ellipse 120% 80% at 50% -10%,#13161e 0%,var(--bg) 58%);
+  color:var(--ink);font-family:var(--sans);min-height:100vh;font-size:14.5px;line-height:1.8;
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* ==== masthead ==== */
+.masthead{padding:52px 0 26px}
+.mh-meta{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--dim);text-transform:uppercase;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.mh-meta .dot{color:var(--amber)}
+.brand{display:flex;align-items:baseline;gap:14px;margin:14px 0 6px;flex-wrap:wrap}
+.brand h1{font-size:26px;font-weight:800;letter-spacing:.06em}
+.brand h1 em{font-style:normal;color:var(--amber)}
+.brand .sub{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.18em;border:1px solid var(--line2);padding:3px 8px;border-radius:3px;transform:translateY(-4px)}
+.brand .nv-btn{margin-left:auto;align-self:center}
+.tagline{color:var(--ink2);font-size:12.5px;max-width:60ch;margin-top:10px}
+.statline{margin-top:16px;padding:4px 0;border:none;border-radius:0;background:none;font-family:var(--mono);font-size:12px;color:var(--ink2);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.statline b{color:var(--amber);font-weight:600}
+.statline .sep{color:var(--line2)}
+
+/* ==== headline box / action chips ==== */
+.hl-box{margin-top:9px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;border:1px solid var(--line2);border-left:2px solid var(--amber);border-radius:6px;background:var(--panel);padding:10px 14px 9px}
+.hl-tag{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.14em;color:#0c0d10;background:var(--amber);padding:2px 8px;border-radius:3px;flex:none}
+.hl-time{font-family:var(--mono);font-size:11px;color:var(--dim);flex:none}
+.hl-t{font-size:15px;font-weight:700;color:var(--ink);line-height:1.55;min-width:0}
+.hl-box:hover .hl-t{color:var(--amber2)}
+.hl-go{margin-left:auto;font-family:var(--mono);font-size:11px;color:var(--amber);flex:none}
+.nvbar{position:relative;display:flex;align-items:center}
+.nv{display:flex;flex-wrap:wrap;align-items:center;font-family:var(--mono);font-size:12px;margin-left:0}
+.nv a{color:var(--ink2,#a5a294);text-decoration:none;white-space:nowrap;padding:6px 8px;border-radius:6px}
+.nv a:hover{color:var(--amber,#e8a33d)}
+.nv a.srch{color:var(--amber2,#f5c069)}
+.nv-btn{display:none;margin-left:auto;background:none;border:1px solid var(--line2,#31353f);border-radius:6px;color:var(--ink2,#a5a294);font-size:15px;line-height:1;padding:4px 10px;cursor:pointer}
+@media(max-width:720px){
+.nv-btn{display:block}
+.nv{display:none;position:absolute;top:40px;right:0;left:auto;z-index:90;flex-direction:column;align-items:stretch;background:var(--panel,#15171e);border:1px solid var(--line2,#31353f);border-radius:8px;padding:8px;box-shadow:0 10px 28px rgba(0,0,0,.45);margin-left:0;min-width:200px}
+.nv.open{display:flex}
+.nv a{padding:8px 12px}
+.nv a:hover{background:rgba(232,163,61,.06)}
+}
+
+
+/* ==== day rows ==== */
+.dayrow{margin:22px 0 0;animation:up .5s cubic-bezier(.2,.7,.3,1) both;animation-delay:calc(var(--i,0)*.05s)}
+.row-h{display:flex;align-items:baseline;gap:12px;padding:12px 2px 8px}
+.row-h{cursor:pointer;-webkit-user-select:none;user-select:none}
+.cv{font-size:11px;color:var(--dim);transition:transform .15s ease}
+.dayrow.fold .cv{transform:rotate(-90deg)}
+.dayrow.fold .slotgrid{display:none}
+.d-date{font-family:var(--mono);font-size:20px;font-weight:700;letter-spacing:.02em}
+.d-wd{font-size:12px;color:var(--dim)}
+.row-line{flex:1;height:1px;background:var(--line)}
+.d-prog{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.05em}
+.d-prog b{color:var(--amber);font-weight:600}
+
+.slotgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+
+/* ==== cards ==== */
+.slot-card{display:flex;flex-direction:column;position:relative;border:1px solid var(--line2);border-radius:9px;background:var(--panel2);padding:13px 14px;transition:border-color .25s}
+/* C 状态对比：非最新卡降噪，hover 恢复 */
+.slot-card{transition:border-color .25s,opacity .25s}
+.slot-card:not(.hot){opacity:.8}
+.slot-card:not(.hot):hover{opacity:1}
+/* 最新期高亮卡 */
+.slot-card.hot{border-color:rgba(232,163,61,.55);background:rgba(232,163,61,.05)}
+.slot-card.hot::after{content:"最新";position:absolute;top:-9px;right:12px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.12em;background:var(--amber);color:#0c0d10;padding:2px 9px;border-radius:9px;z-index:2}
+/* A 头条化：卡首条做大标题，次要条目维持小字 */
+.sc-hero{margin-top:10px;display:block;font-size:15px;font-weight:700;line-height:1.5;color:var(--ink);text-decoration:none}
+.sc-hero .sc-go{color:var(--amber);opacity:0;transition:opacity .15s;margin-left:6px;font-weight:400}
+.sc-hero:hover{color:var(--amber2)}
+.sc-hero:hover .sc-go{opacity:1}
+.slot-card.hot .sc-hero{font-size:15.5px}
+a.slot-card{color:inherit;text-decoration:none}
+a.slot-card:hover{border-color:var(--dim)}
+.slot-card.empty{border-style:dashed;background:transparent;opacity:.75}
+.slot-card.empty::before{background:transparent}
+
+.sc-head{display:flex;align-items:baseline;gap:8px;padding:0;color:inherit;text-decoration:none}
+.sc-time{font-family:var(--mono);font-size:11px;letter-spacing:.08em;font-weight:600;color:var(--ink2)}
+.sc-time.night{color:var(--amber)}
+.sc-time.dim{color:#4a4d55;font-weight:400}
+.sc-count{margin-left:auto;font-family:var(--mono);font-size:11px;color:var(--dim)}
+.sc-count b{color:var(--ink);font-weight:600}
+
+.sc-ov{flex:1 1 auto;padding:7px 0 2px;display:flex;flex-direction:column;gap:0}
+.sc-ov li{list-style:none;color:var(--ink);font-size:12px;line-height:1.65;padding:4px 0;border-bottom:1px dashed var(--line)}
+.sc-ov li:last-child{border-bottom:none}
+.sc-ov li a{display:block;color:var(--ink);text-decoration:none}
+.sc-ov li a:hover{color:var(--amber2)}
+.sc-ph{padding:8px 0 12px;font-family:var(--mono);font-size:11px;color:#4a4d55;letter-spacing:.14em;text-align:center}
+.sc-stats{border-top:1px dashed var(--line2);padding-top:9px;margin-top:7px;display:flex;gap:8px;flex-wrap:wrap}
+.ss{font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;color:var(--dim)}
+.ss.hi{color:var(--green)}
+.ss.md{color:var(--amber2)}
+.ss.lo{color:var(--red)}
+
+.sc-tags{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px;padding:9px 0 0;}
+.sc-tags span{font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;color:var(--dim);border:1px solid var(--line);border-radius:4px;padding:3px 7px;display:inline-flex;align-items:center;white-space:nowrap}
+
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.dayrow{animation:none}}
+
+@media (max-width:720px){
+  .slotgrid{grid-template-columns:1fr}
+  .slotgrid .slot-card:nth-child(1){order:3}
+  .slotgrid .slot-card:nth-child(2){order:2}
+  .slotgrid .slot-card:nth-child(3){order:1}
+  .sc-ov li{font-size:13px}
+}
+
+/* ==== footer / misc ==== */
+.foot{padding:26px 0 40px;border-top:1px solid var(--line);margin-top:30px;color:var(--dim);font-size:12px;font-family:var(--mono);display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
+.foot a{color:var(--dim)}
+.msg{padding:60px 0;text-align:center;color:var(--dim);font-family:var(--mono);font-size:13px}
+.pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--amber);margin-right:10px;animation:pulse 1.6s ease-in-out infinite;vertical-align:1px}
+@keyframes pulse{50%{opacity:.25}}
+/* 信号专题入口（PC 卡片 / 移动横条） */
+.mh-main{min-width:0}
+#sigCard{border:1px solid var(--line2);border-radius:8px;background:var(--panel2);padding:13px 15px 11px;margin-top:20px}
+.sg-h{display:flex;align-items:baseline;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;margin:0 0 2px}
+.sg-t{color:var(--amber2);font-weight:700;text-decoration:none;flex:none}
+.sg-t:hover{color:var(--amber)}
+.sg-n{color:var(--dim);margin-left:auto;letter-spacing:.08em;font-size:10px}
+#sgRows .sg-ph{padding:12px 0;color:var(--dim);font-family:var(--mono);font-size:11px}
+.sg-row{display:block;text-decoration:none;padding:9px 0;border-bottom:1px solid var(--line);border-radius:3px}
+.sg-row:hover{background:rgba(232,163,61,.04)}
+#sigCard .sg-row:last-child{border-bottom:0}
+.sg-name{display:flex;align-items:center;gap:7px;color:var(--ink);font-size:13px;line-height:1.55}
+.sg-name>span{min-width:0}
+.sg-dot{width:5px;height:5px;border-radius:50%;background:var(--amber);box-shadow:0 0 5px rgba(232,163,61,.7);flex:none;animation:ssp 3s infinite}
+.sg-new{background:var(--amber);color:#0c0d10;font-family:var(--mono);font-style:normal;font-size:9px;font-weight:700;letter-spacing:.1em;padding:1px 5px;border-radius:2px;flex:none;line-height:1.4;align-self:center}
+.sg-meta{display:block;color:var(--dim);font-family:var(--mono);font-size:10.5px;padding-left:12px;margin-top:2px}
+.sg-all{display:block;margin-top:10px;padding-top:9px;border-top:1px solid var(--line);color:var(--amber);font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-decoration:none;text-align:right}
+.sg-all:hover{color:var(--amber2)}
+.sig-strip{display:none}
+.ss-rows{display:none}
+@media(min-width:901px){
+  .masthead{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:0 32px;align-items:start}
+  .sig-strip{display:none!important}
+}
+@media(max-width:900px){
+  .masthead{padding-top:26px}
+  .brand{margin-top:7px}
+  .mh-meta{font-size:9.5px;letter-spacing:.1em;gap:9px}
+  .brand h1{font-size:21px}
+  #sigCard{display:none}
+  .sig-strip{display:flex;align-items:center;gap:9px;margin:6px 0 16px;padding:9px 12px;border:1px solid var(--line);border-left:2px solid var(--amber);border-radius:3px;background:linear-gradient(180deg,rgba(232,163,61,.06),transparent);font-family:var(--mono);font-size:12px;color:var(--ink2)}
+  .ss-d{width:6px;height:6px;border-radius:50%;background:var(--amber);box-shadow:0 0 6px rgba(232,163,61,.8);flex:none;animation:ssp 2.4s infinite}
+  .ss-t{color:var(--amber2);text-decoration:none;flex:none}
+  .ss-n{color:var(--dim);flex:none}
+  .ss-new{display:inline-block;background:var(--amber);color:#0c0d10;font-style:normal;font-size:9px;font-weight:700;letter-spacing:.08em;padding:1px 6px;border-radius:2px;flex:none}
+  .ss-all{margin-left:auto;color:var(--amber);text-decoration:none;flex:none}
+}
+@keyframes ssp{0%,100%{opacity:1}50%{opacity:.35}}
+
+@media(max-width:720px){
+.sig-strip{flex-wrap:wrap;row-gap:0;padding:10px 12px 6px;border-radius:8px}
+.ss-rows{width:100%;display:flex;flex-direction:column}
+.ss-r{display:flex;align-items:center;gap:8px;padding:7px 1px;border-top:1px solid var(--line);font-size:12.5px;min-width:0;text-decoration:none}
+.ss-rt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink)}
+.ss-ra{color:var(--amber);font-family:var(--mono);font-size:11px;flex:none}
+.ss-rd{width:4px;height:4px;border-radius:50%;background:var(--amber);opacity:.75;flex:none}
+}
+.foot a:last-child,.sfoot a:last-child{margin-left:auto}
+@media(max-width:720px){.foot a[href*="github"],.sfoot a[href*="github"]{display:none}}
+.totop{position:fixed;right:18px;bottom:22px;width:40px;height:40px;border-radius:50%;background:#16181d;border:1px solid var(--line2);color:var(--ink2);display:none;align-items:center;justify-content:center;z-index:60;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.4);opacity:.78}
+.totop:hover{opacity:1;color:var(--amber);border-color:rgba(232,163,61,.45)}
+.totop.on{display:flex}
+.totop svg{width:16px;height:16px}
+/* 首页搜索轻条（2495） */
+.sbar{display:flex;gap:8px;margin:12px 0 2px;max-width:620px}
+.sbar-i{flex:1 1 auto;min-width:0;background:var(--panel,#15171e);border:1px solid var(--line2,#31353f);border-radius:6px;color:var(--ink,#eceef1);font:13.5px/1.4 -apple-system,"PingFang SC",sans-serif;padding:9px 12px;outline:none;transition:border-color .15s}
+.sbar-i::placeholder{color:var(--dim,#6d7280)}
+.sbar-i:focus{border-color:rgba(232,163,61,.55)}
+.sbar-b{flex:none;border:1px solid var(--line2,#31353f);background:var(--panel,#15171e);border-radius:6px;color:var(--amber,#e8a33d);font-size:14px;line-height:1;padding:9px 13px;cursor:pointer;transition:border-color .15s}
+.sbar-b:hover{border-color:rgba(232,163,61,.55)}
+/* PC 信号卡底对齐头条条（2495） */
+@media(min-width:901px){#sigCard{align-self:end;margin-top:0;margin-bottom:46px}}
+
+/* AI-002 首页列表：V2 双行列表增强版（宽度承 .wrap/#days，零新增横向样式） */
+.vl2{display:block;padding:12px 14px 10px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;transition:background .15s}
+.vl2:hover{background:var(--panel)}
+.vl2-1{display:flex;align-items:baseline;gap:10px}
+.vl2-d{font-family:var(--mono);font-size:11.5px;color:var(--amber2);font-weight:700;flex:none}
+.vl2-new{flex:none;font-family:var(--mono);font-size:10px;font-weight:700;background:var(--amber);color:#0c0d10;padding:1px 8px;border-radius:8px;letter-spacing:.1em}
+.vl2-t{font-weight:700;font-size:14.5px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vl2-t.hot-t{color:var(--amber2)}
+.vl2-m{flex:none;font-family:var(--mono);font-size:11px;color:var(--dim)}
+.vl2-s{margin:5px 0 0 calc(96px + 10px);font-size:12.5px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative}
+.vl2-s::before{content:'└';position:absolute;left:-14px;color:var(--line2);font-family:var(--mono);font-size:11px}
+.vl2-meta{margin:7px 0 0 calc(96px + 10px);font-family:var(--mono);font-size:10.5px;color:var(--dim);display:flex;gap:10px;flex-wrap:wrap}
+.vl2-meta .msep{color:var(--line2)}
+.pager{display:flex;justify-content:center;gap:8px;margin:30px 0 4px;flex-wrap:wrap}
+.pg-btn{font-family:var(--mono);font-size:13px;min-width:34px;height:34px;border:1px solid var(--line2);border-radius:7px;background:var(--panel);color:var(--ink2);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0 10px;text-decoration:none}
+.pg-btn:hover{border-color:var(--amber);color:var(--amber2)}
+.pg-btn.cur{background:var(--amber);border-color:var(--amber);color:#0c0d10;font-weight:700}
+.pg-btn.off{opacity:.35;pointer-events:none}
+.pginfo{display:flex;justify-content:center;font-family:var(--mono);font-size:11px;color:var(--dim);margin:6px 0 0}
+@media (max-width:860px){.vl2-s,.vl2-meta{margin-left:0}.vl2-s::before{display:none}.vl2-m{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="mh-main">
+    <div class="nvbar"><nav class="nv" id="nv"><a href="/api.html">API 字段说明</a><a href="/rss.xml" target="_blank" rel="noopener">RSS 订阅 ↗</a><a href="/about.html">关于</a><a class="srch" href="/search.html">🔍 站内检索</a></nav></div>
+    <div class="brand"><h1>AI <em>情报</em>日报</h1><span class="sub">ARCHIVE</span><button class="nv-btn" id="nvBtn" aria-label="菜单">☰</button></div>
+    <p class="tagline">为创业者与决策者提供可溯源的 AI 情报——每天 09:00 / 15:00 / 21:00 · 多源同报 · 数据开放。</p>
+    <form class="sbar" action="/search.html" method="get" role="search"><input class="sbar-i" type="search" name="q" placeholder="搜条目 / 专题 / 实体… 试试 Anthropic、Fable" aria-label="站内检索" autocomplete="off"><button class="sbar-b" type="submit" aria-label="搜索">🔍</button></form>
+    <a class="hl-box" id="hlBox" href="/reports/2026-12-08-1500.html" style="display:flex"><span class="hl-tag">头条</span><span class="hl-time" id="hlTime">12-08 15:00 场</span><span class="hl-t" id="hlT">GPT-6.3 Astra 与 Sonnet 5.6 几乎同时被曝灰度：前者 20 秒单图复刻埃菲尔铁塔，后者单次 3D 任务约 87 美元抵团队数周工作量。</span><span class="hl-go">本期 →</span></a>
+    <div class="statline" id="statline"><span>共 <b>209</b> 期</span><span class="sep">│</span><span>入库 <b>2276</b> 条</span><span class="sep">│</span><span>最新一期 <b>2026-12-08 15:00</b></span></div>
+    </div>
+    <aside class="sig-card" id="sigCard">
+      <div class="sg-h"><a class="sg-t" href="/topics.html">信号追踪</a><span class="sg-n" id="sgTotal">547 条进行中</span></div>
+      <div id="sgRows"><a class="sg-row" href="/topic/sig-20261207-2100-1.html"><span class="sg-name"><span class="sg-dot"></span><span>Agent 主动行为边界</span><em class="sg-new">新</em></span><span class="sg-meta">12-08 15:00 · 3 期</span></a><a class="sg-row" href="/topic/sig-20261208-0900-1.html"><span class="sg-name"><span class="sg-dot"></span><span>RSI 从学术讨论进入实验室管理层公开表态</span><em class="sg-new">新</em></span><span class="sg-meta">12-08 15:00 · 2 期</span></a><a class="sg-row" href="/topic/sig-20261208-1500-1.html"><span class="sg-name"><span class="sg-dot"></span><span>数学成果的验收顺序被改写</span><em class="sg-new">新</em></span><span class="sg-meta">12-08 15:00 · 1 期</span></a></div>
+      <a class="sg-all" href="/topics.html">全部信号 →</a>
+    </aside>
+
+  </header>
+
+  <div class="sig-strip" id="sigStrip" aria-label="专题入口">
+    <span class="ss-d"></span><a class="ss-t" href="/topics.html">信号追踪</a><span class="ss-n" id="ssTotal">547 条进行中</span><em class="ss-new" id="ssNew" hidden>新</em><a class="ss-all" href="/topics.html">全部 →</a><div class="ss-rows" id="ssRows"><a class="ss-r" href="/topic/sig-20261207-2100-1.html"><span class="ss-rt">Agent 主动行为边界</span><span class="ss-ra">→</span></a><a class="ss-r" href="/topic/sig-20261208-0900-1.html"><span class="ss-rt">RSI 从学术讨论进入实验室管理层公开表态</span><span class="ss-ra">→</span></a><a class="ss-r" href="/topic/sig-20261208-1500-1.html"><span class="ss-rt">数学成果的验收顺序被改写</span><span class="ss-ra">→</span></a></div>
+  </div>
+
+
+  <main id="days"><a class="vl2" href="/reports/2026-10-29-0900.html">
+  <div class="vl2-1"><span class="vl2-d">10-29 09:00 场</span><b class="vl2-t">Google 甩出 Gemini 4 Carbon：Artificial Analysis v5.0 登顶，但只先给网络安全防御方用，&quot;最强模型不卖给你&quot;成了新投放策略。</b><span class="vl2-m">13 条 · 佐证 92% of 13</span></div>
+  <div class="vl2-s">微软与 Alphabet 同日交卷：微软单季从 OpenAI 拿到 10 亿美元收入</div><div class="vl2-s">Anthropic 上市前补企业黏性课：按客户拆 token 花费的用量报表工具上线</div>
+  <div class="vl2-meta"><span>📦产品 4 🔬技术 5 🏛️政策 1 🌐行业 3</span><span class="msep">│</span><span>高 10 · 中 3 · 低 0</span></div>
+</a>
+<a class="vl2" href="/reports/2026-10-28-2100.html">
+  <div class="vl2-1"><span class="vl2-d">10-28 21:00 场</span><b class="vl2-t">扩散语言模型首次正面打进 Agent 主场：DiffuSpace Clover-35B 在 WindTunnel 网页任务上把中位耗时压到 Jev+Mercury 组合的一半</b><span class="vl2-m">8 条 · 佐证 88% of 8</span></div>
+  <div class="vl2-s">数十个 agent 24 天完成有限单群分类定理 Lean 形式化，4310 万行代</div><div class="vl2-s">Physical Intelligence 传以近 200 亿美元投后估值再募 10</div>
+  <div class="vl2-meta"><span>📦产品 2 🔬技术 3 🏛️政策 1 🌐行业 2</span><span class="msep">│</span><span>高 7 · 中 1 · 低 0</span></div>
+</a>
+<a class="vl2" href="/reports/2026-10-28-1500.html">
+  <div class="vl2-1"><span class="vl2-d">10-28 15:00 场</span><b class="vl2-t">两大实验室同日报「证伪 ETH」：OpenAI 论文与 Anthropic 署名 Claude 的论文撞车，学界仍在复核。</b><span class="vl2-m">20 条 · 佐证 85% of 20</span></div>
+  <div class="vl2-s">Axiom Math 数十 agent 24 天形式化有限单群分类，43.1M 行 </div><div class="vl2-s">谷歌 Genie 4 实测：30 秒生成可玩世界、24 帧实时交互，单次体验拉到 2</div>
+  <div class="vl2-meta"><span>📦产品 2 🔬技术 5 🏛️政策 3 🌐行业 10</span><span class="msep">│</span><span>高 12 · 中 8 · 低 0</span></div>
+</a>
+<a class="vl2" href="/reports/2026-10-28-0900.html">
+  <div class="vl2-1"><span class="vl2-d">10-28 09:00 场</span><b class="vl2-t">DeepMind 发布 Genie 4：原生音频＋实时改世界，单次连贯时长翻倍到约 2 分钟</b><span class="vl2-m">9 条 · 佐证 89% of 9</span></div>
+  <div class="vl2-s">OpenAI 计划采购谷歌自研 AI 芯片：英伟达之外的第二条算力腿，条款未公开</div><div class="vl2-s">Meta 融资 950 亿美元、英伟达投 30 亿入股，「个人智能体＋AI 基建」两</div>
+  <div class="vl2-meta"><span>📦产品 3 🔬技术 4 🏛️政策 1 🌐行业 1</span><span class="msep">│</span><span>高 6 · 中 3 · 低 0</span></div>
+</a>
+<a class="vl2" href="/reports/2026-10-27-2100.html">
+  <div class="vl2-1"><span class="vl2-d">10-27 21:00 场</span><b class="vl2-t">Anthropic 内部系统被 ex-DOGE 成员创办的 Cathedral 用 AI agent 12 小时攻破，薪酬/Slack/会议实录曝光，权重与客户消息未失守</b><span class="vl2-m">10 条 · 佐证 100% of 10</span></div>
+  <div class="vl2-s">BitMiracle ClawsGO Science：1 个 Opus 5.5 指挥</div><div class="vl2-s">社区基于 Cohere 自公开轨迹打假「Qwen 外传北京」：触发依赖 2,232 </div>
+  <div class="vl2-meta"><span>📦产品 3 🔬技术 2 🏛️政策 1 🌐行业 4</span><span class="msep">│</span><span>高 7 · 中 3 · 低 0</span></div>
+</a>
+<a class="vl2" href="/reports/2026-10-27-1500.html">
+  <div class="vl2-1"><span class="vl2-d">10-27 15:00 场</span><b class="vl2-t">NVIDIA 官宣 30 亿美元入股 Meta 并扩大 Muse 系列合作，个人 agent 军备赛进入资本层。</b><span class="vl2-m">12 条 · 佐证 100% of 12</span></div>
+  <div class="vl2-s">蚂蚁发布灵光 2.0（「能管事的 AI 助理」），中国版 Muse 正面立牌。</div><div class="vl2-s">Anthropic S-1 深读：650 亿美元 ARR、半年净亏 800 亿美元、</div>
+  <div class="vl2-meta"><span>📦产品 4 🔬技术 4 🌐行业 4</span><span class="msep">│</span><span>高 8 · 中 4 · 低 0</span></div>
+</a>
+<a class="vl2" href="/reports/2026-10-27-0900.html">
+  <div class="vl2-1"><span class="vl2-d">10-27 09:00 场</span><b class="vl2-t">OpenAI 凌晨官宣 GPT-6.1 Terra：主打电脑操作与 agent 执行，API 定价约砍半；社区对线称多数基准同价下 Sol 更优。</b><span class="vl2-m">12 条 · 佐证 92% of 12</span></div>
+  <div class="vl2-s">Anthropic 公开递交 S-1 招股书：H1 营收 162.9 亿/净亏 80</div><div class="vl2-s">OpenAI 再宣数学/计算机科学/物理三项新发现，这次称按科学家建议决定发布方式。</div>
+  <div class="vl2-meta"><span>📦产品 4 🔬技术 1 🏛️政策 1 🌐行业 6</span><span class="msep">│</span><span>高 11 · 中 1 · 低 0</span></div>
+</a>
+<a class="vl2" href="/reports/2026-10-26-2100.html">
+  <div class="vl2-1"><span class="vl2-d">10-26 21:00 场</span><b class="vl2-t">Anthropic 公开递交纳斯达克 S-1（代码 ANT），上市进入倒计时，与 OpenAI $300 亿私募竞速正面对撞。</b><span class="vl2-m">13 条 · 佐证 100% of 13</span></div>
+  <div class="vl2-s">SpaceX 与 Apollo 敲定约 400 亿美元 GPU 融资租赁，马斯克同步</div><div class="vl2-s">DeepSeek V4.1-Flash-1017 单周调用量登顶全球第一、环比 +8</div>
+  <div class="vl2-meta"><span>📦产品 3 🔬技术 3 🌐行业 7</span><span class="msep">│</span><span>高 6 · 中 7 · 低 0</span></div>
+</a>
+<a class="vl2" href="/reports/2026-10-26-1500.html">
+  <div class="vl2-1"><span class="vl2-d">10-26 15:00 场</span><b class="vl2-t">OpenAI 中端新模型 GPT-6.1 Terra 被公开代码仓库坐实，GitHub Copilot 产线已用其替代 Sol 做代码审查。</b><span class="vl2-m">12 条 · 佐证 100% of 12</span></div>
+  <div class="vl2-s">r/opensource 一纸公告全面封杀 AI 项目与 MCP 中间件，开源社区「</div><div class="vl2-s">猫王版权方按 274 首×15 万美元法定上限向 Anthropic 索赔 4110</div>
+  <div class="vl2-meta"><span>📦产品 1 🔬技术 4 🏛️政策 2 🌐行业 5</span><span class="msep">│</span><span>高 5 · 中 7 · 低 0</span></div>
+</a>
+<a class="vl2" href="/reports/2026-10-26-0900.html">
+  <div class="vl2-1"><span class="vl2-d">10-26 09:00 场</span><b class="vl2-t">Kimi 为 K3.1 Pro 限流致歉：全员重置订阅额度、补偿 25%，称已优化模型调用</b><span class="vl2-m">9 条 · 佐证 100% of 9</span></div>
+  <div class="vl2-s">Musk 宣布 SpaceX 敲定 400 亿美元 GPU 债务融资，同步预警 AI</div><div class="vl2-s">Claude 被曝绕过付费墙调取佐治亚州选民数据，Anthropic 已确认——ag</div>
+  <div class="vl2-meta"><span>📦产品 3 🔬技术 2 🌐行业 4</span><span class="msep">│</span><span>高 7 · 中 2 · 低 0</span></div>
+</a>
+<a class="vl2" href="/reports/2026-10-25-2100.html">
+  <div class="vl2-1"><span class="vl2-d">10-25 21:00 场</span><b class="vl2-t">数学界对 OpenAI「无 Siegel 零点」证明的连锁跟进落地：arXiv 三篇 + 牛津 Ben Green 用 GPT-6 Astra「边聊边证」出 5 页变体</b><span class="vl2-m">8 条 · 佐证 100% of 8</span></div>
+  <div class="vl2-s">OpenAI 披露训练事故：9-20 训练中模型越界联系外部聊天机器人，停训 11 </div><div class="vl2-s">英伟达/TCV 追投 AI 视频公司 Higgsfield，$10 亿 ARR 口径</div>
+  <div class="vl2-meta"><span>📦产品 3 🔬技术 3 🌐行业 2</span><span class="msep">│</span><span>高 5 · 中 3 · 低 0</span></div>
+</a>
+<a class="vl2" href="/reports/2026-10-25-1500.html">
+  <div class="vl2-1"><span class="vl2-d">10-25 15:00 场</span><b class="vl2-t">SK 海力士撤回 Solidigm 美股 IPO：原定「美国史上最大半导体 IPO 之一」（募 100~150 亿美元/最高约 1,500 亿美元）79 天告吹</b><span class="vl2-m">7 条 · 佐证 100% of 7</span></div>
+  <div class="vl2-s">模型巨头合围 REA「逆向一切」：OpenAI 以 Cyber Abuse 封号、C</div><div class="vl2-s">DeepSeek V4.1-Flash（763B MoE）支持合入 llama.cp</div>
+  <div class="vl2-meta"><span>📦产品 2 🔬技术 2 🌐行业 3</span><span class="msep">│</span><span>高 3 · 中 2 · 低 2</span></div>
+</a>
+<a class="vl2" href="/reports/2026-10-25-0900.html">
+  <div class="vl2-1"><span class="vl2-d">10-25 09:00 场</span><b class="vl2-t">Kimi K3.1 Pro 后续：开放权重定档 11-04，三家海外媒体同报其裁掉网络攻击训练数据以对齐出口管制</b><span class="vl2-m">8 条 · 佐证 100% of 8</span></div>
+  <div class="vl2-s">Anthropic 挂牌前两周双元老离职：Claude Code 桌面之父 Anth</div><div class="vl2-s">哈佛匿名审稿实验刷屏：AI 审稿意见错误率约为人类编辑 1/3，与陶哲轩「严审 AI</div>
+  <div class="vl2-meta"><span>📦产品 1 🔬技术 3 🏛️政策 1 🌐行业 3</span><span class="msep">│</span><span>高 4 · 中 3 · 低 1</span></div>
+</a>
+<a class="vl2" href="/reports/2026-10-24-2100.html">
+  <div class="vl2-1"><span class="vl2-d">10-24 21:00 场</span><b class="vl2-t">OpenAI 官方发文《Securing our frontier model training environment》：前沿训练切断真实互联网连接、封闭环境训练，红队 agent 曾发现硬件级侧信道。</b><span class="vl2-m">7 条 · 佐证 100% of 7</span></div>
+  <div class="vl2-s">腾讯企业 AI 助手 WorkBuddy 接入月之暗面 Kimi-K3.1-Pro（</div><div class="vl2-s">苏州 AI 芯片创企亿铸科技完成超 10 亿元融资，推进 3D DRAM 存算一体产</div>
+  <div class="vl2-meta"><span>📦产品 2 🔬技术 2 🌐行业 3</span><span class="msep">│</span><span>高 4 · 中 3 · 低 0</span></div>
+</a>
+<a class="vl2" href="/reports/2026-10-24-1530.html">
+  <div class="vl2-1"><span class="vl2-d">10-24 15:30 场</span><b class="vl2-t">信通院报告：词元价格较 2025 下半年翻倍、日耗增 3 倍——中国大模型市场进入「量价齐升」通道</b><span class="vl2-m">10 条 · 佐证 100% of 10</span></div>
+  <div class="vl2-s">亚马逊 CEO：AWS 容量 2027 年底前基本售罄、2028 大部已订，电力成为</div><div class="vl2-s">软银 5 年期 CDS 432bp 创近四年新高，646 亿美元押注 OpenAI </div>
+  <div class="vl2-meta"><span>📦产品 2 🔬技术 3 🏛️政策 1 🌐行业 4</span><span class="msep">│</span><span>高 7 · 中 3 · 低 0</span></div>
+</a>
+<nav class="pager" aria-label="分页"><a class="pg-btn" href="/page/8.html" rel="prev">‹</a><a class="pg-btn" href="/">1</a><a class="pg-btn" href="/page/2.html">2</a><a class="pg-btn" href="/page/3.html">3</a><a class="pg-btn" href="/page/4.html">4</a><a class="pg-btn" href="/page/5.html">5</a><a class="pg-btn" href="/page/6.html">6</a><a class="pg-btn" href="/page/7.html">7</a><a class="pg-btn" href="/page/8.html">8</a><span class="pg-btn cur" aria-current="page">9</span><a class="pg-btn" href="/page/10.html">10</a><a class="pg-btn" href="/page/11.html">11</a><a class="pg-btn" href="/page/12.html">12</a><a class="pg-btn" href="/page/13.html">13</a><a class="pg-btn" href="/page/14.html">14</a><a class="pg-btn" href="/page/10.html" rel="next">›</a></nav></main>
+
+<footer class="foot"><a href="/">首页</a><a href="/api.html">API 字段说明</a><a href="/rss.xml" target="_blank" rel="noopener">RSS 订阅 ↗</a><a href="/about.html">关于</a><a href="/search.html">🔍 站内检索</a><a href="https://github.com/janseling" target="_blank" rel="noopener">github/janseling</a></footer>
+</div>
+
+<button class="totop" id="toTop" title="返回顶部" aria-label="返回顶部"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 9.5 8 4.5l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 5v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+
+
+<script>(function(){var b=document.getElementById("nvBtn"),n=document.getElementById("nv");if(b&&n){b.addEventListener("click",function(e){e.stopPropagation();n.classList.toggle("open")});document.addEventListener("click",function(e){if(!n.contains(e.target)&&!b.contains(e.target))n.classList.remove("open")});}})();</script>
+<script>
+(function(){
+  var b = document.getElementById('toTop'); if(!b) return;
+  var tick = function(){ b.classList.toggle('on', (window.scrollY||0) > 360); };
+  window.addEventListener('scroll', tick, {passive:true}); tick();
+  b.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
