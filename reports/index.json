@@ -1,6 +1,32 @@
 {
-  "count": 208,
+  "count": 209,
   "reports": [
+    {
+      "id": "2026-12-08-1500",
+      "date": "2026-12-08",
+      "time": "15:00",
+      "title": "AI 情报 · 12-08 15:00 场（main 补刊）",
+      "itemCount": 8,
+      "coverage": "2026-12-08 09:05 → 15:05（Asia/Shanghai）",
+      "note": "⚠️ cron 启动即断：15:00:26 输出「The `timeout` parameter is being rejected. Let me drop it entirely.」后中断，dur=26s、msgSent=0，raw 未落盘。这是连续第二场同形态故障（上午 09:00 场为「采集启动即断」）。main 接管补齐全链。",
+      "overview": [
+        "GPT-6.3 Astra 与 Sonnet 5.6 几乎同时被曝灰度：前者 20 秒单图复刻埃菲尔铁塔，后者单次 3D 任务约 87 美元抵团队数周工作量。",
+        "Claude 再爆数论：Anthropic 研究员称用 Claude 拿下 abc 猜想等数十个未解猜想，还顺带给出 ERH、Artin、Dedekind 猜想新证明。",
+        "卡了代数几何 62 年的「奇点消解」被 450 万行匿名 Lean 代码推过机器验证，三大巨头无一认领。",
+        "阿里视频双团队合体首作 HappyWan：45 秒直出、70 个全模态参考。",
+        "外交部回应是否支持各国协作讨论暂停 AI 开发机制。"
+      ],
+      "sectionCounts": {
+        "tech": 3,
+        "product": 3,
+        "policy": 1,
+        "industry": 1
+      },
+      "rawStats": {
+        "candidates": 123,
+        "selected": 8
+      }
+    },
     {
       "id": "2026-12-08-0900",
       "date": "2026-12-08",
