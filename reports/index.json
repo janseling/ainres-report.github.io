@@ -1,6 +1,32 @@
 {
-  "count": 207,
+  "count": 208,
   "reports": [
+    {
+      "id": "2026-12-08-0900",
+      "date": "2026-12-08",
+      "time": "09:00",
+      "title": "AI 情报 · 12-08 09:00 场（main 补刊）",
+      "itemCount": 8,
+      "coverage": "2026-12-07 21:05 → 12-08 09:05（Asia/Shanghai）",
+      "note": "⚠️ cron 采集启动即断：09:00:19 输出「Slot is fresh (2026-12-08-0900). Now running fetch to collect candidates.」后中断，dur=20s、msgSent=0，raw 未落盘。main 接管：释放锁→重取锁→自跑采集→补齐全链。",
+      "overview": [
+        "OpenAI 首席科学家 Pachocki 罕见预警：RSI 逼近，人类必须设立停止点；奥特曼前一日称「人类已站在奇点前夜」。",
+        "Amodei 公开回怼「Anthropic 两张皮」质疑，承认未审阅过自己推动的联邦 AI 法案草案；Altman 同期呼吁行业别发疯。",
+        "英伟达凭 Nemotron-Cascade 获 NeurIPS 2026 最佳论文，14B 开源模型反超 48 倍教师模型并拿下 IOI 2025 银牌。",
+        "AI 捅穿互联网密码余波：比特币盘中跌破 51000 美元，六大巨头呼吁切换后量子密码。",
+        "英伟达与北京监管机构的非公开协议受新审视，被指帮助中国 AI 实验室追赶。"
+      ],
+      "sectionCounts": {
+        "tech": 3,
+        "product": 2,
+        "policy": 2,
+        "industry": 1
+      },
+      "rawStats": {
+        "candidates": 150,
+        "selected": 8
+      }
+    },
     {
       "id": "2026-12-07-2100",
       "date": "2026-12-07",
