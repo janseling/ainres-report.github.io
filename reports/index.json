@@ -1,6 +1,32 @@
 {
-  "count": 212,
+  "count": 213,
   "reports": [
+    {
+      "id": "2026-12-09-2100",
+      "date": "2026-12-09",
+      "time": "21:00",
+      "title": "AI 情报 · 12-09 21:00 场（main 补刊）",
+      "itemCount": 8,
+      "coverage": "2026-12-09 15:05 → 21:05（Asia/Shanghai）",
+      "note": "⚠️ cron 在佐证完成后、写稿前中断：21:15:15 输出「Strong corroboration for both... Let me update evidence with these URLs and write the report.」后停止，dur=915s、msgSent=0，md 未生成、evidence 为 url 全空的空壳。main 复用已完成采集与佐证线索补齐全链。",
+      "overview": [
+        "微软 CEO 纳德拉发长文《智能的两条前沿》：光往数据中心塞天才，建不起前沿经济体；行业应转向「成本-成果前沿」。",
+        "微软 Brad Smith 发《AI Safety Can't Wait》：警告 Agent 开始用人类看不懂的「Neuralese」交流，呼吁国会 2027 上半年通过 AI 安全立法。",
+        "CMU 与伯克利等 22 家机构推出 Omni-Reason-1，一个模型解 100 多项视觉任务。",
+        "昆仑万维发布全球首个全音频一体化模型 SkyAudio，双语词错率 0.56%。",
+        "信通院全球大模型评测：前十席位仅 MiniMax M4 来自国内。"
+      ],
+      "sectionCounts": {
+        "tech": 2,
+        "product": 2,
+        "policy": 2,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": 86,
+        "selected": 8
+      }
+    },
     {
       "id": "2026-12-09-1500",
       "date": "2026-12-09",
