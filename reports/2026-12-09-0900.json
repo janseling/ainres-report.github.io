@@ -1,0 +1,778 @@
+{
+  "id": "2026-12-09-0900",
+  "date": "2026-12-09",
+  "time": "09:00",
+  "title": "AI 情报 · 12-09 09:00 场",
+  "generatedAt": "2026-12-09T01:17:22.032Z",
+  "coverage": "2026-12-08 21:00 → 2026-12-09 09:05（Asia/Shanghai）",
+  "notes": [
+    "前一日 21:00 场已报 13 条，本场只收此后新披露且未重复条目"
+  ],
+  "itemCount": 13,
+  "rawStats": {
+    "candidates": 121,
+    "selected": 13
+  },
+  "overview": [
+    "谷歌 Nano Banana 3 把生图拆成可编辑图层，Gemini App 全球免费、API 不涨价，直接压向 Photoshop 的按年订阅",
+    "Anthropic 全面禁止用 Claude 研究「破解通用加密」，连持证安全研究员也不例外，理由是自家模型已找到密码学弱点",
+    "存储芯片超级周期出现裂痕，三家原厂市值蒸发近 9600 亿美元，涨价红利正被 AI 需求以外的疲软反噬",
+    "苹果机械臂版 HomeView 瞄准 2027 年底，桌面机器人从概念进入排产；同日美国司法部把 GPU 走私案升级为刑事起诉"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "Nano Banana 3 发布：一张图拆出 3~6 个透明图层，8K 放大不涨价，Gemini App 全球免费",
+          "meta": "Google DeepMind·2026-12-09 01:00",
+          "urls": [
+            "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images"
+          ],
+          "summary": "官方口径：单张扁平图可拆 3~6 层独立透明 PNG，被遮挡背景自动补全；直出可编辑 SVG，改字或挪物时折射与阴影实时重算；单次最多 14 张保构图放大到 8K。累计生图已破 500 亿张。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "Gemini App 免费、API 维持原价（约 0.34 美元/张），用「不加价 + 免费入口」打 Adobe 订阅定价。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "图层化把「生成」变成「可返工」，素材站、电商详情页、本地化改图的中间环节最先被吃掉。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": "2026-12-09 01:00",
+          "event_time": "2026-12-09 01:00",
+          "event_time_inferred": false,
+          "entities": [
+            {
+              "name": "Google DeepMind",
+              "type": "企业"
+            },
+            {
+              "name": "Nano Banana 3",
+              "type": "产品"
+            },
+            {
+              "name": "Gemini",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+            "raw_ref": "reports/raw/2026-12-09-0900.json#candidates[69]",
+            "source_id": "deepmind",
+            "source_name": "Google DeepMind"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-09-0900/01_deepmind.google_d8b919d2.html",
+            "sha256": "9177da9b1c258ef5140d80f0198d9ffc461db74677382d1436bc3c6e67add801",
+            "fetched_at": "2026-12-09T01:18:20.092Z"
+          }
+        },
+        {
+          "title": "Canva 裁员 22% 后推出 AI 助手 Cora，主打「把 AI 成本降下来」",
+          "meta": "TechCrunch·2026-12-09 02:00",
+          "urls": [
+            "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth"
+          ],
+          "summary": "Cora 可跨平台生成海报、网页、表格、演示与图表，跑在自研的图像生成与设计编辑模型上。TC 写明：4 月旧版助手曾把 AI 用量与成本推高到暂停部分功能，这次是自研模型换掉外部 API。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "SaaS 被推理成本逼着做垂直自研模型的样板——先修成本结构，再谈增长；裁员 22% 与下调增速同时发生，是在为估值下修做准备。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "通用设计 SaaS 的自研模型窗口正在关闭，剩下「行业模板 + 合规检查」的窄场景。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 TechCrunch+cnBeta",
+          "publish_time": "2026-12-09 02:00",
+          "event_time": "2026-12-09 02:00",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（cnBeta 2026-12-08 19:57、Unite.AI 2026-12-08 18:00 同日同题；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Canva",
+              "type": "企业"
+            },
+            {
+              "name": "Cora",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth",
+            "raw_ref": "reports/raw/2026-12-09-0900.json#candidates[55]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-09-0900/02_techcrunch.com_9ceb0ac8.html",
+            "sha256": "f4088b029e94008a6a3c34868b644a693107d4e11eb7ac65c88217c9e935603d",
+            "fetched_at": "2026-12-09T01:18:31.849Z"
+          }
+        },
+        {
+          "title": "Roblox 把 AI 游戏创作工具 Build 推进美国：130 万玩家已用它做出 30 万个游戏",
+          "meta": "TechCrunch·2026-12-08 23:41",
+          "urls": [
+            "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us"
+          ],
+          "summary": "Build 让用户在手机上用自然语言生成可玩的 3D 游戏，此前已在部分市场测试，此次扩到美国并向全球开发者开放。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "UGC 护城河从「编辑器熟练度」转向「分成 + 分发」——门槛归零后，谁给创作者分到钱，谁留得住人。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 TechCrunch+官方新闻室",
+          "publish_time": "2026-12-08 23:41",
+          "event_time": "2026-12-08 23:41",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（Roblox 官方新闻室 2026-12-08 23:08、Unite.AI 2026-12-08 22:48 同日同题；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Roblox",
+              "type": "企业"
+            },
+            {
+              "name": "Build",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us",
+            "raw_ref": "reports/raw/2026-12-09-0900.json#candidates[65]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-09-0900/03_techcrunch.com_6ed8cb60.html",
+            "sha256": "a00bc1f2692e5492156afc1c22d4a8f4be0c707703350ee58138a1cd6ab2bd0a",
+            "fetched_at": "2026-12-09T01:19:00.829Z"
+          }
+        },
+        {
+          "title": "Concept 出 stealth：1800 万美元种子轮（a16z 领投），要把 AI Agent 训练成「合格同事」",
+          "meta": "TechCrunch·2026-12-09 04:32",
+          "urls": [
+            "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers"
+          ],
+          "summary": "产品 Operator 定位替代人类员工的通用 agent，已进入若干早期公司与机器人数据公司 Mecka。创始人 Kong 的说法：agent 缺的不是智商，是「懂使命、目标与职责边界」。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "a16z 押的是「agent 组织化训练」这层——不卖模型，卖让 agent 在具体公司合规干活的方法与数据。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "企业买 agent 的卡点是权限、交接与追责，三件都无标准品，是可切入的中间层。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源+同题转报",
+          "publish_time": "2026-12-09 04:32",
+          "event_time": "2026-12-08",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（Unite.AI 2026-12-08 19:14 同题报道「Operator 接手长期岗位」；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Concept",
+              "type": "企业"
+            },
+            {
+              "name": "Andreessen Horowitz",
+              "type": "机构"
+            },
+            {
+              "name": "Operator",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
+            "raw_ref": "reports/raw/2026-12-09-0900.json#candidates[40]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-09-0900/04_techcrunch.com_972c10c1.html",
+            "sha256": "bdb650fc2a9a7a5c864ca80d306821dc0a7be75e113be5e711e33ca4e1c40ab4",
+            "fetched_at": "2026-12-09T01:19:11.576Z"
+          }
+        },
+        {
+          "title": "Bites 拿 600 万美元种子轮（GV 领投）：绕开外卖平台，让 ChatGPT 直接给餐厅下单",
+          "meta": "TechCrunch·2026-12-08 22:00",
+          "urls": [
+            "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million"
+          ],
+          "summary": "创始人含 Grubhub 前 CEO Matt Maloney，团队来自 Instacart。逻辑直白：平台抽佣最高 30%，17 美元沙拉到手 23 美元；Bites 让消费者经自家 App 或 ChatGPT 类助手直连餐厅，绕掉中间商。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "「AI 助手成新流量入口」后第一波明确变现的品类——入口换人，抽佣结构就得重写。公司自称不缺钱，融资更像占位与背书。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "难的是餐厅侧接单与履约，谁把中小餐厅的 POS 与配送打通，谁才拿得住差价。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-08 22:00",
+          "event_time": "2026-12-08",
+          "event_time_inferred": false,
+          "verify_note": "未见独立来源(外查 12-09)",
+          "entities": [
+            {
+              "name": "Bites",
+              "type": "企业"
+            },
+            {
+              "name": "Google Ventures",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million",
+            "raw_ref": "reports/raw/2026-12-09-0900.json#candidates[70]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-09-0900/05_techcrunch.com_7d54199e.html",
+            "sha256": "563c73c3d08ff44ad1772fa252e85f21e1bb18b22e7d9b29f84b15a67ff3dcb7",
+            "fetched_at": "2026-12-09T01:19:17.007Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "Ai2 发布 SPECTER3：270M~4B 四档科学文献与专利向量模型，附 SPECTER-Bench 评测集",
+          "meta": "Hugging Face·2026-12-09 04:06",
+          "urls": [
+            "https://huggingface.co/blog/allenai/specter3"
+          ],
+          "summary": "SPECTER2 在 HF 已被下载超 1200 万次，OpenReview 用它做审稿人匹配。SPECTER3 换成大模型式嵌入训练，四档权重、训练数据与评测代码全开源，目标是把「找证据」做准——研究型 agent 答不上来，多半是没检索到对的段落。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "科研 agent 的瓶颈从推理移到检索召回，开源嵌入 + 基准一起放，等于把这个环节商品化。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "专利检索是明确付费场景（无效检索、FTO 分析），过去靠人工与商业数据库，现可用 4B 档自建。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": "2026-12-09 04:06",
+          "event_time": "2026-12-08",
+          "event_time_inferred": false,
+          "entities": [
+            {
+              "name": "Allen Institute for AI",
+              "type": "机构"
+            },
+            {
+              "name": "SPECTER3",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://huggingface.co/blog/allenai/specter3",
+            "raw_ref": "reports/raw/2026-12-09-0900.json#candidates[43]",
+            "source_id": "huggingface",
+            "source_name": "Hugging Face"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-09-0900/06_huggingface.co_4816f202.html",
+            "sha256": "ad6b9ecc75d778fb3d5e0f8a81d93134f47701285b4f5d772761970d814d2a4e",
+            "fetched_at": "2026-12-09T01:19:53.743Z"
+          }
+        },
+        {
+          "title": "清华 UniW(A)M：用 MoE 把「世界模型」与四类「世界动作模型」塞进同一主干",
+          "meta": "新智元·2026-12-08 21:04",
+          "urls": [
+            "https://m.sohu.com/a/1112070272_473283"
+          ],
+          "summary": "用注意力掩码控制「未来画面」与「动作」的可见关系，在同一扩散 Transformer 主干里同时覆盖动作条件世界模型与四类主流 WAM 接口；联合训练不互相干扰、反而双向促进，新场景下冻结主干只换路由即可真机泛化。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "具身智能长期「一个范式一个模型」，同套权重既能当模拟器又能出动作，部署侧不必为速度与精度二选一。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "真机泛化靠「冻结主干 + 换路由」，对产线快速适配的集成商是利好——适配从重训降到换头。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·论文可核",
+          "publish_time": "2026-12-08 21:04",
+          "event_time": "2026-12-08",
+          "event_time_inferred": false,
+          "verify_note": "原文预印本 arXiv 2610.18697（https://arxiv.org/abs/2610.18697）",
+          "entities": [
+            {
+              "name": "清华大学",
+              "type": "机构"
+            },
+            {
+              "name": "UniW(A)M",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1112070272_473283",
+            "raw_ref": "reports/raw/2026-12-09-0900.json#candidates[73]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-09-0900/07_m.sohu.com_aacd7146.html",
+            "sha256": "cfd85b4aa2da4bfc125b7f7a2201b1a02d0ed310d17a0f31d47a850200aa37de",
+            "fetched_at": "2026-12-09T01:19:53.908Z"
+          }
+        },
+        {
+          "title": "李飞飞团队世界模型技术报告公开并开源核心代码，AMD 确认明年初开放权重",
+          "meta": "36氪·2026-12-09 08:38",
+          "urls": [
+            "https://36kr.com/p/4104257216628488"
+          ],
+          "summary": "硅谷投资人的评价被直接引在标题：这是 3D 界的 Opus 4.5。技术报告与核心代码先行公开，权重按 AMD 口径排到明年初。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "AMD 收购 World Labs 后（李飞飞出任意执行副总裁）开放权重，是「算力 + 模型」捆绑卖软硬一体的典型手法。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "权重一旦放出，机器人仿真与游戏资产生成先受益。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源+同题转报",
+          "publish_time": "2026-12-09 08:38",
+          "event_time": "2026-12-08",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（搜狐环球市场 2026-12-09 07:40、财联社同日早报同题「AMD 确认明年初开源李飞飞世界模型」；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "World Labs",
+              "type": "企业"
+            },
+            {
+              "name": "AMD",
+              "type": "企业"
+            },
+            {
+              "name": "李飞飞",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4104257216628488",
+            "raw_ref": "reports/raw/2026-12-09-0900.json#candidates[13]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-09-0900/08_36kr.com_3c344e7b.html",
+            "sha256": "94116bea50708c05c7549bed2f22616e7a5503474a983bee221fdead719a6901",
+            "fetched_at": "2026-12-09T01:19:54.170Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "icon": "🏛️",
+      "title": "政策监管",
+      "items": [
+        {
+          "title": "Anthropic 全面禁止用 Claude 研究「破解通用加密」，持证安全研究员也不例外",
+          "meta": "The Verge·2026-12-09 05:31",
+          "urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+          ],
+          "summary": "新护栏已生效于 Mythos 5.2、Opus 5.5、Fable 5.2，覆盖所有用户，连 Cyber Verification Program 的持证安全专家也一并禁；Anthropic 承认会误伤与密码学重叠的部分数学研究，理由是近期模型已自行找到现行算法与后量子替代方案的弱点。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "「能力自证风险」首次变成产品级禁令——实验室宁可少卖安全研究场景，也要先把自己从「AI 破解互联网加密」的叙事里摘出来，PQC 迁移叙事因此更硬。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "卡的是「找新攻击方法」，不卡防御性审计；企业密码资产盘点、混合密钥改造会往本地部署与非受限模型迁移。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 Verge+TechCrunch",
+          "publish_time": "2026-12-09 05:31",
+          "event_time": "2026-12-08",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（TechCrunch 2026-12-08 19:45 同步报道「ban use of Claude to research vulnerabilities」; https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption）",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+            "raw_ref": "reports/raw/2026-12-09-0900.json#candidates[37]",
+            "source_id": "theverge",
+            "source_name": "The Verge"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-09-0900/09_www.theverge.com_d52ecee2.html",
+            "sha256": "1604bfcfb672d722fa064b64264868f9355740404838c10d77aff234dc21e523",
+            "fetched_at": "2026-12-09T01:19:54.466Z"
+          }
+        },
+        {
+          "title": "美国司法部起诉三人向 Megaspeed 走私英伟达 GPU，出口管制案升级为刑事指控",
+          "meta": "The Verge·2026-12-09 03:40",
+          "urls": [
+            "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+          ],
+          "summary": "纽约联邦检察官启封新起诉书，指控三人违反《出口管制改革法》、共谋走私与欺诈美国；Verge 称这是该丑闻一个月来最激进的指控，牵出一名中国科技高管代表 Megaspeed 运作。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "走私从「行政处罚」变「刑事」，中间商与转运商合规成本陡增，灰色渠道价差会被风险溢价吃掉；英伟达收入确认的合规审查会更严。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "合规科技（最终用途核验、转售链路追踪）在算力贸易里从可选变必需。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 Verge+TechCrunch",
+          "publish_time": "2026-12-09 03:40",
+          "event_time": "2026-12-08",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（TechCrunch 2026-12-08 17:00 同步报道「US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed」; https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed）",
+          "entities": [
+            {
+              "name": "Megaspeed",
+              "type": "企业"
+            },
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            },
+            {
+              "name": "美国司法部",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+            "raw_ref": "reports/raw/2026-12-09-0900.json#candidates[47]",
+            "source_id": "theverge",
+            "source_name": "The Verge"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-09-0900/10_www.theverge.com_c1892ef1.html",
+            "sha256": "00322b617e8988ea1e3e3198225188e38f47db5efad07243b3e165a6a96ad886",
+            "fetched_at": "2026-12-09T01:19:54.754Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "存储芯片超级周期现裂痕：分析师预计价格一年内见顶，三巨头市值蒸发近 9600 亿美元",
+          "meta": "36氪·2026-12-09 08:59",
+          "urls": [
+            "https://36kr.com/p/4104276430178054"
+          ],
+          "summary": "伯恩斯坦下调四大存储厂目标价，此前高盛刚喊买入；市场开始怀疑 AI 服务器需求能否消化这轮扩产。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "存储是 AI 算力成本最敏感的一环，价格见顶意味着云厂商资本开支压力短期缓解，但也说明「AI 需求无上限」在被重新定价；做推理服务的团队，明年上半年单 token 成本可能好于预期。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "别把商业模型押在「内存一直涨」上；做内存节省（KV 缓存压缩、量化、分层存储）的团队议价空间上升。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源+同题转报",
+          "publish_time": "2026-12-09 08:59",
+          "event_time": "2026-12-08",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（凤凰网科技 2026-12-09 08:16 同题「AI 带不动了？存储芯片超级周期现裂痕，三巨头市值蒸发近 9600 亿美元」、21财经 2026-12-08 08:54「伯恩斯坦斩四大厂商目标价」；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "三星电子",
+              "type": "企业"
+            },
+            {
+              "name": "SK海力士",
+              "type": "企业"
+            },
+            {
+              "name": "美光科技",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4104276430178054",
+            "raw_ref": "reports/raw/2026-12-09-0900.json#candidates[0]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-09-0900/11_36kr.com_edf4b949.html",
+            "sha256": "5d1b01f3dbae5ded0c911606767a8309fdfa80afd5514b2c1bad28cae833d1d3",
+            "fetched_at": "2026-12-09T01:19:54.990Z"
+          }
+        },
+        {
+          "title": "AI 数据中心抢芯片，2027 年新车均价预计多出 300 美元",
+          "meta": "Ars Technica·2026-12-09 01:53",
+          "urls": [
+            "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says"
+          ],
+          "summary": "汽车业上次被芯片卡住是 2021 年，这次抢产能的对手换成了 AI 数据中心；报道称车厂生产延误尚未成为常态，但斯巴鲁已被迫临时停产美国工厂。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "AI 资本开支的挤出效应开始向实体消费传导——算力成本以「车价」形式落到终端，是判断 AI 泡沫最实在的口径。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源+报告转述",
+          "publish_time": "2026-12-09 01:53",
+          "event_time": null,
+          "event_time_inferred": true,
+          "verify_note": "外部检索（Ars 转述《华尔街日报》引 Mobility Global 报告；斯巴鲁已因缺芯短暂停产美国工厂；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Mobility Global",
+              "type": "机构"
+            },
+            {
+              "name": "斯巴鲁",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says",
+            "raw_ref": "reports/raw/2026-12-09-0900.json#candidates[56]",
+            "source_id": "ars",
+            "source_name": "Ars Technica"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-09-0900/12_arstechnica.com_4361fb65.html",
+            "sha256": "d85365c36bf08c78527288e6f4521e0fd2153d430138096c643761e1b756a439",
+            "fetched_at": "2026-12-09T01:19:56.778Z"
+          }
+        },
+        {
+          "title": "苹果机械臂版 HomeView 瞄准 2027 年底：9 英寸屏 + 可动臂，定价或近 1000 美元",
+          "meta": "The Verge·2026-12-09 05:25",
+          "urls": [
+            "https://www.theverge.com/tech/1052352/apple-robot-homeview"
+          ],
+          "summary": "机器人版沿用现款 HomeView 设计语言，屏幕换成 9 英寸矩形并挂在可动臂上，可跟随语音转动；报道称苹果在考虑 WWDC 先做预览。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "桌面机器人卖的是「家庭中枢 + 陪伴」，生态位与国内陪伴机器人重叠；微型伺服与云台方案会先拿订单。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "爆料·多源转报",
+          "publish_time": "2026-12-09 05:25",
+          "event_time": null,
+          "event_time_inferred": true,
+          "verify_note": "外部检索（Bloomberg 2026-12-09 04:12 首发 Gurman 爆料，9to5Mac 05:01、MacRumors 04:41、AppleInsider 04:28 同日转报；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Apple",
+              "type": "企业"
+            },
+            {
+              "name": "HomeView",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+            "raw_ref": "reports/raw/2026-12-09-0900.json#candidates[38]",
+            "source_id": "theverge",
+            "source_name": "The Verge"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-09-0900/13_www.theverge.com_12ada3f8.html",
+            "sha256": "1bf68ec06cada1826fb2c686405392572616f6ce162cf146e1454922888a0332",
+            "fetched_at": "2026-12-09T01:19:57.050Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "「图层化」会不会成为生图标配，进而击穿 Adobe 订阅护城河",
+      "text": "（SIG-20261209-0900-1，check 2026-12-23）：看 Adobe 财报与股价反应、Canva/Figma 是否跟进原生图层导出、NB3 API 是否维持 0.34 美元/张。",
+      "sigId": "SIG-20261209-0900-1"
+    },
+    {
+      "lead": "实验室对「AI 自主发现密码学漏洞」的自我限流会不会扩到网络攻防全域",
+      "text": "（SIG-20261209-0900-2，check 2027-01-06）：与 SIG-20261207-0900-3 合并跟踪——NSA 是否出正式规则、PQC 迁移采购是否集中放出、Anthropic 禁令是否扩到漏洞利用与渗透测试。",
+      "sigId": "SIG-20261209-0900-2"
+    },
+    {
+      "lead": "存储涨价周期见顶后，AI 算力成本结构是否反转",
+      "text": "（SIG-20261209-0900-3，check 2026-12-23）：盯 DRAM/HBM 现货价与四大厂目标价修正、云厂商是否下调推理报价、车企与消费电子 BOM 是否回落。",
+      "sigId": "SIG-20261209-0900-3"
+    },
+    {
+      "lead": "Loop 架构第三方复现",
+      "text": "本期窗口仍无独立复现数据，GLM-5.4 与 Astra 的第三方实测对照未见公开，顺延至 2026-12-23。",
+      "sigId": "SIG-20261125-2100-2"
+    }
+  ],
+  "sourceStatus": [
+    "- Reddit：DOWN（全部 sub 抓取失败），无条目",
+    "- Hacker News：DOWN（连接超时 25s），无条目",
+    "- 极客公园：FALLBACK（curl 超时），0 条",
+    "- OpenAI 官网 RSS：FALLBACK（HTTP 403），0 条",
+    "- 机器之心（搜狐镜像）：FALLBACK（解析损失 4 条）",
+    "- 量子位：仅 2 条，中文垂媒覆盖薄"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-09-0900.json",
+    "evidence_file": "reports/raw/2026-12-09-0900.evidence.json",
+    "snapshot_dir": "archives/2026-12-09-0900/",
+    "raw_candidates": 99,
+    "matched": 13
+  }
+}
