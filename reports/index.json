@@ -1,6 +1,32 @@
 {
-  "count": 215,
+  "count": 216,
   "reports": [
+    {
+      "id": "2026-12-10-2100",
+      "date": "2026-12-10",
+      "time": "21:00",
+      "title": "AI 情报 · 12-10 21:00 场",
+      "itemCount": 9,
+      "coverage": "2026-12-10 15:00 → 2026-12-10 21:05（Asia/Shanghai）",
+      "note": "12-10 15:00 场已报条目（Exa D 轮、World Labs Atlas 开源、Theta 权重语料、Kairos 3.2、OpenAI 推理能耗测算、LogicOrigin 天使轮）不再收录",
+      "overview": [
+        "DeepSeek 被曝 2500 亿美元估值 IPO，拟明年初交表——比 10 月估值近三倍。",
+        "博通 CEO 称全美五家顶级大模型公司全部选它做定制芯片，五家占全球超 80% AI 算力负载。",
+        "Manifold AI 推出 Phycoder：把物理世界写成可执行代码，改代码就能改世界。",
+        "北大等团队开源 MotionMamba 2.0，276ms 生成 2 秒动作，人形机器人边走边听指令。",
+        "ECB 正在逐家审查银行提交的 AI 网络攻击应对方案，10 月 31 日已截止提交。"
+      ],
+      "sectionCounts": {
+        "product": 2,
+        "tech": 4,
+        "policy": 1,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": 127,
+        "selected": 9
+      }
+    },
     {
       "id": "2026-12-10-1500",
       "date": "2026-12-10",
