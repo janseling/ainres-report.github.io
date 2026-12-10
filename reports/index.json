@@ -1,6 +1,31 @@
 {
-  "count": 214,
+  "count": 215,
   "reports": [
+    {
+      "id": "2026-12-10-1500",
+      "date": "2026-12-10",
+      "time": "15:00",
+      "title": "AI 情报 · 12-10 15:00 场",
+      "itemCount": 11,
+      "coverage": "2026-12-10 09:05 → 2026-12-10 15:05（Asia/Shanghai）",
+      "note": "12-10 09:00 场已报条目（谷歌云 Gemini Agent、Claude Explore、马自达神秘内部模型、霍利数据中心法案、Ramp token 数据、Nscale 停建）不再收录",
+      "overview": [
+        "Exa 完成 5 亿美元 D 轮、估值 70 亿美元，15 个月翻十倍——搜索的默认用户从人换成 Agent。",
+        "李飞飞 World Labs 宣布 2027 年初开源 Atlas 权重与代码，同期她出任 AMD 执行副总裁。",
+        "Weight Space Labs 发布 Theta：把神经网络权重本身当训练语料，5 万个模型喂出一个基础模型。",
+        "大晓机器人开源 Kairos 3.2 世界动作模型，零样本真机多项超 GPT-6 Astra。",
+        "OpenAI 首份推理资源测算：单次请求中位 0.33Wh 电、0.002mL 水，均值被少数重任务拉高。"
+      ],
+      "sectionCounts": {
+        "product": 3,
+        "tech": 3,
+        "industry": 5
+      },
+      "rawStats": {
+        "candidates": 89,
+        "selected": 11
+      }
+    },
     {
       "id": "2026-12-10-0900",
       "date": "2026-12-10",

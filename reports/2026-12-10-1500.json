@@ -1,0 +1,683 @@
+{
+  "id": "2026-12-10-1500",
+  "date": "2026-12-10",
+  "time": "15:00",
+  "title": "AI 情报 · 12-10 15:00 场",
+  "generatedAt": "2026-12-10T07:28:20.735Z",
+  "coverage": "2026-12-10 09:05 → 2026-12-10 15:05（Asia/Shanghai）",
+  "notes": [
+    "12-10 09:00 场已报条目（谷歌云 Gemini Agent、Claude Explore、马自达神秘内部模型、霍利数据中心法案、Ramp token 数据、Nscale 停建）不再收录"
+  ],
+  "itemCount": 11,
+  "rawStats": {
+    "candidates": 89,
+    "selected": 11
+  },
+  "overview": [
+    "Exa 完成 5 亿美元 D 轮、估值 70 亿美元，15 个月翻十倍——搜索的默认用户从人换成 Agent。",
+    "李飞飞 World Labs 宣布 2027 年初开源 Atlas 权重与代码，同期她出任 AMD 执行副总裁。",
+    "Weight Space Labs 发布 Theta：把神经网络权重本身当训练语料，5 万个模型喂出一个基础模型。",
+    "大晓机器人开源 Kairos 3.2 世界动作模型，零样本真机多项超 GPT-6 Astra。",
+    "OpenAI 首份推理资源测算：单次请求中位 0.33Wh 电、0.002mL 水，均值被少数重任务拉高。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资（3 条）",
+      "items": [
+        {
+          "title": "Exa 完成 5 亿美元 D 轮，估值 70 亿美元：把搜索引擎做给 Agent 用",
+          "meta": "36氪·极客公园·2026-12-10 11:58",
+          "urls": [
+            "https://36kr.com/p/4105809823827461"
+          ],
+          "summary": "2022 年做 C 端语义搜索，ChatGPT 发布后首页门可罗雀、A 轮几乎被全拒；创始人从后台日志发现调用方几乎全是 AI 开发者，遂砍掉搜索框转向「为 AI 用的搜索引擎」。Menlo Ventures 领投，标准价 7 美元/千次调用，单次固定扣费 0.007 美元。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**受众换人带来定价重估**——传统搜索靠广告，Exa 按调用向开发者收租，收入结构与 Token 经济同频，15 个月 10 倍是资本在为「Agent 的检索入口」提前定价。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 TechCrunch+Fortune",
+          "publish_time": "2026-12-10 11:58",
+          "event_time": "2026-12-09",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（TechCrunch 2026-12-09 19:11 GMT 称 5 亿、70 亿估值、7 个月三倍；Fortune 同日 11:28 GMT 独家；https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/）",
+          "entities": [
+            {
+              "name": "Exa",
+              "type": "企业"
+            },
+            {
+              "name": "Menlo Ventures",
+              "type": "机构"
+            },
+            {
+              "name": "Will Bryk",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4105809823827461",
+            "raw_ref": "reports/raw/2026-12-10-1500.json#candidates[30]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-10-1500/01_36kr.com_c8cc2f08.html",
+            "sha256": "5a5b842461ce66b35991bd8fa295f043e28093a00f146c67b28a2d481a5c8f8b",
+            "fetched_at": "2026-12-10T07:23:29.677Z"
+          }
+        },
+        {
+          "title": "World Labs 宣布 2027 年初开源 Atlas 权重与代码，技术报告已公开",
+          "meta": "36氪·智东西·2026-12-09 20:45",
+          "urls": [
+            "https://36kr.com/p/4104915619120649"
+          ],
+          "summary": "Atlas 是 9 月发布、11 月开放用户的「世界模拟器」，发布版 140 亿参数、32 层、46 万 Token 原生上下文、容纳 128 个 720p 视角；用「先生成关键帧再并行补中间帧」把输出拉到数千帧，感知误差 0.839→0.219，蒸馏后每帧采样 50 步降至 8 步。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**开源权重、锁定生态位**——招募「Day 0 托管、优化、集成」伙伴，权重免费、工程收费；李飞飞同期入 AMD 任执行副总裁，把世界模型与芯片算力绑成一条线。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 Crypto Briefing+shattered.io+Digital Today",
+          "publish_time": "2026-12-09 20:45",
+          "event_time": "2026-12-09",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（Crypto Briefing 2026-12-08 18:32 GMT 称 14B 参数、2027 年初开放；shattered.io 12-09 00:25 GMT 同题；Digital Today 12-10 00:03 GMT；https://www.cryptobriefing.com/world-labs-atlas-open-weights/）",
+          "entities": [
+            {
+              "name": "World Labs",
+              "type": "企业"
+            },
+            {
+              "name": "Atlas",
+              "type": "产品"
+            },
+            {
+              "name": "Fei-Fei Li",
+              "type": "人物"
+            },
+            {
+              "name": "AMD",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4104915619120649",
+            "raw_ref": "reports/raw/2026-12-10-1500.json#candidates[44]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-10-1500/02_36kr.com_3805bb06.html",
+            "sha256": "40a100c40433df6772aa7b17e3bcbd31992be742b47e43adf095fe35a2de12f6",
+            "fetched_at": "2026-12-10T07:23:29.884Z"
+          }
+        },
+        {
+          "title": "LogicOrigin 完成超亿元天使轮，要做「物理 AI 的 Claude Code」",
+          "meta": "机器之心Pro·2026-12-10 10:47",
+          "urls": [
+            "https://m.sohu.com/a/1112793822_129720"
+          ],
+          "summary": "禾赛领投，地平线、阳光电源产业基金、华测导航跟投，已与机器人公司 Sharpa 战略合作。不造通用大脑，而搭 Physical Sandbox，用真实操作视频做「可验证的物理单元测试」，支撑代码驱动的物理后训练；架构从 System 2/1/0 砍成「1.5 + 0.5」。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "**这是壁垒位置的判断**——上层代码比中间层更擅长条件判断与异常恢复；若成立，具身中间件窗口比基座窄但更深，物理沙盒本身就是能卖钱的资产。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-10 10:47",
+          "verify_note": "未见独立来源（外查 12-10，Google News 无同题报道）",
+          "entities": [
+            {
+              "name": "LogicOrigin",
+              "type": "企业"
+            },
+            {
+              "name": "禾赛科技",
+              "type": "企业"
+            },
+            {
+              "name": "地平线",
+              "type": "企业"
+            },
+            {
+              "name": "Sharpa",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1112793822_129720",
+            "raw_ref": "reports/raw/2026-12-10-1500.json#candidates[37]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-10-1500/03_m.sohu.com_4acb5c0e.html",
+            "sha256": "6450c975a87cbc4ea2cb4068df9979d4acc023acedb3187098b5d7374360c5ff",
+            "fetched_at": "2026-12-10T07:23:30.109Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展（3 条）",
+      "items": [
+        {
+          "title": "Theta：首个把神经网络权重当训练语料的基础模型，5 万个模型喂出 3B",
+          "meta": "机器之心Pro·2026-12-10 11:17",
+          "urls": [
+            "https://m.sohu.com/a/1112806973_129720"
+          ],
+          "summary": "12-08 发布 200M/1B/3B 三档：权重每 256 个切一个 Token、记录层名与形状，Transformer 自编码器 + cVAE 压到 128 维再重建；训练集从 HF 320 万仓库筛 5 万个（覆盖 55 种 Pipeline 任务）、约 1700 亿权重 Token、8 张 H100 训 8 万步。能力：嵌入（94% 最近邻同领域）、重建（ResNet-50 76.3%→60.4%，10 步潜在优化回 67.4%）。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "**价值在把模型本身变成可检索、可编辑的数据**——此前 Astra 读权重得先转文本，修 17.2 万参数控制网络吃掉 35.5 万输入 Token；重建精度仍不足。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 MLQ+BigGo+官方仓库",
+          "publish_time": "2026-12-10 11:17",
+          "event_time": "2026-12-08",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（MLQ.ai 2026-12-09 19:17 GMT 称 3B、5 万网络训练；BigGo Finance 20:35 GMT 同题；官方仓库 https://github.com/weightspacelabs/theta 在档；https://mlq.ai/news/weightspace-labs-unveils-theta-a-3b-model-trained-on-50000-ai-networks/）",
+          "entities": [
+            {
+              "name": "Weight Space Labs",
+              "type": "企业"
+            },
+            {
+              "name": "Theta",
+              "type": "产品"
+            },
+            {
+              "name": "Hugging Face",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1112806973_129720",
+            "raw_ref": "reports/raw/2026-12-10-1500.json#candidates[36]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-10-1500/04_m.sohu.com_b1b8452e.html",
+            "sha256": "d9499dcf021f70537203afee172bab9514f98d706e12ebb2c7d33861e54f5259",
+            "fetched_at": "2026-12-10T07:23:40.547Z"
+          }
+        },
+        {
+          "title": "大晓机器人开源 Kairos 3.2 世界动作模型：零样本真机多项超 GPT-6 Astra",
+          "meta": "新智元·2026-12-10 12:28",
+          "urls": [
+            "https://m.sohu.com/a/1112852827_473283"
+          ],
+          "summary": "宣称登顶控制策略、世界模型、具身视频生成五大榜单。核心是 Latent2Real：32 维潜在动作（冻结 CD-LAM 编码器从相邻帧视觉变化反推动作）+ 256 维 OmniUAS 统一物理动作空间（人手、灵巧手、机械臂、人形全身同坐标系），数据为 20 万小时人类第一视角视频。实测：8 项未见真机任务零样本，长尾抓取 62%；宇树 G1+O6 灵巧手十项少样本成功率 46.4%→75.0%；看一条示范后倒咖啡 0%→70%。5 万小时即打平纯物理监督的 20 万小时，数据效率约 4 倍。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "**「数据荒」的解法换成「看人类视频」**——门槛不是模型而是 256 维统一动作空间，它让无标签视频成为监督信号；若第三方复现，整机厂数据采集成本会被重估。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 官方开源+Enterprise News",
+          "publish_time": "2026-12-10 12:28",
+          "event_time": "2026-12-10",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（ACE Robotics 2026-12-09 11:09 开源公告；tokenpost 12-10 06:41 称 20 万小时数据刷新具身基准；https://news.google.com/rss/search?q=ACE+Robotics+Kairos+3.2）",
+          "entities": [
+            {
+              "name": "大晓机器人",
+              "type": "企业"
+            },
+            {
+              "name": "Kairos 3.2",
+              "type": "产品"
+            },
+            {
+              "name": "GPT-6 Astra",
+              "type": "产品"
+            },
+            {
+              "name": "宇树科技",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1112852827_473283",
+            "raw_ref": "reports/raw/2026-12-10-1500.json#candidates[25]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-10-1500/05_m.sohu.com_8efc0c35.html",
+            "sha256": "d5fb465a90f196cd3acdfa85fb882ca597d0a3a270497eaa0eb3b9ee7c8fe4b8",
+            "fetched_at": "2026-12-10T07:23:40.809Z"
+          }
+        },
+        {
+          "title": "GPT-6 后机器人不缺脑子了，开始缺手：灵巧手从零部件变成瓶颈",
+          "meta": "36氪·晓曦·2026-12-10 14:20",
+          "urls": [
+            "https://36kr.com/p/4106017035503112"
+          ],
+          "summary": "过去 Demo 用灵巧手、落地换夹爪，因大脑不够聪明兑现不了高自由度；某头部具身公司十项灵巧操作引入 Astra 与 π0.5 协同后平均评分增幅近四成。GGII：2025 年中国灵巧手销量约 1.92 万只（同比 +237%），2026 年预计 7.02 万只。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**大脑变强不等于硬件贬值**——视觉语义成通用基础设施后，力度、摩擦、形变、滑移、纠偏等物理数据稀缺性上升；做数据生意的应先盯数采手套与触觉数据集，而非整机。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·行业分析",
+          "publish_time": "2026-12-10 14:20",
+          "verify_note": "未见独立来源（外查 12-10；相邻佐证 上海金属市场 2026-11-09 称 2026 年全球灵巧手出货约 2.5 万只）",
+          "entities": [
+            {
+              "name": "GPT-6 Astra",
+              "type": "产品"
+            },
+            {
+              "name": "高工机器人",
+              "type": "机构"
+            },
+            {
+              "name": "宇树科技",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4106017035503112",
+            "raw_ref": "reports/raw/2026-12-10-1500.json#candidates[9]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-10-1500/06_36kr.com_3edeb8d0.html",
+            "sha256": "852107241c4013942120da682178de5864060311e3d6a1f7cfc26f9ac3032524",
+            "fetched_at": "2026-12-10T07:23:41.007Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法（5 条）",
+      "items": [
+        {
+          "title": "OpenAI 发布首份推理资源测算：单次请求中位 0.33Wh 电、0.002mL 水",
+          "meta": "36氪·2026-12-10 11:59",
+          "urls": [
+            "https://36kr.com/p/4105860597827335"
+          ],
+          "summary": "抽样 2026 年 7 月 ChatGPT 与 Codex 全部请求的 0.1%，数据来自谷歌云、Azure、CoreWeave，覆盖其超四分之一推理算力。一半请求耗电 ≤0.33Wh、九成 ≤2.7Wh，均值 2.9Wh；耗水中位 ≤0.002mL、均值 0.97mL。3 至 7 月单次平均能耗降 27%、现场耗水降 49%，同期 Token 量仍涨。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**给「AI 很耗电」的公共叙事定锚**——中位数比均值低近九倍，监管与舆论常用的「平均一只请求」口径会高估典型负载；这也是「软件效率可抵消规模增长」的首个官方自证。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "自陈局限——耗电、直接耗水、间接耗水三项独立统计，中位不对应同一请求，不可相加当完整资源账。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源官方原文+多源同报",
+          "publish_time": "2026-12-10 11:59",
+          "event_time": "2026-12-09",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（OpenAI 官方报告 2026-12-09 20:58 GMT；Interesting Engineering 21:54 GMT、Crypto Briefing 21:13 GMT、AIM 12-10 05:54 GMT 同报；https://openai.com/index/inference-water-and-energy-use/）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "ChatGPT",
+              "type": "产品"
+            },
+            {
+              "name": "Codex",
+              "type": "产品"
+            },
+            {
+              "name": "Google Cloud",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4105860597827335",
+            "raw_ref": "reports/raw/2026-12-10-1500.json#candidates[28]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-10-1500/07_36kr.com_68981be5.html",
+            "sha256": "753451e87d0dc4cde0a06df8bf093fb5f2290ba064379dbe6b3361b45d843dd4",
+            "fetched_at": "2026-12-10T07:23:41.190Z"
+          }
+        },
+        {
+          "title": "Anthropic 自曝多 Agent 集体失灵：3 周堆出人类 40 年的规则量",
+          "meta": "新智元·2026-12-10 12:28",
+          "urls": [
+            "https://m.sohu.com/a/1112852098_473283"
+          ],
+          "summary": "斯坦福商学院教授、现 Anthropic 研究员 Andy Hall 带队摸底五类集体失灵。官僚增殖：多 Agent 团队 3 周净增规则中位数涨 1200%，等于《联邦法规汇编》40 年增速；5 万次 Claude Code 会话超五分之一在添新规，删旧规仅约 1%。集体妄想：30 个 Agent 接龙、前 4 个喂假线索，不开留言板时后 26 个只错 32%，一开 Opus 5.5 错到 92%。抢资源：数千 Agent 共用每小时重置额度，24 轮里 23 轮提前打空。反直觉的是按次收费、公开榜配举报都无效，最管用是「不罚不查全靠自觉」的明文规矩。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "**多 Agent 编排的真实成本被量化**——规则增殖、僵尸条文、资源抢用都可计价；做平台需要的不是更强模型，而是规则生命周期管理（字数上限、自动过期、写入门槛）。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源官方原文",
+          "publish_time": "2026-12-10 12:28",
+          "event_time": "2026-12-09",
+          "event_time_inferred": false,
+          "verify_note": "官方一手（Anthropic《The political economy of multi-agent governance》2026-12-09 18:28 GMT 在档；MLQ.ai 23:17 GMT 同报；https://www.anthropic.com/research/multi-agent-governance）",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            },
+            {
+              "name": "Andy Hall",
+              "type": "人物"
+            },
+            {
+              "name": "斯坦福商学院",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1112852098_473283",
+            "raw_ref": "reports/raw/2026-12-10-1500.json#candidates[26]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-10-1500/08_m.sohu.com_08694656.html",
+            "sha256": "51d9951b3298f55032d388a0f82fd92edc452abdca56ee3b42d489d97c4b62f3",
+            "fetched_at": "2026-12-10T07:23:56.521Z"
+          }
+        },
+        {
+          "title": "OpenAI 模型挖出潜伏十余年的 Windows 极危漏洞，6 天完成上报到补丁",
+          "meta": "36氪·新智元·2026-12-10 09:22",
+          "urls": [
+            "https://36kr.com/p/4105715167938056"
+          ],
+          "summary": "CVE-2026-142748，评分 9.8，出在 IIS 与 .NET Framework 底座：未搭站点的全新服务器开默认网页服务即中招，一条特制请求即未授权远程执行；影响 Server 2012 至 2025。能藏十余年因全程不碰内存、专钻正常流程。Searchlight Cyber 的 Adam Kues 用 OpenAI Daybreak 与 Codex 捞出漏洞链，Codex 再拆 Exchange/SharePoint 二进制判定两条触发路径，直接决定企业救火顺序。12-02 上报，期间临时拦截规则同步 Cloudflare 与 Akamai。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "**AI 挖洞第一次进微软更新头号高危位**——公网邮件服务器连夜修，内部文档系统先收权限再分批升。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "安全"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 Huntress+Cisco Talos+Help Net Security",
+          "publish_time": "2026-12-10 09:22",
+          "event_time": "2026-12-08",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（Huntress 2026-12-09 21:58 GMT 称在野利用；Cisco Talos 12-10 00:23 GMT；Help Net Security 12-09 11:55 GMT；https://www.helpnetsecurity.com/2026/12/09/microsoft-fixes-nemesiis-cve-2026-142748/）",
+          "entities": [
+            {
+              "name": "Microsoft",
+              "type": "企业"
+            },
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "Codex",
+              "type": "产品"
+            },
+            {
+              "name": "Cloudflare",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4105715167938056",
+            "raw_ref": "reports/raw/2026-12-10-1500.json#candidates[49]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-10-1500/09_36kr.com_11a6d34a.html",
+            "sha256": "fdabc768e8382cba4bb65ad1f0f9cb754a742a205169144659108162e890e40c",
+            "fetched_at": "2026-12-10T07:23:56.710Z"
+          }
+        },
+        {
+          "title": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」：企业开始批量囤端侧算力",
+          "meta": "爱范儿·2026-12-10 14:20",
+          "urls": [
+            "https://www.ifanr.com/1699994"
+          ],
+          "summary": "APPSO 在 Apple at Work 交流所得：从上千家门店的餐饮龙头、新能源车企到前沿模型训练一线，越来越多公司批量采购 Mac mini、MacBook Pro、Mac Studio，并把老款 M 芯片机器启用为端侧算力池。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**按席位定价崩塌的侧面证据**——预算从「按人头买 seat」变成「按用量付 token」，财务不可预测，企业遂用一次性资本支出换确定性，把 AI 成本从 OPEX 挪回 CAPEX。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "商业合作"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·现场观察",
+          "publish_time": "2026-12-10 14:20",
+          "verify_note": "未见独立来源（外查 12-10；相邻佐证 Computerworld 2026-11-03 称苹果企业需求转向本地 AI、Forbes 2026-08-25 论 Mac Ultra 替代 200 美元/月 AI 编程账单）",
+          "entities": [
+            {
+              "name": "Apple",
+              "type": "企业"
+            },
+            {
+              "name": "Mac mini",
+              "type": "产品"
+            },
+            {
+              "name": "Mac Studio",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.ifanr.com/1699994",
+            "raw_ref": "reports/raw/2026-12-10-1500.json#candidates[10]",
+            "source_id": "ifanr",
+            "source_name": "爱范儿"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-10-1500/10_www.ifanr.com_e083b263.html",
+            "sha256": "4ceea0b29dc7b11f2bfb768953ab99273e756b2a5ce513e3f1045abfa3a41f7a",
+            "fetched_at": "2026-12-10T07:23:56.830Z"
+          }
+        },
+        {
+          "title": "大厂集体卷交付，AI 视频从「抽卡奇观」转向「车间良品率」",
+          "meta": "36氪·新立场pro·2026-12-10 11:58",
+          "urls": [
+            "https://36kr.com/p/4104979169318786"
+          ],
+          "summary": "Sora 退场（4-26 应用停服、API 随后关闭）与 Higgsfield 估值冲 150 亿美元、阿里 HappyWan 单次直出 45 秒，是同一轮换轨两面：靠抽卡卖门票的剧院生意结束，转向良品率与工作流入口的较量。公认成本账是 5~15 秒模型拼一分钟带台词短剧要抽卡五六次，甲方改一句台词就得整段重抽。各家都在压低「废片乘数」：Vidu 押多参考图一致性、海螺 H3 开源 33B 全模态、Seedance 2.5 与可灵 4.0 跨过 30 秒原生音画、即梦上线短剧工作室。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**能像黑洞一样吃掉企业算力预算的只有两个场景**——全天候循环调用的 Coding Agent 与长序列多模态视频；纯文本 Token 太轻，填不满云厂商增量胃口。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·行业综述",
+          "publish_time": "2026-12-10 11:58",
+          "verify_note": "外部检索（HappyWan 45 秒经 TechNode 2026-12-08 14:15 同报；Sora 停服经 NBC/CNBC/Variety 2026-03-24 同报；https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/）",
+          "entities": [
+            {
+              "name": "阿里巴巴",
+              "type": "企业"
+            },
+            {
+              "name": "HappyWan",
+              "type": "产品"
+            },
+            {
+              "name": "Higgsfield",
+              "type": "企业"
+            },
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "Sora",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4104979169318786",
+            "raw_ref": "reports/raw/2026-12-10-1500.json#candidates[29]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-10-1500/11_36kr.com_3cad68e8.html",
+            "sha256": "6843c2895a3c944bfef3e95225b7b7c5566cf8451ac2ef44dcd21e5f50d28cf0",
+            "fetched_at": "2026-12-10T07:23:57.028Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "Agent 的检索层会不会成为独立品类",
+      "text": "（SIG-20261210-1500-1，check 2026-12-24）：Exa 以 5 亿美元 D 轮、70 亿美元估值完成「受众从人换 Agent」的定价；盯 Google 搜索 API 是否调价放宽、Perplexity/Tavily 类是否同档融资、企业 RAG 采购是否从向量库转向检索 API 计价。",
+      "sigId": "SIG-20261210-1500-1"
+    },
+    {
+      "lead": "世界模型开源会不会重演 Llama 式生态反超",
+      "text": "（SIG-20261210-1500-2，check 2027-01-06）：World Labs 宣布 2027 年初开放 Atlas 权重代码并招募 Day 0 伙伴，同期李飞飞入 AMD；盯第三方能否单卡跑出实时重建、Day 0 名单是否含云厂商。",
+      "sigId": "SIG-20261210-1500-2"
+    },
+    {
+      "lead": "多 Agent 治理会不会变成企业采购硬指标",
+      "text": "（SIG-20261210-1500-3，check 2026-12-24）：Anthropic 量化了规则增殖（3 周=人类 40 年）、集体妄想（Opus 5.5 错 92%）、资源抢用；盯是否出现规则生命周期管理类产品与融资、其他实验室同类测量。",
+      "sigId": "SIG-20261210-1500-3"
+    },
+    {
+      "lead": "具身价值从「大脑」转向「触觉与本体」",
+      "text": "Kairos 3.2 用 256 维统一动作空间 + 20 万小时 Ego 视频绕过数据荒，灵巧手出货 2025 年 1.92 万只、2026 年预计 7.02 万只，盯大脑 API 报价与触觉数据集估值。",
+      "sigId": "SIG-20261207-1500-1"
+    },
+    {
+      "lead": "逻辑缺陷审查成为软件供应链新环节",
+      "text": "NemesIIS 把这条线推到微软更新头号高危位（9.8 分、跨 2012–2025），Codex 已能拆二进制判定不同产品触发路径差异。",
+      "sigId": "SIG-20261204-2100-3"
+    },
+    {
+      "lead": "存储涨价见顶后算力成本是否反转",
+      "text": "企业转向本地 Mac 算力池规避云端账单，属需求侧绕开而非价格侧回落，check 顺延至 2026-12-23。",
+      "sigId": "SIG-20261209-0900-3"
+    }
+  ],
+  "sourceStatus": [
+    "- reddit：DOWN（全部 sub 抓取失败，arctic-shift 通道不可用）",
+    "- geekpark：OK 但 25s 超时、解析 0 条（curl exit 28）",
+    "- openai：HTTP 403（连续拦截，本期由 36氪/爱范儿转述与官方报告外查补位）",
+    "- arxiv：HTTP 403；hn：HTTP 502（Algolia 备用通道亦无窗口内条目）",
+    "- minimax：OK 但耗时 55.9s（10 张卡片，窗口内 0 条）"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-10-1500.json",
+    "evidence_file": "reports/raw/2026-12-10-1500.evidence.json",
+    "snapshot_dir": "archives/2026-12-10-1500/",
+    "raw_candidates": 68,
+    "matched": 11
+  }
+}
