@@ -1,6 +1,32 @@
 {
-  "count": 213,
+  "count": 214,
   "reports": [
+    {
+      "id": "2026-12-10-0900",
+      "date": "2026-12-10",
+      "time": "09:00",
+      "title": "AI 情报 · 12-10 09:00 场",
+      "itemCount": 14,
+      "coverage": "2026-12-09 21:05 → 2026-12-10 09:05（Asia/Shanghai）",
+      "note": "12-09 21:00 场已报条目不再收录",
+      "overview": [
+        "谷歌云 GA 企业级 Gemini Agent，同一控制台接入 Claude 与下周上线的 OpenAI 模型。",
+        "Anthropic 上线 Claude Explore 应用商店测试版，Artifacts 可一键复制、魔改、装成桌面应用。",
+        "新智元抓到 OpenAI 马自达研究里的「神秘内部模型」：仿真得分 0.26→0.52，约旗舰 1.8 倍。",
+        "共和党参议员霍利提《AI 数据中心暂停法案》，停建一年并附五项社区条件。",
+        "Ramp 与 Citadel 数据：token 用量涨 89%、支出持平，「杰文斯悖论」开始失速。"
+      ],
+      "sectionCounts": {
+        "product": 5,
+        "tech": 2,
+        "policy": 2,
+        "industry": 5
+      },
+      "rawStats": {
+        "candidates": 126,
+        "selected": 14
+      }
+    },
     {
       "id": "2026-12-09-2100",
       "date": "2026-12-09",
