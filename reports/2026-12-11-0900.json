@@ -3,7 +3,7 @@
   "date": "2026-12-11",
   "time": "09:00",
   "title": "AI 情报 · 12-11 09:00 场",
-  "generatedAt": "2026-12-11T01:34:23.372Z",
+  "generatedAt": "2026-12-11T01:41:13.740Z",
   "coverage": "2026-12-10 21:00 → 2026-12-11 09:05（Asia/Shanghai）",
   "notes": [
     "12-10 21:00 场已报条目（DeepSeek 2500 亿 IPO、RunningHub 2.0、Phycoder、MotionMamba 2.0、Reflex 2、Claude Model 4 秘密语言、ECB 银行审查、博通定制芯片、Alan Dye 的 Intent OS）不再收录"
@@ -32,7 +32,7 @@
           "urls": [
             "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
           ],
-          "summary": "亚马逊设备业务负责人 Panay 表示，公司 2027 年起将推出「一批」移动设备，把 Alexa 智能体放进可随身携带的形态，并称客户「想要」这样的产品。此前 Alexa 的主要形态一直固定在音箱与屏幕。📌 跟踪要点：具体形态（耳机、胸针还是自有手机线）；是否绑 Prime 订阅。",
+          "summary": "亚马逊设备业务负责人 Panay 表示，公司 2027 年起推出「一批」移动设备，把 Alexa 智能体放进可随身携带的形态，并称客户「想要」。此前 Alexa 主要形态固定在音箱与屏幕。📌 跟踪要点：具体形态（耳机、胸针还是自有手机线）；是否绑 Prime 订阅。",
           "angles": [
             {
               "kind": "invest",
@@ -147,7 +147,7 @@
               "kind": "startup",
               "icon": "🛠️",
               "label": "产品/创业",
-              "text": "**这是从「研究者主导」转向「消费品牌主导」的组织信号**。Uber 系营销人的打法是大规模双边投放与区域化运营，与 OpenAI 眼下的两件事吻合：把免费用户转成订阅，以及为上市讲一个大众听得懂的故事。"
+              "text": "**这是从研究者主导转向消费品牌主导的组织信号**。Uber 系营销人的打法是大规模双边投放与区域化运营，与 OpenAI 眼下的两件事吻合：把免费用户转成订阅，以及为上市讲一个大众听得懂的故事。"
             }
           ],
           "source_tier": "B",
@@ -445,7 +445,7 @@
           "urls": [
             "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development"
           ],
-          "summary": "Jeff Klingner 在谷歌任职 14 年，12-10 公开辞职，理由写得很直接：公司违背了「不为自主武器开发 AI」的承诺，且他对「谷歌及其他前沿实验室鲁莽的研发速度」感到警觉。他的原话是「当 AI 被用来改进 AI，事情推进得比我们能处理的更快」，并列出对工程化大流行病与经济冲击的担忧。",
+          "summary": "Jeff Klingner 在谷歌任职 14 年，12-10 公开辞职，理由写得很直接：公司违背了「不为自主武器开发 AI」的承诺，且他对「谷歌及其他前沿实验室鲁莽的研发速度」感到警觉。他的原话是「当 AI 被用来改进 AI，事情推进得比我们能处理的更快」，并列出对工程化大流行病与经济冲击的担忧。具名辞职比匿名信更难被忽略，它给监管者提供了可引用的证词。",
           "angles": [],
           "source_tier": "B",
           "type_tags": [
@@ -614,10 +614,10 @@
     }
   ],
   "sourceStatus": [
-    "- Reddit：DOWN（全部 sub 抓取失败，已连续多期，暂以 HN/GitHub Trending 代偿社区信号）",
-    "- OpenAI 官方 RSS：HTTP 403，本窗口 0 条（改用 The Verge/TechCrunch 侧报道核对官方动作）",
-    "- 极客公园：curl exit 28 超时（25s），本窗口 0 条",
-    "- Hacker News：curl exit 28 超时（25s），本窗口 0 条",
+    "- Reddit：DOWN（全部 sub 抓取失败，已连续多期，以 HN/GitHub Trending 代偿）",
+    "- OpenAI 官方 RSS：HTTP 403，本窗口 0 条（改用 The Verge/TechCrunch 核对）",
+    "- 极客公园：curl exit 28 超时，本窗口 0 条",
+    "- Hacker News：curl exit 28 超时，本窗口 0 条",
     "- DeepSeek 官方 news：最新仍为 news261113，本窗口无新稿",
     "- 36氪：全站自 2026-12-07 起 WAF 拦截（返回 25KB 空壳），本期 3 条 36氪 稿件均按标题级+外查收录"
   ],
