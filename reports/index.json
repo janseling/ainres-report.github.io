@@ -1,6 +1,32 @@
 {
-  "count": 216,
+  "count": 217,
   "reports": [
+    {
+      "id": "2026-12-11-0900",
+      "date": "2026-12-11",
+      "time": "09:00",
+      "title": "AI 情报 · 12-11 09:00 场",
+      "itemCount": 11,
+      "coverage": "2026-12-10 21:00 → 2026-12-11 09:05（Asia/Shanghai）",
+      "note": "12-10 21:00 场已报条目（DeepSeek 2500 亿 IPO、RunningHub 2.0、Phycoder、MotionMamba 2.0、Reflex 2、Claude Model 4 秘密语言、ECB 银行审查、博通定制芯片、Alan Dye 的 Intent OS）不再收录",
+      "overview": [
+        "Anthropic 把「自动化 AI 研发」风险从 low 上调为 uncertain，首次在官方文件里点名内部模型 Model 7。",
+        "同日 Anthropic 论文：多数情景 2028 年底 AECI 破 300，AI 已把自身能力进步速度翻倍。",
+        "谷歌量子团队论文：13 台量子机 21 秒可恢复 secp256k1 私钥，比特币在途交易截胡率升至 96.6%。",
+        "OpenRouter 年报：开放权重占 token 78%，但闭源仍拿走 71% 支出。",
+        "德州电网审计后推迟 18 个 AI 数据中心项目，344 个获放行。"
+      ],
+      "sectionCounts": {
+        "product": 3,
+        "tech": 4,
+        "policy": 2,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": 107,
+        "selected": 11
+      }
+    },
     {
       "id": "2026-12-10-2100",
       "date": "2026-12-10",

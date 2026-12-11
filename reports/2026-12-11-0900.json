@@ -1,0 +1,631 @@
+{
+  "id": "2026-12-11-0900",
+  "date": "2026-12-11",
+  "time": "09:00",
+  "title": "AI 情报 · 12-11 09:00 场",
+  "generatedAt": "2026-12-11T01:34:23.372Z",
+  "coverage": "2026-12-10 21:00 → 2026-12-11 09:05（Asia/Shanghai）",
+  "notes": [
+    "12-10 21:00 场已报条目（DeepSeek 2500 亿 IPO、RunningHub 2.0、Phycoder、MotionMamba 2.0、Reflex 2、Claude Model 4 秘密语言、ECB 银行审查、博通定制芯片、Alan Dye 的 Intent OS）不再收录"
+  ],
+  "itemCount": 11,
+  "rawStats": {
+    "candidates": 107,
+    "selected": 11
+  },
+  "overview": [
+    "Anthropic 把「自动化 AI 研发」风险从 low 上调为 uncertain，首次在官方文件里点名内部模型 Model 7。",
+    "同日 Anthropic 论文：多数情景 2028 年底 AECI 破 300，AI 已把自身能力进步速度翻倍。",
+    "谷歌量子团队论文：13 台量子机 21 秒可恢复 secp256k1 私钥，比特币在途交易截胡率升至 96.6%。",
+    "OpenRouter 年报：开放权重占 token 78%，但闭源仍拿走 71% 支出。",
+    "德州电网审计后推迟 18 个 AI 数据中心项目，344 个获放行。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资（3 条）",
+      "items": [
+        {
+          "title": "亚马逊确认 2027 年起推出「一批」便携 AI 硬件，设备主管称用户「想要」",
+          "meta": "Ars Technica·2026-12-11 03:48",
+          "urls": [
+            "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+          ],
+          "summary": "亚马逊设备业务负责人 Panay 表示，公司 2027 年起将推出「一批」移动设备，把 Alexa 智能体放进可随身携带的形态，并称客户「想要」这样的产品。此前 Alexa 的主要形态一直固定在音箱与屏幕。📌 跟踪要点：具体形态（耳机、胸针还是自有手机线）；是否绑 Prime 订阅。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**硬件重新变成入口的争夺战场**。Alexa 在音箱之后缺少随身触点，而「随时在线的语音入口」是当下 AI 硬件的共识方向；2027 这个时间点给了它重排座次的机会。同期 Meta 300 美元的 Muse 配件已开卖，这一赛道的价位带正被压到中端。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 Ars+Bloomberg",
+          "publish_time": "2026-12-11 03:48",
+          "verify_note": "外部检索（Bloomberg 2026-12-10 11:00 GMT「Amazon Plans 'Slew' of Mobile Devices for Alexa Agent Starting in 2027」；Straits Times 12-10 12:56 GMT 同题; https://www.straitstimes.com/world/united-states/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027）",
+          "entities": [
+            {
+              "name": "Amazon",
+              "type": "企业"
+            },
+            {
+              "name": "Alexa",
+              "type": "产品"
+            },
+            {
+              "name": "Panay",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+            "raw_ref": "reports/raw/2026-12-11-0900.json#candidates[42]",
+            "source_id": "ars",
+            "source_name": "Ars Technica"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-11-0900/01_arstechnica.com_2f2294c7.html",
+            "sha256": "1999574292a5ba2a8f53dd66d2fa0a3c71bb049edb5cf66b470a1e6f3563c014",
+            "fetched_at": "2026-12-11T01:38:16.463Z"
+          }
+        },
+        {
+          "title": "Meta 把 Muse 接进 Adobe、HubSpot 等七家企业后台",
+          "meta": "TechCrunch·2026-12-11 00:00",
+          "urls": [
+            "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms"
+          ],
+          "summary": "Muse 新增 Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero、Zendesk 七家集成，此前已接 Shopify、Slack 等；Meta 同时表示将在符合条件的 Meta One 专业订阅中测试 Muse。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "**智能体的护城河不在模型，而在「已有账号体系里的写权限」**。能读 CRM、改发票、开工单，才算从「会聊天」变成「会干活」；这也是 Meta 要一家家谈 SaaS 接口而不是自己造一套的原因。对小团队而言，把 agent 接进存量系统的适配层仍是可做的生意。"
+            },
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "Meta 用低价 SMB 工具包抄 SaaS 的按席位计费，Adobe、HubSpot 们接与不接都是两难——接了替 Meta 做渠道，不接则丢场景。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布",
+            "商业合作"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 TechCrunch+Digital Today",
+          "publish_time": "2026-12-11 00:00",
+          "verify_note": "外部检索（Digital Today 2026-12-10 11:30 GMT「Meta adds seven more work app integrations to Muse」; https://www.digitaltoday.co.kr/en/view/137853/meta-adds-seven-more-work-app-integrations-to-muse-boosting-push-for-small-businesses）",
+          "entities": [
+            {
+              "name": "Meta",
+              "type": "企业"
+            },
+            {
+              "name": "Muse",
+              "type": "产品"
+            },
+            {
+              "name": "Adobe",
+              "type": "企业"
+            },
+            {
+              "name": "HubSpot",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
+            "raw_ref": "reports/raw/2026-12-11-0900.json#candidates[55]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-11-0900/02_techcrunch.com_3ddf36b4.html",
+            "sha256": "e4f6171c1779bafcd78e5c2d891fef1c9f2fa6426823ad8ed0f573a2c4c027c5",
+            "fetched_at": "2026-12-11T01:38:18.432Z"
+          }
+        },
+        {
+          "title": "OpenAI 挖来 Uber 全球首席营销官 Georgie Jeffreys 任 CMO",
+          "meta": "Bloomberg·2026-12-11 07:18",
+          "urls": [
+            "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/"
+          ],
+          "summary": "📌 跟踪要点：是否伴随新一轮品牌投放与消费级定价调整。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "**这是从「研究者主导」转向「消费品牌主导」的组织信号**。Uber 系营销人的打法是大规模双边投放与区域化运营，与 OpenAI 眼下的两件事吻合：把免费用户转成订阅，以及为上市讲一个大众听得懂的故事。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "人事变动"
+          ],
+          "confidence": "高",
+          "confidence_note": "Bloomberg+The Information+ADWEEK 三源",
+          "publish_time": "2026-12-11 07:18",
+          "verify_note": "外部检索（Bloomberg 2026-12-10 23:18 GMT「OpenAI Hires Uber's Georgie Jeffreys as Its Marketing Chief」；The Information 同日 22:33 GMT 同题; https://www.moneycontrol.com/news/business/openai-hires-uber-s-georgie-jeffreys-as-its-marketing-chief-14101261.html）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "Uber",
+              "type": "企业"
+            },
+            {
+              "name": "Georgie Jeffreys",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
+            "raw_ref": null,
+            "source_id": null,
+            "source_name": "Bloomberg"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-11-0900/03_www.adweek.com_6ed1f1a5.html",
+            "sha256": "d9c6ed755443c4288fe16540e931b90b453435841871dfd64ff4cae1b9e42fb1",
+            "fetched_at": "2026-12-11T01:38:21.836Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展（4 条）",
+      "items": [
+        {
+          "title": "Anthropic 把「自动化 AI 研发」风险从 low 上调为 uncertain，首次点名内部模型 Model 7",
+          "meta": "Anthropic·2026-12-10",
+          "urls": [
+            "https://www.anthropic.com/news/risk-report-updates"
+          ],
+          "summary": "8 月风险报告里，错位风险被评为「极低」（当时按预防性口径记 low）；本次更新为「low 但已上升」，理由是当前最强模型 Model 7 的能力显著高于 8 月覆盖的模型，判断本身的置信度下降。自动化 AI 研发（用 AI 训练其后继者）则从 low 改为 **uncertain**——官方措辞是「不能再自信地说风险是低的」，但称 medium 或 high 又属夸大。核心理由是安全：没有任何前沿实验室的防护强到能挡住资源充足的高级威胁者窃取权重。官方同时明确「尚未完全自动化 AI R&D」，但已出现模型自主完成端到端改进、可直接投入生产的案例。📌 跟踪要点：其他实验室是否在四周内跟进同类披露；这条是否被写进 IPO 招股书的风险因素。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "**这是把「自我改进」从论文话题搬进公司风险披露**。uncertain 在合规语言里比 high 更难处理——它意味着无法量化、无法定价，也无法用一句「已缓解」结案。对采购方而言，模型供应商的风险等级开始成为选型参数。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "安全"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": "2026-12-10",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            },
+            {
+              "name": "Model 7",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.anthropic.com/news/risk-report-updates",
+            "raw_ref": "reports/raw/2026-12-11-0900.json#candidates[73]",
+            "source_id": "anthropic",
+            "source_name": "Anthropic"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-11-0900/04_www.anthropic.com_88ab0d83.html",
+            "sha256": "58930fe6263b95e42e1d9fa958be90df25aa18bb6fd3ce071571f30a890af56e",
+            "fetched_at": "2026-12-11T01:38:24.067Z"
+          }
+        },
+        {
+          "title": "Anthropic 六位经济学家：多数情景下 2028 年底 AECI 破 300，AI 已把自身进步速度翻倍",
+          "meta": "Anthropic·2026-12-10",
+          "urls": [
+            "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+          ],
+          "summary": "作者含 Charles I. Jones 等六位经济学家，用 AECI（Anthropic 版 Epoch 能力指数）建了四通道模型：研究投入的边际递减、点子变难、自动化比例、最弱一环。多数情景下 AECI 在 2028 年 12 月底前突破 300，比当前前沿高 110 分以上，是过去两年速度的两倍；官方口径称「AI 可能已在把 Anthropic 整体能力进步速度翻倍」。📌 跟踪要点：AECI 300 是否在 2028 年前被实际观测到；「研究品味」是否有可测量的替代指标。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "**四通道里唯一能加速的变量是「自动化比例」，而它被「研究品味」这个最弱环卡住**——这恰好解释了当下的怪现象：模型能写代码、能跑实验，却选不对方向。加速的上限不在算力，在那个还没被工程化的判断力。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": "2026-12-10",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Epoch AI",
+              "type": "机构"
+            },
+            {
+              "name": "Charles I. Jones",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+            "raw_ref": "reports/raw/2026-12-11-0900.json#candidates[87]",
+            "source_id": "anthropic",
+            "source_name": "Anthropic"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-11-0900/05_www.anthropic.com_239eb0f2.html",
+            "sha256": "bbc5a85a79c4b34e7ed4cc008b758ef6e30a6016a78a86ee7b3cdce47c27d8b4",
+            "fetched_at": "2026-12-11T01:38:24.731Z"
+          }
+        },
+        {
+          "title": "谷歌发布 Gemini Transcribe 1 与 Live 1：8 小时长音频、电话噪声、1000 个自定义词",
+          "meta": "Google DeepMind·2026-12-11 01:06",
+          "urls": [
+            "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio"
+          ],
+          "summary": "两个模型分工明确：Transcribe Live 1 面向实时流式（语音助手、会议），Transcribe 1 面向长音频批处理，官方称可处理长达 8 小时的录音。共同能力是数十种语言的高准确率、电话背景噪声下的鲁棒性，以及最多 1,000 个自定义术语注入；即日起通过 API 与 Google 自家产品可用。📌 跟踪要点：按分钟计价与竞品（Whisper 系、专用 ASR 厂商）的价格差；自定义词是否支持热更新。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "**转录是智能体的「耳朵」，而 1,000 个自定义词就是行业壁垒的位置**。通用转录早已不稀缺，稀缺的是把「某家公司的产品名、型号、内部黑话」听对——这正是会议记录、客服质检、医疗口述的付费理由。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": "2026-12-11 01:06",
+          "entities": [
+            {
+              "name": "Google DeepMind",
+              "type": "企业"
+            },
+            {
+              "name": "Gemini",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+            "raw_ref": "reports/raw/2026-12-11-0900.json#candidates[50]",
+            "source_id": "deepmind",
+            "source_name": "Google DeepMind"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-11-0900/06_deepmind.google_a66c1182.html",
+            "sha256": "35c4e6f97a0c73ba086be7f19ea71c72692a0eb610d592d7d65d2341c8249bdd",
+            "fetched_at": "2026-12-11T01:38:27.407Z"
+          }
+        },
+        {
+          "title": "谷歌量子团队论文：13 台量子机 21 秒可恢复 secp256k1 私钥，比特币在途交易截胡率升至 96.6%",
+          "meta": "新智元·2026-12-11 00:25",
+          "urls": [
+            "https://m.sohu.com/a/1113114942_473283"
+          ],
+          "summary": "谷歌量子 AI 团队与瑞典皇家理工学院合作，把 Shor 算法并行化后，仅需少量计算机互联即可把 secp256k1 私钥恢复时间压到约 21 秒——13 台量子网络互联机，或 37 台经典网络互联机即可跑通。由此，依赖「出块时间差」保护在途交易的链上资产暴露面剧变：BTC/BCH 截胡成功率从 61.4% 升至 96.6%，LTC 从 14.2% 升至 87.0%，ZEC 从 2.0% 升至 75.7%，DOGE 从 0.8% 升至 70.6%。📌 跟踪要点：主流链的抗量子签名提案是否进入正式升级；机构托管方是否发布迁移时间表。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**这条给「量子风险」定了价，而且是按秒计价**。此前行业共识是量子威胁还在十年后，靠出块时间差就够用；21 秒把这条假设作废。对托管商、交易所与跨链桥，PQC 迁移从合规成本变成生存成本，抗量子签名改造会先在最有钱的机构侧落地。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展",
+            "安全"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 新智元+Decrypt+Crypto Briefing",
+          "publish_time": "2026-12-11 00:25",
+          "event_time": "2026-12-08",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（Decrypt 2026-12-09 08:16 GMT「Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds」；Crypto Briefing 12-09 02:48 GMT 同题; https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds）",
+          "entities": [
+            {
+              "name": "Google",
+              "type": "企业"
+            },
+            {
+              "name": "Google Quantum AI",
+              "type": "机构"
+            },
+            {
+              "name": "KTH Royal Institute of Technology",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1113114942_473283",
+            "raw_ref": "reports/raw/2026-12-11-0900.json#candidates[54]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-11-0900/07_m.sohu.com_3c977401.html",
+            "sha256": "8774221579ff2a759bc6890163fbb6a0b0794f1b2ea87a745d564ff5a25acdfa",
+            "fetched_at": "2026-12-11T01:38:27.598Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "icon": "🏛️",
+      "title": "政策监管（2 条）",
+      "items": [
+        {
+          "title": "德州电网审计后推迟 18 个 AI 数据中心项目，344 个获放行",
+          "meta": "36氪·2026-12-11 08:32",
+          "urls": [
+            "https://36kr.com/p/4107094916335360"
+          ],
+          "summary": "在德州州长 Abbott 要求下，电网运营商 ERCOT 对 AI 数据中心接入做了全面审计：344 个项目获准继续，18 个被推迟或取消。同周 Rowan 主动暂停了一个 300MW 的德州数据中心项目。⚠️ 36氪正文自 12-07 起被 WAF 拦截，本条按标题级与双源外查收录。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**电力从「拿到就能建」变成「审计后才算数」**。对开发商，选址的隐性成本整体上移——并网排队、审计不确定性、抵押规则都成了报价的一部分；对发电与储能侧，反而是议价能力增强。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "36氪标题级+Bloomberg/Crypto Briefing 双源佐证",
+          "publish_time": "2026-12-11 08:32",
+          "verify_note": "外部检索（Bloomberg 2026-12-10 16:14 GMT「Texas Grid Delays 18 AI Projects, Fueling Data Center Worry」；Crypto Briefing 12-09 16:40 GMT「ERCOT audit clears 344 Texas data center projects and disqualifies 18」; https://cryptobriefing.com/ercot-audit-344-texas-data-centers-18-fail/）",
+          "entities": [
+            {
+              "name": "ERCOT",
+              "type": "机构"
+            },
+            {
+              "name": "Texas",
+              "type": "机构"
+            },
+            {
+              "name": "Bloomberg",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4107094916335360",
+            "raw_ref": "reports/raw/2026-12-11-0900.json#candidates[18]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-11-0900/08_36kr.com_4c27a14d.html",
+            "sha256": "73121a024bf39dbf2f44931ca6c7371842e46a106110e1d522327d56f4d1894c",
+            "fetched_at": "2026-12-11T01:38:27.854Z"
+          }
+        },
+        {
+          "title": "在谷歌 14 年的工程师因「自主武器承诺被打破」与研发速度公开辞职",
+          "meta": "TechCrunch·2026-12-11 05:14",
+          "urls": [
+            "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development"
+          ],
+          "summary": "Jeff Klingner 在谷歌任职 14 年，12-10 公开辞职，理由写得很直接：公司违背了「不为自主武器开发 AI」的承诺，且他对「谷歌及其他前沿实验室鲁莽的研发速度」感到警觉。他的原话是「当 AI 被用来改进 AI，事情推进得比我们能处理的更快」，并列出对工程化大流行病与经济冲击的担忧。",
+          "angles": [],
+          "source_tier": "B",
+          "type_tags": [
+            "安全",
+            "人事变动"
+          ],
+          "confidence": "高",
+          "confidence_note": "TechCrunch+Business Insider+Crypto Briefing 三源",
+          "publish_time": "2026-12-11 05:14",
+          "verify_note": "外部检索（Business Insider 2026-12-10 10:22 GMT「14-year Google veteran says he resigned 'in solidarity with Jacob Coxon'」；Crypto Briefing 12-10 13:35 GMT 同题; https://www.businessinsider.com/google-resignation-jeff-klingner-ai-rsi-2026-12)",
+          "entities": [
+            {
+              "name": "Google",
+              "type": "企业"
+            },
+            {
+              "name": "Jeff Klingner",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
+            "raw_ref": "reports/raw/2026-12-11-0900.json#candidates[40]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-11-0900/09_techcrunch.com_46bdec82.html",
+            "sha256": "1b5521eb1e609f822e3df90186241c60939629f9a317fc001ba1ed6d236bcef9",
+            "fetched_at": "2026-12-11T01:38:30.041Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法（2 条）",
+      "items": [
+        {
+          "title": "OpenRouter 年度报告：开放权重占 token 78%，中国七家厂商贡献其中 87%",
+          "meta": "机器之心Pro·2026-12-10 21:14",
+          "urls": [
+            "https://m.sohu.com/a/1113077139_129720"
+          ],
+          "summary": "一年前，OpenRouter 上约 80% 的 token 来自闭源模型；到 2026-11-23 当周，开放权重模型占比达到 78%。最近八周里，DeepSeek、Z.ai、小米、Moonshot、MiniMax、Qwen、腾讯七家中国厂商合计贡献约 87% 的开放权重 token，其中 DeepSeek 一家占 55%、Z.ai 占 17.6%。但收入端没有同步逆转：闭源模型仍拿走约 71% 的支出，一年前这个比例约为 90%。📌 跟踪要点：这个裂口是收窄（中国厂商在海外拿到企业级付费）还是继续扩大。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**token 份额与支出份额的裂口就是生意**。日常负载流向便宜的开源，高价值任务仍留在闭源；这中间的「路由 + 评测 + 成本治理」因此从内部工具变成独立品类——真正的付费点是把「哪类任务该走哪个模型」变成可审计的策略。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 The Register+Crypto Briefing",
+          "publish_time": "2026-12-10 21:14",
+          "verify_note": "外部检索（The Register 2026-12-09 18:23 GMT「Open-weight models are now dominating OpenRouter」；Crypto Briefing 12-09 19:33 GMT「grabbed 78% of its token traffic in 2026」; https://cryptobriefing.com/openrouter-open-weight-models-token-share-2026/）",
+          "entities": [
+            {
+              "name": "OpenRouter",
+              "type": "企业"
+            },
+            {
+              "name": "DeepSeek",
+              "type": "企业"
+            },
+            {
+              "name": "Z.ai",
+              "type": "企业"
+            },
+            {
+              "name": "Moonshot AI",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1113077139_129720",
+            "raw_ref": "reports/raw/2026-12-11-0900.json#candidates[68]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-11-0900/10_m.sohu.com_bc592888.html",
+            "sha256": "0b2fd161681d540232a7682d39578fec88b0aff8f5d0782a9bbc239d9fef5b4c",
+            "fetched_at": "2026-12-11T01:38:30.249Z"
+          }
+        },
+        {
+          "title": "黄仁勋在国会提出「保留所有权」的合规交付模式，并限制 Vera Rubin 取用",
+          "meta": "The Verge·2026-12-11 05:28",
+          "urls": [
+            "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+          ],
+          "summary": "在众议院情报委员会的闭门简报开场陈述里，黄仁勋称 NVIDIA 将采用「端到端合规商业模式」交付 AI 基础设施：提供完整计算机系统而非单件硬件，并在使用期内保留这些系统的所有权，要求云服务商向 NVIDIA 披露全部最终用户，同时限制新款 Vera Rubin 芯片的取用。这是他本月第三次赴国会作证。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**把「卖芯片」改成「卖受控算力」，出口管制的执行点从海关移到合同**。所有权不转移意味着 NVIDIA 对下游用途有了持续审计权，转售与二次分配的灰色空间收窄；代价是资产负债表更重、租赁式收入占比更高。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管",
+            "商业合作"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 The Verge+TechCrunch",
+          "publish_time": "2026-12-11 05:28",
+          "verify_note": "外部检索（TechCrunch 2026-12-10 21:20 UTC「Here is Jensen Huang's plan to stop Nvidia chip diversion」; https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion）",
+          "entities": [
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            },
+            {
+              "name": "Jensen Huang",
+              "type": "人物"
+            },
+            {
+              "name": "Vera Rubin",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+            "raw_ref": "reports/raw/2026-12-11-0900.json#candidates[38]",
+            "source_id": "theverge",
+            "source_name": "The Verge"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-11-0900/11_www.theverge.com_b9382a09.html",
+            "sha256": "faee9a88c6b204fdd42de0eff4759495899f77ebdb31a84cf2b2b54e06dc2453",
+            "fetched_at": "2026-12-11T01:38:30.547Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "模型自评风险成为披露标配",
+      "text": "（SIG-20261211-0900-1，check 2026-12-25）：盯 OpenAI 与 Google DeepMind 是否在四周内跟进发布同类风险等级更新；Anthropic 招股书是否把「自动化 AI R&D 风险 uncertain」写进风险因素。",
+      "sigId": "SIG-20261211-0900-1"
+    },
+    {
+      "lead": "开放权重 token 份额与支出份额的裂口",
+      "text": "（SIG-20261211-0900-2，check 2026-12-25）：盯裂口方向——中国厂商能否在海外拿到企业级付费（收窄），还是闭源继续靠高价值任务吃支出（扩大）。",
+      "sigId": "SIG-20261211-0900-2"
+    },
+    {
+      "lead": "加密资产的量子风险定价",
+      "text": "（SIG-20261211-0900-3，check 2027-01-08）：盯交易所与托管商的 PQC 迁移公告、主流链的抗量子签名提案，以及量子概念资产与 BTC 波动的相关性。",
+      "sigId": "SIG-20261211-0900-3"
+    },
+    {
+      "lead": "逻辑缺陷审查成为软件供应链新环节",
+      "text": "2026-12-11 到期核，本期窗口无 Rust 漏洞修复进度、无第二个编译器或语言被同法攻破、无 CI 平台接入「AI 证明式审查」的新披露 → 无实质进展，check 顺延至 2026-12-25。",
+      "sigId": "SIG-20261204-2100-3"
+    }
+  ],
+  "sourceStatus": [
+    "- Reddit：DOWN（全部 sub 抓取失败，已连续多期，暂以 HN/GitHub Trending 代偿社区信号）",
+    "- OpenAI 官方 RSS：HTTP 403，本窗口 0 条（改用 The Verge/TechCrunch 侧报道核对官方动作）",
+    "- 极客公园：curl exit 28 超时（25s），本窗口 0 条",
+    "- Hacker News：curl exit 28 超时（25s），本窗口 0 条",
+    "- DeepSeek 官方 news：最新仍为 news261113，本窗口无新稿",
+    "- 36氪：全站自 2026-12-07 起 WAF 拦截（返回 25KB 空壳），本期 3 条 36氪 稿件均按标题级+外查收录"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-11-0900.json",
+    "evidence_file": "reports/raw/2026-12-11-0900.evidence.json",
+    "snapshot_dir": "archives/2026-12-11-0900/",
+    "raw_candidates": 88,
+    "matched": 10
+  }
+}

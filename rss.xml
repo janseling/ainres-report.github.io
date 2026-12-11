@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:40:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:39:13 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 12-10 21:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-12-10-2100.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-10-2100.html</guid>
+      <pubDate>Thu, 10 Dec 2026 13:00:00 GMT</pubDate>
+      <description>DeepSeek 被曝 2500 亿美元估值 IPO，拟明年初交表——比 10 月估值近三倍。</description>
+    </item>
     <item>
       <title>AI 情报 · 12-10 15:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-12-10-1500.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-04-1500.html</guid>
       <pubDate>Fri, 04 Dec 2026 07:00:00 GMT</pubDate>
       <description>阿里开放 Qwen4 首个中尺寸权重 Qwen4-35B-A3B：57B MoE、原生 100 万 token 上下文、Apache 2.0。</description>
-    </item>
-    <item>
-      <title>AI 情报 · 12-04 09:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-12-04-0900.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-04-0900.html</guid>
-      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
-      <description>MiniMax 发布 3T 参数 M4，几周后开源，主打国产芯片训推与 Flash 档价格。</description>
     </item>
   </channel>
 </rss>
