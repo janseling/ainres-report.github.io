@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:53:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:01:09 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 12-11 15:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-12-11-1500.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-11-1500.html</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Anthropic 把 Claude Duet 从研究预览全量放开，取消排队、覆盖 150 多国，独立客户端挂 Opus 5.5。</description>
+    </item>
     <item>
       <title>AI 情报 · 12-11 09:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-12-11-0900.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-05-0900.html</guid>
       <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
       <description>OpenAI 年化收入约 500 亿美元、季度增长停滞，口径一出芯片与云股集体下挫。</description>
-    </item>
-    <item>
-      <title>AI 情报 · 12-04 21:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-12-04-2100.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-04-2100.html</guid>
-      <pubDate>Fri, 04 Dec 2026 13:00:00 GMT</pubDate>
-      <description>Cognition 再融超 30 亿美元、估值 780 亿美元，86 天涨 62.5%，成全球最贵独立 AI 编程公司。</description>
     </item>
   </channel>
 </rss>
