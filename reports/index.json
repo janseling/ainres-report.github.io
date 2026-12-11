@@ -1,6 +1,32 @@
 {
-  "count": 218,
+  "count": 219,
   "reports": [
+    {
+      "id": "2026-12-11-2100",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "title": "AI 情报 · 12-11 21:00 场",
+      "itemCount": 12,
+      "coverage": "2026-12-11 15:00 → 21:05（Asia/Shanghai）",
+      "note": "本日 09:00 场 11 条、15:00 场 10 条已报；Claude Duet 全量上线由 15:00 场收录，本期只收其后的 Explore 生态动作",
+      "overview": [
+        "Anthropic 自研机器人计划因招聘启事曝光：41 万美元招机器人安全研究员，押住端侧闭源权重。",
+        "Claude 上线 Explore「小程序广场」：可发现、复用、二次开发他人 Artifacts，对话入口开始具备分发属性。",
+        "北大与阿里开源 SparkStreamer：33B 音视频模型压进单张 RTX 5090，四卡 H200 提速 22 倍。",
+        "AWS CEO 称 CUDA 不再是护城河、某头部实验室 3 天完成向 AMD 迁移；同日 OpenAI/Anthropic 已回复欧盟 AI Office 问询。",
+        "orjson 爆出未修复严重漏洞，vLLM、Streamlit、DSPy 均在依赖链上。"
+      ],
+      "sectionCounts": {
+        "product": 6,
+        "tech": 3,
+        "policy": 1,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": 112,
+        "selected": 12
+      }
+    },
     {
       "id": "2026-12-11-1500",
       "date": "2026-12-11",
