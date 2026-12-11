@@ -1,6 +1,32 @@
 {
-  "count": 217,
+  "count": 218,
   "reports": [
+    {
+      "id": "2026-12-11-1500",
+      "date": "2026-12-11",
+      "time": "15:00",
+      "title": "AI 情报 · 12-11 15:00 场",
+      "itemCount": 10,
+      "coverage": "2026-12-11 09:05 → 15:05（Asia/Shanghai）",
+      "note": "09:00 场所报 11 条不再收录；DeepSeek 2500 亿美元 IPO 已由 12-10 21:00 场报道，不重复",
+      "overview": [
+        "Anthropic 把 Claude Duet 从研究预览全量放开，取消排队、覆盖 150 多国，独立客户端挂 Opus 5.5。",
+        "华为系 openJiuwen 推多模型自适应编排 MoA，用 Opus 5.5 的 15% 成本拿到 96% 成功率。",
+        "北京团队首次实现全连接量子网络突破无中继容量界限，三用户可两两同时生成密钥。",
+        "Meta FAIR 大脑感知解码器：30 秒全皮层 fMRI 还原电影画面、声音与台词。",
+        "美国两党推 TRACE Act：Hugging Face、GitHub 下载特定开源模型须实名登记。"
+      ],
+      "sectionCounts": {
+        "product": 2,
+        "tech": 3,
+        "policy": 1,
+        "industry": 4
+      },
+      "rawStats": {
+        "candidates": 181,
+        "selected": 10
+      }
+    },
     {
       "id": "2026-12-11-0900",
       "date": "2026-12-11",
