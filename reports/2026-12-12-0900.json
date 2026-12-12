@@ -1,0 +1,360 @@
+{
+  "id": "2026-12-12-0900",
+  "date": "2026-12-12",
+  "time": "09:00",
+  "title": "AI 情报 · 12-12 09:00 场",
+  "generatedAt": "2026-12-12T02:23:19.202Z",
+  "coverage": "2026-12-11 13:00 → 2026-12-12 01:05（Asia/Shanghai，窗口口径）",
+  "notes": [],
+  "itemCount": 6,
+  "rawStats": {
+    "candidates": 105,
+    "selected": 6
+  },
+  "overview": [
+    "OpenAI GPT-6.3 Astra 深夜发布：原生音视频感知 + 宣称可自主工作最长 24h，成本仅 Fable 5.2 的约 1/10，多源佐证。",
+    "Google DeepMind 推 AlphaFold Kinome，把酵母激酶网络做成 1.54 亿次预测，生物学界把细胞当「AI 考场」。",
+    "商汤 SenseNova Realita 落地「日日视频」数字人，宣称 1 分钟直播成本低于离线生成 1 秒。",
+    "大晓机器人开源并登顶五榜的 Kairos 3.2，是首个「物理智能体原生」世界动作基础模型。",
+    "Google SynthID Detector 开始读 C2PA 内容凭证，AI 内容溯源从自家水印走向跨平台标准。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "OpenAI 深夜发布 GPT-6.3 Astra，主打原生音视频感知与低成本",
+          "meta": "The Verge 等·2026-12-12 03:00",
+          "urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          ],
+          "summary": "OpenAI 12-11 美股盘后推送 GPT-6.3 Astra 作为新旗舰，官方称其首次原生理解音频与视频——不再靠工具把动态拆成静帧与文本，而是端到端直接感知；社区与媒体实测其能看足球视频后复述动作、拿《洛克人》盒装美术生成 3D 动画，任务复杂度高时宣称可自主工作最长 24h。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "商业：OpenAI 称 Plus 用户额度翻三倍、成本约为对标 Fable 5.2 的 1/10，用「审美 + 额度」双拉抬付费意愿；CNBC/9to5Mac/Interesting Engineering 多源同步报道。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "成本锚被压到 1/10 是本期最硬的信号——旗舰模型从「拼智商」转「拼单位任务成本 + 可用性」，做 Agent 编排的团队可把单次任务预算重估。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 Verge+Tech Buzz/9to5Mac/IE",
+          "publish_time": "2026-12-12 03:00",
+          "event_time": "2026-12-12 03:00",
+          "event_time_inferred": true,
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "GPT-6.3 Astra",
+              "type": "产品"
+            }
+          ],
+          "verify_note": "外部检索（CNBC 2026-12-11 19:00 GMT「announces GPT-6.3 Astra」https://www.cnbc.com；9to5Mac 2026-12-11 19:07；Interesting Engineering 2026-12-11 21:07「can hear and see，work alone up to 24h」https://interestingengineering.com；https://theverge.com/ai-artificial-intelligence/1054987）",
+          "provenance": {
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+            "raw_ref": "reports/raw/2026-12-12-0900.json#candidates[68]",
+            "source_id": "theverge",
+            "source_name": "The Verge"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-0900/01_www.theverge.com_0377ef84.html",
+            "sha256": "77305e0df861946ead44333557b01acf5a3849e4cdfe7bdf6ef0695cbb6b9633",
+            "fetched_at": "2026-12-12T01:06:24.922Z"
+          }
+        },
+        {
+          "title": "商汤 SenseNova Realita 落地「日日视频」数字人，1 分钟直播成本低于离线 1 秒",
+          "meta": "机器之心Pro(搜狐同步)·2026-12-11 22:25",
+          "urls": [
+            "https://m.sohu.com/a/1113614393_129720"
+          ],
+          "summary": "商汤发布 SenseNova Realita，主打可播放过程中随时用自然语言干预的数字人，对标只能被动跟随语音驱动的传统口型方案；量子位稿称国产 AI 视频模型实现 24 小时直播，1 分钟成本低于离线生成 1 秒。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "数字人从「一次性生成」转向「可实时交互 + 长时间直播」，切入电商直播/客服场景；成本口径若坐实，是把数字人从 demo 推向商用的临界点，切入机会在批量直播间与低成本客服 Agent。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·搜狐同步",
+          "publish_time": "2026-12-11 22:25",
+          "entities": [
+            {
+              "name": "商汤科技",
+              "type": "企业"
+            },
+            {
+              "name": "SenseNova Realita",
+              "type": "产品"
+            }
+          ],
+          "verify_note": "未见独立来源(外查 12-12)",
+          "provenance": {
+            "url": "https://m.sohu.com/a/1113614393_129720",
+            "raw_ref": "reports/raw/2026-12-12-0900.json#candidates[91]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-0900/02_m.sohu.com_e2465987.html",
+            "sha256": "e0c17b24e49c5c238a1a5fa84baeff1e569f1e96fbd7d993ecf57d719b86d773",
+            "fetched_at": "2026-12-12T01:06:25.214Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "Google DeepMind 发布 AlphaFold Kinome，把酵母激酶网络做成 AI 考场",
+          "meta": "量子位·2026-12-11 22:12",
+          "urls": [
+            "https://www.qbitai.com/2026/12/516661.html"
+          ],
+          "summary": "DeepMind 推新版 AlphaFold 模型，以诺奖得主 Demis Hassabis 团队研究了 50 年的酵母激酶网络为靶场，对输入位点排出候选激酶（kinase）谁最可能在此「盖章」，把 Kinome 预测做成模型评测；新智元/量子位均称中国侧 AlphaFold 各玩各的、与 DeepMind 路线分叉。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "商业：蛋白质结构预测从「预测静态结构」走向「细胞内的功能网络预测」，为药物靶点发现提供更细粒度工具；对做 AI for Science 的团队，这是从 benchmark 走向真实生物学问题的样本。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "双源转述·量子位+新智元，均非官方原文",
+          "publish_time": "2026-12-11 22:12",
+          "entities": [
+            {
+              "name": "Google DeepMind",
+              "type": "企业"
+            },
+            {
+              "name": "AlphaFold Kinome",
+              "type": "产品"
+            }
+          ],
+          "verify_note": "外部检索（量子位 2026-12-11 22:12「谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的」https://www.qbitai.com/2026/12/516661.html；新智元 2026-12-11 23:40 同题转述 https://m.sohu.com/a/1113722728_473283；⚠️ DeepMind 官方博客原文未寻得，原稿误挂的 deepmind.google 链接实为电网拥堵一文，已剔除）",
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/516661.html",
+            "raw_ref": "reports/raw/2026-12-12-0900.json#candidates[92]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-0900/03_www.qbitai.com_414b313d.html",
+            "sha256": "9ce6413b2bd1b2f8753eac2471a9c37de708796ef899b287c092d2b2a27ca767",
+            "fetched_at": "2026-12-12T02:24:22.175Z"
+          }
+        },
+        {
+          "title": "大晓机器人开源 Kairos 3.2，登顶五榜的物理智能体原生世界动作模型",
+          "meta": "机器之心Pro(搜狐同步)·2026-12-11 21:38",
+          "urls": [
+            "https://m.sohu.com/a/1113603974_129720"
+          ],
+          "summary": "大晓机器人发布并开源 Kairos 3.2，称其为首个为物理智能体原生设计的世界动作基础模型，具跨本体控制、零样本泛化、上下文学习与端云自适应协同能力，号称登顶三大领域五项权威榜单。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "「世界动作模型」若坐实，意味着把 VLA/世界模型与具体机器人本体解耦，为通用 Agent 进入物理世界提供原生接口；但开源 + 五榜需社区复现验证，短期仍是 demo 级。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·搜狐同步",
+          "publish_time": "2026-12-11 21:38",
+          "entities": [
+            {
+              "name": "大晓机器人",
+              "type": "企业"
+            },
+            {
+              "name": "Kairos 3.2",
+              "type": "产品"
+            }
+          ],
+          "verify_note": "未见独立来源(外查 12-12)",
+          "provenance": {
+            "url": "https://m.sohu.com/a/1113603974_129720",
+            "raw_ref": "reports/raw/2026-12-12-0900.json#candidates[98]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-0900/04_m.sohu.com_4776a041.html",
+            "sha256": "d5f6edcfa6d00483282b841db70daec584848feaadb5fb3d1ff024c281ad7ddc",
+            "fetched_at": "2026-12-12T01:06:26.894Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "icon": "🏛️",
+      "title": "政策监管",
+      "items": []
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "Google SynthID Detector 开始读取 C2PA 内容凭证",
+          "meta": "The Verge·2026-12-12 07:13",
+          "urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+          ],
+          "summary": "Google 的 SynthID Detector 新增对 C2PA 内容凭证（Content Credentials）的检测，可标记 AI 生成/编辑内容并展示其来源说明；SynthID 是 Google 自家水印方案，接入 C2PA 意味着从「识别自家水印」走向「读跨平台内容凭证标准」。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "商业：AI 内容溯源从单一厂商水印（SynthID）扩展到 C2PA 跨平台标准，是政策直接催生的合规采购品类落地信号；做内容审核/版权/招聘筛选的团队可把「C2PA 检测」纳入验收清单。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 Verge+Tech Buzz/Android Authority",
+          "publish_time": "2026-12-12 07:13",
+          "entities": [
+            {
+              "name": "Google",
+              "type": "企业"
+            },
+            {
+              "name": "SynthID Detector",
+              "type": "产品"
+            }
+          ],
+          "verify_note": "外部检索（The Tech Buzz「Google SynthID Detector Now Reads C2PA Credentials」https://www.thetechbuzz.com；Android Authority 2026-12-12 同题；https://theverge.com/ai-artificial-intelligence/1055315）",
+          "provenance": {
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+            "raw_ref": "reports/raw/2026-12-12-0900.json#candidates[19]",
+            "source_id": "theverge",
+            "source_name": "The Verge"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-0900/05_www.theverge.com_bf81f85f.html",
+            "sha256": "2e9640540c9ba08e329a8da6f67acdef9ea917f1fdb6e27071a4b65713ec1109",
+            "fetched_at": "2026-12-12T01:06:27.177Z"
+          }
+        },
+        {
+          "title": "Datasette 加入 GraphQL 支持，Datasette Agent 可组装查询",
+          "meta": "Simon Willison·2026-12-12 06:52",
+          "urls": [
+            "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette"
+          ],
+          "summary": "datasette-graphql 3.2a0 为 Datasette 增加 GraphQL 端点，并可选与 Datasette Agent 集成，让 Agent 获得组合与测试 GraphQL 查询的工具；这是 Simon Willison 的 Advent 系列第 11 天作品。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "把「自然语言 → 结构化查询」拆成可复用插件，是 Agent 落地数据工具的一条务实路径；对小团队做轻量数据 Agent，这类可组合单件比整包框架更贴地。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·Simon Willison 官方一手",
+          "publish_time": "2026-12-11 22:30",
+          "entities": [
+            {
+              "name": "Datasette",
+              "type": "产品"
+            }
+          ],
+          "verify_note": "未见独立来源(外查 12-12)",
+          "provenance": {
+            "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+            "raw_ref": "reports/raw/2026-12-12-0900.json#candidates[12]",
+            "source_id": "simonw",
+            "source_name": "Simon Willison"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-0900/06_simonwillison.net_3767ebdc.html",
+            "sha256": "c5b5699672f39c8213232067d6d15e33879f334a6f47129cf233a879d077b847",
+            "fetched_at": "2026-12-12T01:06:29.049Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "GPT-6.3 Astra 的「单位任务成本锚」会不会成为新定价基线",
+      "text": "（SIG-20261212-0900-1，check 2026-12-26）：OpenAI 称成本仅 Fable 5.2 的约 1/10、Plus 额度翻三倍——盯后续第三方成本复算、竞品（Anthropic/Google/国产）是否跟进把「单次任务成本」作为主卖点，及 Agent 编排工具是否据此重估任务预算。",
+      "sigId": "SIG-20261212-0900-1"
+    },
+    {
+      "lead": "DeepMind AlphaFold 从「结构预测」走向「细胞内功能网络」",
+      "text": "（SIG-20261212-0900-2，check 2026-12-26）：Kinome 预测把细胞当 AI 考场——盯中国侧 AlphaFold（新智元称各玩各的）是否跟进分叉路线，及 AI for Science 是否出现「生物网络级」新基准与融资。",
+      "sigId": "SIG-20261212-0900-2"
+    },
+    {
+      "lead": "ChatGPT Wallet 代理代付到期核",
+      "text": "本期无代理代付/Amazon 是否改口增量，无实质进展，check 顺延至 2026-12-26。",
+      "sigId": "SIG-20261114-0900-1"
+    },
+    {
+      "lead": "国产 GPU Day 0 适配竞赛到期核",
+      "text": "本期无燧原/天数/昇腾 Day 0 适配新公告，无实质进展，check 顺延至 2026-12-26。",
+      "sigId": "SIG-20261121-1500-3"
+    }
+  ],
+  "sourceStatus": [
+    "- geekpark：curl 超时（curl exit 28，25s 无响应），本轮 0 条。",
+    "- hn：网络错误（curl exit 55），本轮 0 条。",
+    "- github-trending：curl 超时（curl exit 28），本轮 0 条。",
+    "- openai：RSS HTTP 403，本轮 0 条（GPT-6.3 Astra 经 The Verge/新智元/爱范儿等 B 源覆盖）。",
+    "- arxiv：本轮 0 条。"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-12-0900.json",
+    "evidence_file": "reports/raw/2026-12-12-0900.evidence.json",
+    "snapshot_dir": "archives/2026-12-12-0900/",
+    "raw_candidates": 105,
+    "matched": 6
+  }
+}

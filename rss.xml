@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:39:35 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:24:22 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 12-12 09:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-12-12-0900.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-12-0900.html</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI GPT-6.3 Astra 深夜发布：原生音视频感知 + 宣称可自主工作最长 24h，成本仅 Fable 5.2 的约 1/10，多源佐证。</description>
+    </item>
     <item>
       <title>AI 情报 · 12-11 21:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-12-11-2100.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-05-2100.html</guid>
       <pubDate>Sat, 05 Dec 2026 13:00:00 GMT</pubDate>
       <description>OpenAI 连发 6 篇论文，宣称用两条独立路线证伪四维光滑庞加莱猜想，并给出 Lean 形式化。</description>
-    </item>
-    <item>
-      <title>AI 情报 · 12-05 15:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-12-05-1500.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-05-1500.html</guid>
-      <pubDate>Sat, 05 Dec 2026 07:00:00 GMT</pubDate>
-      <description>OpenAI 收回 96 天前的断供令，GPT-6 与旗舰 Astra 重新上架 Grok Build，条件是签更严的使用约束。</description>
     </item>
   </channel>
 </rss>

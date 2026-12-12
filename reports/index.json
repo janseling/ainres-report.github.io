@@ -1,6 +1,32 @@
 {
-  "count": 219,
+  "count": 220,
   "reports": [
+    {
+      "id": "2026-12-12-0900",
+      "date": "2026-12-12",
+      "time": "09:00",
+      "title": "AI 情报 · 12-12 09:00 场",
+      "itemCount": 6,
+      "coverage": "2026-12-11 13:00 → 2026-12-12 01:05（Asia/Shanghai，窗口口径）",
+      "note": "",
+      "overview": [
+        "OpenAI GPT-6.3 Astra 深夜发布：原生音视频感知 + 宣称可自主工作最长 24h，成本仅 Fable 5.2 的约 1/10，多源佐证。",
+        "Google DeepMind 推 AlphaFold Kinome，把酵母激酶网络做成 1.54 亿次预测，生物学界把细胞当「AI 考场」。",
+        "商汤 SenseNova Realita 落地「日日视频」数字人，宣称 1 分钟直播成本低于离线生成 1 秒。",
+        "大晓机器人开源并登顶五榜的 Kairos 3.2，是首个「物理智能体原生」世界动作基础模型。",
+        "Google SynthID Detector 开始读 C2PA 内容凭证，AI 内容溯源从自家水印走向跨平台标准。"
+      ],
+      "sectionCounts": {
+        "product": 2,
+        "tech": 2,
+        "policy": 0,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": 105,
+        "selected": 6
+      }
+    },
     {
       "id": "2026-12-11-2100",
       "date": "2026-12-11",
