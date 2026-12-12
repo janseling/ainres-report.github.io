@@ -1,6 +1,32 @@
 {
-  "count": 220,
+  "count": 221,
   "reports": [
+    {
+      "id": "2026-12-12-1500",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "title": "AI 情报 · 12-12 15:00 场",
+      "itemCount": 10,
+      "coverage": "2026-12-12 09:00 → 15:05（Asia/Shanghai，窗口口径）",
+      "note": "本日 09:00 已报 GPT-6.3 Astra / 商汤数字人 / AlphaFold Kinome / Kairos 3.2 / SynthID / Datasette，本期去重后另择",
+      "overview": [
+        "OpenAI 在中国内地首设子公司，落地上海自贸区，主营供应链管理与软件开发，不做大模型。",
+        "华为徐直军年度讲话：今年营收有望破万亿、昇腾发货量破百万，抛「底线思维 + 国产化替代」。",
+        "达瓦科技 ScenesAI 夺 SIGGRAPH Asia 2026 观众选择奖，单张 RTX 卡实时跑「可交互世界模型」。",
+        "智源 + 北大发 StreamDLM，用扩散语言做流式视频理解，8B 首字延迟降 28.9%、吞吐 1.6 倍。",
+        "月之暗面 Kimi K3.1Pro 与华为昇腾完成超节点训推适配，国产算力「Day 0」再下一城。"
+      ],
+      "sectionCounts": {
+        "product": 2,
+        "tech": 3,
+        "policy": 0,
+        "industry": 5
+      },
+      "rawStats": {
+        "candidates": 64,
+        "selected": 10
+      }
+    },
     {
       "id": "2026-12-12-0900",
       "date": "2026-12-12",

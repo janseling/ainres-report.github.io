@@ -1,0 +1,571 @@
+{
+  "id": "2026-12-12-1500",
+  "date": "2026-12-12",
+  "time": "15:00",
+  "title": "AI 情报 · 12-12 15:00 场",
+  "generatedAt": "2026-12-12T07:20:17.459Z",
+  "coverage": "2026-12-12 09:00 → 15:05（Asia/Shanghai，窗口口径）",
+  "notes": [
+    "本日 09:00 已报 GPT-6.3 Astra / 商汤数字人 / AlphaFold Kinome / Kairos 3.2 / SynthID / Datasette，本期去重后另择"
+  ],
+  "itemCount": 10,
+  "rawStats": {
+    "candidates": 64,
+    "selected": 10
+  },
+  "overview": [
+    "OpenAI 在中国内地首设子公司，落地上海自贸区，主营供应链管理与软件开发，不做大模型。",
+    "华为徐直军年度讲话：今年营收有望破万亿、昇腾发货量破百万，抛「底线思维 + 国产化替代」。",
+    "达瓦科技 ScenesAI 夺 SIGGRAPH Asia 2026 观众选择奖，单张 RTX 卡实时跑「可交互世界模型」。",
+    "智源 + 北大发 StreamDLM，用扩散语言做流式视频理解，8B 首字延迟降 28.9%、吞吐 1.6 倍。",
+    "月之暗面 Kimi K3.1Pro 与华为昇腾完成超节点训推适配，国产算力「Day 0」再下一城。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "OpenAI 在中国内地首设子公司，落地上海自贸区，专攻供应链与软件开发",
+          "meta": "机器之心Pro(搜狐同步)·2026-12-12 13:08",
+          "urls": [
+            "https://m.sohu.com/a/1113835610_129720"
+          ],
+          "summary": "OpenAI 在中国内地注册成立首家实体子公司，落地上海自贸区，经营范围指向供应链管理与软件开发，而非在华提供大模型服务；联合早报、财联社、智东西、凤凰网科技、澎湃等多源同报同一工商登记事实。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "商业：这是「合规外壳 + 供应链支点」的双重布局——把采购、硬件代工、物流节点放到离中国供应链最近处，同时回避直接销售模型的政策风险。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "对做跨境硬件/供应链 SaaS 的团队是明确信号，OpenAI 在华实体若开放供应商合作，会带来一波「AI 硬件代工 + 合规报关」的配套需求，切入点在供应链金融与合规服务。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "商业合作"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 联合早报+财联社+智东西+凤凰",
+          "publish_time": "2026-12-12 13:08",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            }
+          ],
+          "verify_note": "外部检索（联合早报 2026-12-11 19:19「OpenAI在中国大陆设立首家子公司」；财联社 2026-12-11 23:00「不做大模型，专攻供应链」https://www.cls.cn；智东西 2026-12-11 15:56「设在上海」https://www.zhidx.com）",
+          "provenance": {
+            "url": "https://m.sohu.com/a/1113835610_129720",
+            "raw_ref": "reports/raw/2026-12-12-1500.json#candidates[10]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-1500/01_m.sohu.com_d8336d01.html",
+            "sha256": "938c10097b15e7b83423bcd0e59a9d8651b63386b90cfec48f70d00930fdf463",
+            "fetched_at": "2026-12-12T07:23:25.683Z"
+          }
+        },
+        {
+          "title": "达瓦科技 ScenesAI 夺 SIGGRAPH Asia 2026 观众选择奖，单卡 RTX 实时跑可交互世界模型",
+          "meta": "机器之心Pro(搜狐同步)·2026-12-12 14:06",
+          "urls": [
+            "https://m.sohu.com/a/1113856411_129720"
+          ],
+          "summary": "来自重庆的达瓦科技在 SIGGRAPH Asia 2026 旗舰展演 Real-Time Live! 上，以实时世界模型 ScenesAI 拿下今年唯一「观众选择奖」，同台对手包括 Runway、字节跳动与 3D 生成独角兽 VAST Tripo；现场 6 分钟实机演示把摄像机画面实时转成可编辑、可持续演化的数字环境，全程无预渲染。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "「世界模型」从「生成一段视频」转向「运行一个世界」，关键差异是实时维护世界状态；单卡 RTX 可跑意味着推理成本被压到消费级硬件。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "实时世界模型对「虚拟拍摄」「互动内容」「具身仿真环境」是直接的生产力工具，创业机会在把它封装成拍摄/直播/训练数据管线，而非再训一个基座。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 凤凰科技+icloudnews+新浪财经",
+          "publish_time": "2026-12-12 14:06",
+          "event_time": "2026-12-08",
+          "event_time_inferred": false,
+          "entities": [
+            {
+              "name": "达瓦科技",
+              "type": "企业"
+            },
+            {
+              "name": "ScenesAI",
+              "type": "产品"
+            }
+          ],
+          "verify_note": "外部检索（凤凰网科技 2026-12-10 10:20「中国世界模型斩获国际大奖，同台Runway」https://tech.ifeng.com；icloudnews 2026-12-11 10:05 同题 https://www.icloudnews.net；新浪财经「重庆数字科创成果」）",
+          "provenance": {
+            "url": "https://m.sohu.com/a/1113856411_129720",
+            "raw_ref": "reports/raw/2026-12-12-1500.json#candidates[1]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-1500/02_m.sohu.com_93858d5c.html",
+            "sha256": "1b342e25b5ab6e789a1b2f6ad5f47c2d956694a0be36788f797c7ccb1745f73e",
+            "fetched_at": "2026-12-12T07:23:25.899Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "智源 + 北大发 StreamDLM，用扩散语言做流式视频理解，8B 首字延迟降 28.9%、吞吐 1.6 倍",
+          "meta": "机器之心Pro(搜狐同步)·2026-12-12 12:00",
+          "urls": [
+            "https://m.sohu.com/a/1113811830_129720"
+          ],
+          "summary": "北京智源（BAAI）与北大联合发布 StreamDLM，业内首个基于扩散语言的流式视频理解模型，跳出主流自回归逐字解码路线，把块扩散架构引入实时视频流；原生 BF16 单卡实测，8B 对比同量级最强自回归模型 AURA 首字延迟从 141.9ms 降至 100.9ms（-28.9%）、吞吐 86.4→139.1 tokens/s（1.61 倍），4B 首字延迟压进百毫秒内；主动交互基准 StreamingBench-PO 上 8B 拿 65.60%，领先此前最强 11B 竞品 16.4 个百分点。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "流式视频理解的老大难是「低延迟 + 高吞吐 + 持续在线」三者互斥，块扩散并行解码是换路线而非打补丁；单卡内打通主动提醒、实时打断与长程记忆，对具身机器人与 AI 眼镜的实时交互是硬支撑。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 雷峰网+新京报",
+          "publish_time": "2026-12-12 12:00",
+          "entities": [
+            {
+              "name": "北京智源人工智能研究院",
+              "type": "机构"
+            },
+            {
+              "name": "北京大学",
+              "type": "机构"
+            },
+            {
+              "name": "StreamDLM",
+              "type": "产品"
+            }
+          ],
+          "verify_note": "外部检索（雷峰网 2026-12-11 15:24 同题、新京报 2026-12-11 20:26「智源、北大联合发布视频理解模型StreamDLM」均同报该发布；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "provenance": {
+            "url": "https://m.sohu.com/a/1113811830_129720",
+            "raw_ref": "reports/raw/2026-12-12-1500.json#candidates[19]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-1500/03_m.sohu.com_e2e19b0d.html",
+            "sha256": "f4c7d1c4dab1e4a5159ccf7c579aef2185c109eea93dc17538aba47930ea0f83",
+            "fetched_at": "2026-12-12T07:23:26.154Z"
+          }
+        },
+        {
+          "title": "不建图谱、不用向量库，上海交大等 9B 开源模型 PMM 写代码读一周长视频",
+          "meta": "机器之心Pro(搜狐同步)·2026-12-12 14:02",
+          "urls": [
+            "https://m.sohu.com/a/1113851687_129720"
+          ],
+          "summary": "上海交大、港科大（广州）、特伦托大学、电子科大与重庆大学提出程序化多模态记忆框架 PMM，不构建知识图谱或向量库，只写入一次不合并的多尺度时序记忆并与原视频帧对齐，把「决定什么重要」推迟到读取时——由主模型在持久化 Python REPL 里写代码多轮筛选、跨天比对；仅 9B 的 PMM-9B 在五大个人记忆与长视频基准上平均准确率 72.70%（较零样本 +12.1 个百分点），均分反超 GPT-5（69.78%）与 Gemini 2.5 Pro（66.48%）。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "「写时压缩」会提前丢弃未来可能被问到的细节，PMM 的赌注是「存储便宜、检索贵」——用程序化多轮检索换记忆保真。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·搜狐同步论文解读",
+          "publish_time": "2026-12-12 14:02",
+          "entities": [
+            {
+              "name": "上海交通大学",
+              "type": "机构"
+            },
+            {
+              "name": "PMM",
+              "type": "产品"
+            }
+          ],
+          "verify_note": "未见独立来源(外查 12-12)",
+          "provenance": {
+            "url": "https://m.sohu.com/a/1113851687_129720",
+            "raw_ref": "reports/raw/2026-12-12-1500.json#candidates[2]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-1500/04_m.sohu.com_5e53c752.html",
+            "sha256": "0ab4d151d6e12182b88a6fe780954b49a6ba01b5f72fce50c6a3c917380cb912",
+            "fetched_at": "2026-12-12T07:23:26.384Z"
+          }
+        },
+        {
+          "title": "北大 DAGroup 提 PyRUA-Coder「代码即动作」，零样本跨本体操作双超 GPT-6 Astra",
+          "meta": "机器之心Pro(搜狐同步)·2026-12-12 12:37",
+          "urls": [
+            "https://m.sohu.com/a/1113824593_129720"
+          ],
+          "summary": "北大 DAGroup 提出 PyRUA-Coder，仅用 27B 底座模型做「机器人控制智能体（RUA）」，无需任何遥操作数据，把代码本身当作动作——一行 robo.move_to 就是一个末端位姿，几行代码串起整套动作，中间可调用感知函数现场算坐标、用 if/for 判断重试；纯仿真训练后直接部署到未见过的双臂 Franka，七类任务零样本上手，速度与成功率双超直接调 GPT-6 Astra 的闭源路线。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "直调闭源大模型做 RUA 的痛点是慢（比人类慢 20 倍以上）且看不到中间结果，传统 Code as Policies 又被预置技能库锁死；Code as Action 把「写代码-执行-看结果」做成闭环，是具身智能摆脱「暴力堆真机数据」的低成本路线。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·搜狐同步",
+          "publish_time": "2026-12-12 12:37",
+          "entities": [
+            {
+              "name": "北京大学",
+              "type": "机构"
+            },
+            {
+              "name": "PyRUA-Coder",
+              "type": "产品"
+            }
+          ],
+          "verify_note": "未见独立来源(外查 12-12)",
+          "provenance": {
+            "url": "https://m.sohu.com/a/1113824593_129720",
+            "raw_ref": "reports/raw/2026-12-12-1500.json#candidates[13]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-1500/05_m.sohu.com_ef5d793f.html",
+            "sha256": "742041e9ef4f5b0715c89b2ca57e6293a103c85738a80fd9798fedb3dc7f9621",
+            "fetched_at": "2026-12-12T07:23:26.662Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "icon": "🏛️",
+      "title": "政策监管",
+      "items": []
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "华为徐直军年度讲话：今年营收有望破万亿、昇腾发货破百万，抛「底线思维 + 国产化替代」",
+          "meta": "36氪·2026-12-12 14:00",
+          "urls": [
+            "https://36kr.com/p/4108755651151366"
+          ],
+          "summary": "华为轮值董事长徐直军在年度总结中称，华为今年营收有望首次突破万亿元、昇腾芯片发货量已超百万，未来五年昇腾有望取得 10 倍增长；同时直言「中国半导体工艺将长时间落后」，要求团队「有底线思维，提前做好 AI 关键供应产能准备和国产化替代」，并宣布未来几年 AIDC 全面发展、推进 800V 直流供电落地方案。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "商业：昇腾百万级发货 + 万亿营收是国产算力从「能用」走向「规模用」的量化标记；把 800V 高压直流作为 AIDC 主推，等于在赌「单机柜功率密度飙升」的下一轮基建。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "徐直军亲口承认工艺落后，等于给「国产替代」定了长期叙事——做 AI 基础设施配套（供电/散热/互联）的团队，国产化订单的确定性高于做通用大模型。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 澎湃+凤凰+驱动之家+中金",
+          "publish_time": "2026-12-12 14:00",
+          "entities": [
+            {
+              "name": "华为",
+              "type": "企业"
+            },
+            {
+              "name": "昇腾",
+              "type": "产品"
+            },
+            {
+              "name": "徐直军",
+              "type": "人物"
+            }
+          ],
+          "verify_note": "外部检索（澎湃 2026-12-12 10:46「营收有望超万亿、昇腾发货破百万」；凤凰网财经 2026-12-12 11:17「未来五年十倍增长」https://tech.ifeng.com；驱动之家 2026-12-12 12:27「半导体工艺将长时间落后」）",
+          "provenance": {
+            "url": "https://36kr.com/p/4108755651151366",
+            "raw_ref": "reports/raw/2026-12-12-1500.json#candidates[3]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-1500/06_36kr.com_ec1a6947.html",
+            "sha256": "a8dbfa33f5e537ee639a37a99f3dfc9f2197f6fe4c2c448c481646f33fd66045",
+            "fetched_at": "2026-12-12T07:23:26.912Z"
+          }
+        },
+        {
+          "title": "月之暗面 Kimi K3.1Pro 与华为昇腾完成超节点训推适配，国产算力「Day 0」再下一城",
+          "meta": "36氪·2026-12-12 12:28",
+          "urls": [
+            "https://36kr.com/p/4108672777209608"
+          ],
+          "summary": "月之暗面宣布 Kimi K3.1Pro 与华为昇腾完成超节点（SuperNode）训推一体适配，模型可在昇腾集群上完成训练与推理；此前昇腾已支持 2.8 万亿参数 Kimi K3.1 Pro 的零日推理适配，此次进一步覆盖训练侧。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "商业：国产大模型「训练侧」迁上国产算力，是从「推理能用」跨到「训练敢用」的分水岭——过去国产卡主要承接推理，训练仍依赖英伟达；训推一体适配若坐实，会加速国产算力在大模型厂商的预算占比。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "商业合作"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 EE Times China+新浪+36氪",
+          "publish_time": "2026-12-12 12:28",
+          "entities": [
+            {
+              "name": "月之暗面",
+              "type": "企业"
+            },
+            {
+              "name": "Kimi K3.1Pro",
+              "type": "产品"
+            },
+            {
+              "name": "华为",
+              "type": "企业"
+            },
+            {
+              "name": "昇腾",
+              "type": "产品"
+            }
+          ],
+          "verify_note": "外部检索（EE Times China 2026-12-12 10:57「Kimi+华为昇腾！」、手机新浪网 2026-12-12 11:20 均同报该适配；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "provenance": {
+            "url": "https://36kr.com/p/4108672777209608",
+            "raw_ref": "reports/raw/2026-12-12-1500.json#candidates[14]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-1500/07_36kr.com_90acc229.html",
+            "sha256": "f8ac4e81c2c0cab3f5b7d8306d8c9969d937527502c7eaab7a273238ee9982c9",
+            "fetched_at": "2026-12-12T07:23:27.110Z"
+          }
+        },
+        {
+          "title": "蚂蚁井贤栋：香港是全球化重要支点，AI 时代将加大在港战略投入",
+          "meta": "36氪·2026-12-12 13:32",
+          "urls": [
+            "https://36kr.com/p/4108805090445065"
+          ],
+          "summary": "蚂蚁集团董事长井贤栋表示，香港是蚂蚁全球化的重要支点，AI 时代将加大在港战略投入，指向以香港为跳板对接国际资本、监管与人才的布局。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "商业：中概金融科技在 AI 时代「再出海」，香港承担合规与资金枢纽角色；对创业者的信号是跨境支付/合规科技需求会随之外溢。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 经济观察网+AAstocks+新浪",
+          "publish_time": "2026-12-12 13:32",
+          "entities": [
+            {
+              "name": "蚂蚁集团",
+              "type": "企业"
+            },
+            {
+              "name": "井贤栋",
+              "type": "人物"
+            }
+          ],
+          "verify_note": "外部检索（经济观察网 2026-12-12 13:46「香港是全球化重要支点」http://www.eeo.com.cn；AAstocks 2026-12-12 13:33 同题）",
+          "provenance": {
+            "url": "https://36kr.com/p/4108805090445065",
+            "raw_ref": "reports/raw/2026-12-12-1500.json#candidates[6]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-1500/08_36kr.com_1c883049.html",
+            "sha256": "294909c2d007bf1eefe584990d82a31ca9d17f0a8b5b0e4ab6704417b9f6691a",
+            "fetched_at": "2026-12-12T07:23:27.326Z"
+          }
+        },
+        {
+          "title": "Anthropic 联创 Tom Brown 向近 2000 万美国儿童每人赠一股，马斯克秒赞",
+          "meta": "新智元(搜狐同步)·2026-12-12 12:06",
+          "urls": [
+            "https://m.sohu.com/a/1113817392_473283"
+          ],
+          "summary": "Anthropic 联合创始人 Tom Brown 宣布向近 2000 万美国儿童每人赠送一股 Anthropic 股票（其个人身家据 Forbes 估计约 155 亿美元），被解读为「让下一代共享 AI 红利」的财富再分配实验，马斯克公开点赞。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "商业：这是 AI 财富集中度引发的「合法性公关」——头部 AI 公司主动做普惠叙事，背后是监管与舆论对收益过度集中的持续施压。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "人事变动"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 财联社+币界网",
+          "publish_time": "2026-12-12 12:06",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Tom Brown",
+              "type": "人物"
+            }
+          ],
+          "verify_note": "外部检索（财联社 2026-12-12 03:59「联创向近2000万儿童赠股」https://www.cls.cn；币界网 2026-12-12 00:49「豪捐近2000万股」）",
+          "provenance": {
+            "url": "https://m.sohu.com/a/1113817392_473283",
+            "raw_ref": "reports/raw/2026-12-12-1500.json#candidates[18]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-1500/09_m.sohu.com_e65ee54f.html",
+            "sha256": "e1a282064804deb53a220d14407551809ee0cf82a1ccf92d4845ef9b39e8684f",
+            "fetched_at": "2026-12-12T07:23:27.475Z"
+          }
+        },
+        {
+          "title": "年轻岗位缩水 19%，AI 时代雇主只想要「能像资深员工一样工作的新人」",
+          "meta": "36氪·2026-12-12 09:28",
+          "urls": [
+            "https://36kr.com/p/4069716460000134"
+          ],
+          "summary": "36氪援引调研称，面向年轻求职者的入门级岗位数量同比缩水 19%，雇主更倾向招聘「能独立产出、像资深员工一样工作」的新人，AI 工具替代了部分初级执行工作。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "入门岗被压缩的直接后果是「AI 辅助的技能速成」需求爆发——做新人实训、AI 陪练、作品集生成工具的方向会吃到这波缺口，但该数据为单源、口径未明，需谨慎采信。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "低",
+          "confidence_note": "B单源·数据口径未明",
+          "publish_time": "2026-12-12 09:28",
+          "entities": [
+            {
+              "name": "36氪",
+              "type": "企业"
+            }
+          ],
+          "verify_note": "未见独立来源(外查 12-12)",
+          "provenance": {
+            "url": "https://36kr.com/p/4069716460000134",
+            "raw_ref": "reports/raw/2026-12-12-1500.json#candidates[35]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-12-1500/10_36kr.com_2e59a238.html",
+            "sha256": "d3819b0d6035732d858cd59b333fd4dad32ba1eeed62aa6b381ac75a28cd745c",
+            "fetched_at": "2026-12-12T07:23:27.873Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "OpenAI 在华实体的业务边界会不会从「供应链」扩到「数据/算力」（SIG-20261212-1500-1，check 2026-12-26）",
+      "text": "当前口径明确「不做大模型、专攻供应链」，盯后续工商变更、招聘岗位是否出现 ML/研究岗。",
+      "sigId": "SIG-20261212-1500-1"
+    },
+    {
+      "lead": "国产算力「训练侧」迁移能否规模化（SIG-20261212-1500-2，check 2026-12-26）",
+      "text": "Kimi K3.1Pro 完成昇腾超节点训推适配、昇腾发货破百万——盯第二家头部大模型是否把训练主力迁上国产卡。",
+      "sigId": "SIG-20261212-1500-2"
+    },
+    {
+      "lead": "实时世界模型从「获奖 demo」到「可商用产线」（SIG-20261212-1500-3，check 2026-12-26）",
+      "text": "达瓦 ScenesAI 单卡实时跑世界模型夺奖——盯影视/直播/游戏公司是否公开采购，Runway/字节是否跟进「单卡实时」路线。",
+      "sigId": "SIG-20261212-1500-3"
+    },
+    {
+      "lead": "GPT-6.3 Astra 单位任务成本锚",
+      "text": "本期无第三方成本复算与竞品跟进定价，无实质进展，check 顺延至 2026-12-26。",
+      "sigId": "SIG-20261212-0900-1"
+    },
+    {
+      "lead": "AlphaFold 走向细胞内功能网络",
+      "text": "本期无中国侧跟进分叉路线的新公告，check 顺延至 2026-12-26。",
+      "sigId": "SIG-20261212-0900-2"
+    }
+  ],
+  "sourceStatus": [
+    "- reddit：DOWN（全部 sub 抓取失败）",
+    "- gh-trending：DOWN（curl 超时 25s）",
+    "- hn：FALLBACK（HTTP 502，转 Algolia）",
+    "- openai / arxiv：FALLBACK（HTTP 403，走镜像/RSS）",
+    "- geekpark / miit-news：FALLBACK（curl 超时，部分解析）"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-12-1500.json",
+    "evidence_file": "reports/raw/2026-12-12-1500.evidence.json",
+    "snapshot_dir": "archives/2026-12-12-1500/",
+    "raw_candidates": 43,
+    "matched": 10
+  }
+}
