@@ -1,6 +1,30 @@
 {
-  "count": 221,
+  "count": 222,
   "reports": [
+    {
+      "id": "2026-12-12-2100",
+      "date": "2026-12-12",
+      "time": "21:00",
+      "title": "AI 情报 · 12-12 21:00 场",
+      "itemCount": 6,
+      "coverage": "2026-12-12 15:05 → 2026-12-12 21:05（Asia/Shanghai）",
+      "note": "本日 09:00（GPT-6.3 Astra 发布）、15:00（OpenAI 中国子公司、ScenesAI 等）场已报条目不再收录；本日为周末晚间，窗口内有效条目偏少，宁缺毋滥",
+      "overview": [
+        "Anthropic 官方把下一代前沿模型「Model 7」相关预训练推迟到 2027 年 1 月，并把「自动化 AI 研发」风险从 low 上调为 uncertain——前沿实验室首次在官方文件里承认「不敢再说风险低」。",
+        "谷歌宣布 TensorFlow 停止新增功能、只修关键 bug 与跟依赖，把生成式 AI 新项目明确推向 Keras 3 / JAX / TPU 上的 PyTorch——深度学习框架的十年霸主正式进入维护模式。",
+        "软银以疑似安全顾虑（关联 Alice Huang）三个月内清仓数据中心初创 SkyVault，OpenAI 11 月多项营收目标未达成、仍瞄准 2027 上半年 IPO，Anthropic 将进纳斯达克 100——AI 一级/二级资产面继续换庄。",
+        "阿里 Qwen 发布 Qwen-SVG，把图像、动画、文字、音效统一写成可编辑源码，量子位实测人声、音乐、音效全由代码解码重建。"
+      ],
+      "sectionCounts": {
+        "product": 4,
+        "tech": 1,
+        "industry": 1
+      },
+      "rawStats": {
+        "candidates": null,
+        "selected": null
+      }
+    },
     {
       "id": "2026-12-12-1500",
       "date": "2026-12-12",
