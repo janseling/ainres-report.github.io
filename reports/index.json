@@ -1,6 +1,32 @@
 {
-  "count": 226,
+  "count": 227,
   "reports": [
+    {
+      "id": "2026-12-14-1500",
+      "date": "2026-12-14",
+      "time": "15:00",
+      "title": "AI 情报 · 12-14 15:00 场",
+      "itemCount": 12,
+      "coverage": "2026-12-14 09:00 → 2026-12-14 15:05（Asia/Shanghai）",
+      "note": "与 09:00 场去重",
+      "overview": [
+        "OpenAI 拟 2027 年上半年完成 IPO，估值瞄向 1.25 万亿美元——Anthropic 挂牌后的第二次定价测试。",
+        "OpenAI 内部模型证出 π 与 e 代数独立（沙努埃尔猜想），只用 21 页。",
+        "豆包手机助手下线系统级智能体服务：GUI Agent 撞上第三方授权墙，AI 手机首个规模化样本退场。",
+        "MiniMax 开源 MFlashKV 让 SSD 承担 KV Cache，单位容量成本比 HBM 降 99.4%。",
+        "ChatGPT 负责人 Adam Fry 离职、被曝转投 Anthropic。"
+      ],
+      "sectionCounts": {
+        "product": 3,
+        "tech": 4,
+        "policy": 1,
+        "industry": 4
+      },
+      "rawStats": {
+        "candidates": 116,
+        "selected": 12
+      }
+    },
     {
       "id": "2026-12-14-0900",
       "date": "2026-12-14",
