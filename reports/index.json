@@ -1,6 +1,32 @@
 {
-  "count": 225,
+  "count": 226,
   "reports": [
+    {
+      "id": "2026-12-14-0900",
+      "date": "2026-12-14",
+      "time": "09:00",
+      "title": "AI 情报 · 12-14 09:00 场",
+      "itemCount": 14,
+      "coverage": "2026-12-13 21:00 → 2026-12-14 09:00（Asia/Shanghai）",
+      "note": "本日首场，无去重",
+      "overview": [
+        "OpenAI 发布 GPT-6.3 Astra，主打原生音视频感知＋24 小时 Persistent 长驻模式，社区实测视频/3D 建模能力成最大惊喜。",
+        "OpenAI 一口气放出 12 篇数学手稿（含扩展黎曼猜想），Claude 用 23 分钟跑通形式化验证——形式化验证正快速变成 AI 数学的标配验收。",
+        "MiniMax 自部署 DeepSeek 轻量模型，订阅套餐 token 成本降约七成，国产模型从「互卷参数」转向「异构协同」。",
+        "以 AI 芯片作抵押的债务融资总额突破 2000 亿美元，GPU 正被金融化成可估值的资产类别。",
+        "微软总裁 Brad Smith 在股价逆势上涨的同一天呼吁国会加快 AI 立法，两件事同框值得琢磨。"
+      ],
+      "sectionCounts": {
+        "product": 4,
+        "tech": 4,
+        "policy": 1,
+        "industry": 5
+      },
+      "rawStats": {
+        "candidates": 132,
+        "selected": 14
+      }
+    },
     {
       "id": "2026-12-13-2100",
       "date": "2026-12-13",
