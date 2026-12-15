@@ -1,6 +1,32 @@
 {
-  "count": 228,
+  "count": 229,
   "reports": [
+    {
+      "id": "2026-12-15-0900",
+      "date": "2026-12-15",
+      "time": "09:00",
+      "title": "AI 情报 · 12-15 09:00 场",
+      "itemCount": 12,
+      "coverage": "2026-12-14 21:00 → 2026-12-15 09:05（Asia/Shanghai）",
+      "note": "本日首场，昨日 09:00/15:00/21:00 三场已报条目不重复收录",
+      "overview": [
+        "Perplexity 以 350 亿美元估值完成新一轮融资，英伟达大额参与",
+        "OpenAI 上线 Skydive：用语音操控整台电脑，官方称比现有语音快 17 倍",
+        "谷歌把 Gemini 变成免费 agent，美加澳韩四国全量上线并可直接下单",
+        "DeepSeek V4.1-Flash 用英伟达与华为昇腾 950DT 联合训练，权重同步开源",
+        "OpenAI 11 月企业营收落后内部目标 42%，三大客户支出同比少 95%"
+      ],
+      "sectionCounts": {
+        "product": 6,
+        "tech": 3,
+        "policy": 1,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": 91,
+        "selected": 12
+      }
+    },
     {
       "id": "2026-12-14-2100",
       "date": "2026-12-14",
