@@ -1,6 +1,31 @@
 {
-  "count": 229,
+  "count": 230,
   "reports": [
+    {
+      "id": "2026-12-15-1500",
+      "date": "2026-12-15",
+      "time": "15:00",
+      "title": "AI 情报 · 12-15 15:00 场",
+      "itemCount": 12,
+      "coverage": "2026-12-15 09:00 → 2026-12-15 15:05（Asia/Shanghai）",
+      "note": "本日 09:00 场已报 12 条不重复收录；36氪 3 条原文已删除、少数派 1 条实为 11-04 旧稿，均未收录",
+      "overview": [
+        "爱诗 PixVerse V7 单次生成拉到 60 秒，登顶 Artificial Analysis 双榜，1080P 每秒 0.9 元",
+        "快手可灵 4.5 Preview 同日把 45 秒做成及格线，主攻动作戏与长镜头调度",
+        "清程极智在 8 张昇腾 950DT 上跑出单请求 1321 Token/s，国产算力首次攻下 Decode 段",
+        "亿熵智能发布 125B 金融模型 FinGPT v3，自建量化基准压过 MiniMax M3.1",
+        "悉智科技拿近 1.5 亿元 A+ 轮，赌「算力板载电源」从配套件变瓶颈件"
+      ],
+      "sectionCounts": {
+        "product": 4,
+        "tech": 4,
+        "industry": 4
+      },
+      "rawStats": {
+        "candidates": 104,
+        "selected": 12
+      }
+    },
     {
       "id": "2026-12-15-0900",
       "date": "2026-12-15",
