@@ -3,7 +3,7 @@
   "date": "2026-12-15",
   "time": "09:00",
   "title": "AI 情报 · 12-15 09:00 场",
-  "generatedAt": "2026-12-15T01:29:26.291Z",
+  "generatedAt": "2026-12-15T01:33:09.719Z",
   "coverage": "2026-12-14 21:00 → 2026-12-15 09:05（Asia/Shanghai）",
   "notes": [
     "本日首场，昨日 09:00/15:00/21:00 三场已报条目不重复收录"
@@ -74,6 +74,11 @@
             "raw_ref": "reports/raw/2026-12-15-0900.json#candidates[40]",
             "source_id": "techcrunch",
             "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-15-0900/01_techcrunch.com_3d2aa922.html",
+            "sha256": "82c6c660553199ec490b5a277aa3fceb118bee3c9a3e2820c55b84709d33cdea",
+            "fetched_at": "2026-12-15T01:33:27.332Z"
           }
         },
         {
@@ -126,6 +131,11 @@
             "raw_ref": "reports/raw/2026-12-15-0900.json#candidates[7]",
             "source_id": "techcrunch",
             "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-15-0900/02_techcrunch.com_76639dc6.html",
+            "sha256": "bd5a800fbe11710a84b52b1e1eb9d5cf62b7cd1e290700554c6506cee2677e29",
+            "fetched_at": "2026-12-15T01:33:28.419Z"
           }
         },
         {
@@ -178,6 +188,11 @@
             "raw_ref": "reports/raw/2026-12-15-0900.json#candidates[43]",
             "source_id": "techcrunch",
             "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-15-0900/03_techcrunch.com_2ee69351.html",
+            "sha256": "3a835e29e4cc792cf1f250e804cf227263b9f1793ecc3272d0988ff3c2b4ebcb",
+            "fetched_at": "2026-12-15T01:33:30.267Z"
           }
         },
         {
@@ -224,6 +239,11 @@
             "raw_ref": "reports/raw/2026-12-15-0900.json#candidates[57]",
             "source_id": "ars",
             "source_name": "Ars Technica"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-15-0900/04_arstechnica.com_2c8bc515.html",
+            "sha256": "5a98efb025fe65795a71aa47194feef41b5eb0c455cb2398a6d4c98f49e6cd75",
+            "fetched_at": "2026-12-15T01:33:34.047Z"
           }
         },
         {
@@ -274,6 +294,11 @@
             "raw_ref": "reports/raw/2026-12-15-0900.json#candidates[58]",
             "source_id": "techcrunch",
             "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-15-0900/05_techcrunch.com_efa3fc98.html",
+            "sha256": "924ac0dc126961760702b57ab224172800f961e3d15e7fe1604e404278bce3e8",
+            "fetched_at": "2026-12-15T01:33:34.886Z"
           }
         },
         {
@@ -320,6 +345,11 @@
             "raw_ref": "reports/raw/2026-12-15-0900.json#candidates[21]",
             "source_id": "kr36",
             "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-15-0900/06_36kr.com_1f7d99d6.html",
+            "sha256": "4c45dce09c741d4933b27d77506228b466122bc0ecb7a1e2d3e7ce7683bc7c81",
+            "fetched_at": "2026-12-15T01:33:35.145Z"
           }
         }
       ]
@@ -373,6 +403,11 @@
             "raw_ref": "reports/raw/2026-12-15-0900.json#candidates[28]",
             "source_id": "kr36",
             "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-15-0900/07_36kr.com_948fecd7.html",
+            "sha256": "16af68856699ef24056c83aa5cf838a650fe8817367a76790a91cb076b4b163b",
+            "fetched_at": "2026-12-15T01:33:35.381Z"
           }
         },
         {
@@ -421,6 +456,11 @@
             "raw_ref": "reports/raw/2026-12-15-0900.json#candidates[65]",
             "source_id": "sohu-jqzx",
             "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-15-0900/08_m.sohu.com_a696d87b.html",
+            "sha256": "1be44c9f963324df78e04638d46b623e238ed17dfc8cbfee3525212826186019",
+            "fetched_at": "2026-12-15T01:33:35.689Z"
           }
         },
         {
@@ -460,6 +500,11 @@
             "raw_ref": "reports/raw/2026-12-15-0900.json#candidates[56]",
             "source_id": "nvidia",
             "source_name": "NVIDIA"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-15-0900/09_blogs.nvidia.com_2331a1e5.html",
+            "sha256": "323e38b9c8f4626558553e068db4b018b193fc9d53ef4426688c9bfe2c2a0ab7",
+            "fetched_at": "2026-12-15T01:33:36.983Z"
           }
         }
       ]
@@ -519,6 +564,11 @@
             "raw_ref": null,
             "source_id": null,
             "source_name": "Tom's Hardware"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-15-0900/10_www.tomshardware.com_889613d4.html",
+            "sha256": "f5a61253db2434e1e02ecc1f54fdc2016b0b514bb794f39576966e11e649653d",
+            "fetched_at": "2026-12-15T01:33:40.442Z"
           }
         }
       ]
@@ -575,6 +625,11 @@
             "raw_ref": "reports/raw/2026-12-15-0900.json#candidates[36]",
             "source_id": "theverge",
             "source_name": "The Verge"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-15-0900/11_www.theverge.com_8525ee1a.html",
+            "sha256": "75d20e1e8f05a58bb78b38c867a763a43662c04b67ab7ff534560aa9ee5c8b61",
+            "fetched_at": "2026-12-15T01:33:40.739Z"
           }
         },
         {
@@ -629,6 +684,11 @@
             "raw_ref": "reports/raw/2026-12-15-0900.json#candidates[32]",
             "source_id": "sohu-xzy",
             "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-15-0900/12_m.sohu.com_aa606f5c.html",
+            "sha256": "ae5728944f6aa207e19d41af5a1b36392b4463e583310ae699b1efe37d85c83c",
+            "fetched_at": "2026-12-15T01:33:40.887Z"
           }
         }
       ]
@@ -654,11 +714,6 @@
       "lead": "推理栈开源推动硬件中立化",
       "text": "昇腾从推理侧进入训练侧（DeepSeek V4.1 联合训练并开源权重），check 顺延至 2027-01-15。",
       "sigId": "SIG-20261201-2100-1"
-    },
-    {
-      "lead": "顺带核 SIG-20261117-2100-3、SIG-20261118-1500-3、SIG-20261121-2100-2、SIG-20261124-2100-2、SIG-20261201-1500-2、SIG-20261201-1500-3",
-      "text": "本窗口 69 条候选与原文核对中未见可指向这些信号的新证据，不作结论性判断，check 统一顺延至 2026-12-29。",
-      "sigId": null
     }
   ],
   "sourceStatus": [
@@ -667,7 +722,7 @@
   "provenance_meta": {
     "raw_file": "reports/raw/2026-12-15-0900.json",
     "evidence_file": "reports/raw/2026-12-15-0900.evidence.json",
-    "snapshot_dir": null,
+    "snapshot_dir": "archives/2026-12-15-0900/",
     "raw_candidates": 69,
     "matched": 11
   }
