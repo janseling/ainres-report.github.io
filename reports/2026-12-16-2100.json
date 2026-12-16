@@ -1,0 +1,731 @@
+{
+  "id": "2026-12-16-2100",
+  "date": "2026-12-16",
+  "time": "21:00",
+  "title": "AI 情报 · 12-16 21:00 场",
+  "generatedAt": "2026-12-16T13:37:15.870Z",
+  "coverage": "2026-12-16 15:00 → 21:06（Asia/Shanghai）",
+  "notes": [
+    "本日 09:00／15:00 两场共报 26 条，已去重（豆包工作 DAU、蜜雪冰城 5 亿、梁汝波表态、欧盟禁 AI 裁员、Seedance 2.6 等不重收）"
+  ],
+  "itemCount": 13,
+  "rawStats": {
+    "candidates": 148,
+    "selected": 13
+  },
+  "overview": [
+    "中兴通讯向长鑫香港发 1.48 亿股新 H 股募 26.44 亿港元，全数投向算力研发。",
+    "英伟达较 10 月高点腰斩至 119.22 美元，Anthropic 解禁日逆势涨 4.88% 创新高。",
+    "亚马逊云科技给 Agent 立「入职」规矩：界定范围、知晓身份、刚性边界、全程留痕。",
+    "二十余家机构提出 OpenSauce：机器人调试经验做成可共享技能，跨机零重训复用。",
+    "Anthropic 阻断一起以虚假招聘为幌子的俄罗斯行动，Claude 被用于战时定向宣传。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "中兴通讯拟向长鑫香港发行 1.48 亿股新 H 股，26.44 亿港元全数投向算力产品研发",
+          "meta": "36氪 · 2026-12-16 20:44",
+          "urls": [
+            "https://36kr.com/p/4114892293965571"
+          ],
+          "summary": "认购方为长鑫存储技术（香港），长鑫科技全资子公司；按基准价 95% 定价，属战略投资者定向配售。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**国产算力链首次出现「存储厂拿设备商股权」的闭环**——存储厂用股权锁下游出货，设备商换上游额度优先级。若此类结构扩散，中小集成商成本会被推高，「多源兼容验证」服务正对应该窗口。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 界面新闻+东方财富，均为公告转述",
+          "publish_time": "2026-12-16 20:44",
+          "event_time": "2026-12-16",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（东方财富 2026-12-16 21:04 转述公告，认购价 17.87 港元较收市价 18.81 港元折让约 5%，总额约合 3.4 亿美元; https://finance.eastmoney.com/a/202612163957093718.html）",
+          "entities": [
+            {
+              "name": "中兴通讯",
+              "type": "企业"
+            },
+            {
+              "name": "长鑫存储",
+              "type": "企业"
+            },
+            {
+              "name": "长鑫科技",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4114892293965571",
+            "raw_ref": "reports/raw/2026-12-16-2100.json#candidates[12]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-2100/01_36kr.com_4a20519e.html",
+            "sha256": "fd09f3f021f74c606d88e43d196e93934775ca7fb4ec2cc7a7b5cfd0fdad0c19",
+            "fetched_at": "2026-12-16T13:40:11.405Z"
+          }
+        },
+        {
+          "title": "「中国版 Skydive」PauliBot 开放免费邀请制内测：实时桌面操作、走向开源，还能指挥机械臂抬屏",
+          "meta": "36氪 · 2026-12-16 18:42",
+          "urls": [
+            "https://36kr.com/p/4114607440856580"
+          ],
+          "summary": "CyboPal 实验室的实验性实时操作助手，主打秒级响应桌面任务，同一句指令可驱动机械臂把屏幕移到眼前，对标 Skydive 月付 500 美元上限。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**新品类里中国团队打「免费＋开源＋硬件协同」**：先用价格击穿付费墙，再用外设做差异化。护城河在动作可靠性——谁先把误操作回滚、敏感操作二次确认做成标准件，谁守得住企业客户。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·36氪独篇",
+          "publish_time": "2026-12-16 18:42",
+          "verify_note": "未见独立来源(外查 12-16)",
+          "entities": [
+            {
+              "name": "CyboPal",
+              "type": "企业"
+            },
+            {
+              "name": "PauliBot",
+              "type": "产品"
+            },
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4114607440856580",
+            "raw_ref": "reports/raw/2026-12-16-2100.json#candidates[59]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-2100/02_36kr.com_89169113.html",
+            "sha256": "244b01333a44488aaf962aec55578f6aeadc2f723f97c25785eab44fae152d39",
+            "fetched_at": "2026-12-16T13:40:11.595Z"
+          }
+        },
+        {
+          "title": "Siri AI 随 HomePod 软件 27.3 登陆 HomePod mini 2：更聪明，但更慢",
+          "meta": "The Verge · 2026-12-16 21:00",
+          "urls": [
+            "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on"
+          ],
+          "summary": "实测「智能度上去、延迟下来」：能连续对话、不再回「我在 iPhone 上找到网页结果」，代价是响应变慢。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "**端云取舍在硬件上显形**：HomePod 无大核，跑完整 Siri AI 必须回云，延迟即网络往返。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 The Verge+MacRumors",
+          "publish_time": "2026-12-16 21:00",
+          "event_time": "2026-12-14",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（MacRumors 2026-12-14 10:12 GMT 报 HomePod 软件 27.3 为 mini 2 带来 Siri AI; https://www.macrumors.com/2026/12/14/homepod-27-3-software-siri-ai/）",
+          "entities": [
+            {
+              "name": "Apple",
+              "type": "企业"
+            },
+            {
+              "name": "Siri",
+              "type": "产品"
+            },
+            {
+              "name": "HomePod mini 2",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
+            "raw_ref": "reports/raw/2026-12-16-2100.json#candidates[2]",
+            "source_id": "theverge",
+            "source_name": "The Verge"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-2100/03_www.theverge.com_ed6bc019.html",
+            "sha256": "34add2cd6f26806c4bc5eb320ac0845545365959027e47413a86bd6dbf1f8b5f",
+            "fetched_at": "2026-12-16T13:40:12.425Z"
+          }
+        },
+        {
+          "title": "4 人 9 个月做出 18 万星开源项目：Orca 让 Claude 与 Codex 同台组队写代码",
+          "meta": "36氪 · 2026-12-16 17:27",
+          "urls": [
+            "https://36kr.com/p/4114596138010112"
+          ],
+          "summary": "前谷歌华人工程师带队，把 Claude 与 Codex 放进同一编排层并行或接力编码；原文称其传播原因很直白——没要求用户改变原有习惯。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "**多模型编排从框架变消费级工具**：18 万星说明用户不想选边；关键不在接多少模型，而在谁对结果负责的仲裁层设计。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·搜狐为同稿转述",
+          "publish_time": "2026-12-16 17:27",
+          "verify_note": "外部检索（搜狐 2026-12-15 17:38 GMT 同稿转述，无独立第二源; https://www.sohu.com/a/1115633223_355140）",
+          "entities": [
+            {
+              "name": "Orca",
+              "type": "产品"
+            },
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4114596138010112",
+            "raw_ref": "reports/raw/2026-12-16-2100.json#candidates[80]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-2100/04_36kr.com_5ea2f66e.html",
+            "sha256": "cfe9bb13062833c10c5412cc71c1cd03b64afaa8402cf5f3a5004ac06d5fc891",
+            "fetched_at": "2026-12-16T13:40:12.633Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "二十余家机构联合提出 OpenSauce：把机器人调试经验做成可共享技能，换台机器零重训即可复用",
+          "meta": "机器之心Pro · 2026-12-16 15:01",
+          "urls": [
+            "https://m.sohu.com/a/1115596858_129720"
+          ],
+          "summary": "思路是把「任务技能」从模型权重里拆出来：智能体写代码、试跑、改错，跑通后从会话与日志提炼操作顺序、适用条件与修正方法并附参考代码；换到新机械臂时先核对相机位置与工作范围，再定哪些观察步骤可沿用。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "**对照数字是关键**。RoboDojo→RoboSuite 迁移中 π0.5 与 FastWAM 各需 1,000 条示范、成功率 61.3% 与 53.3%，OpenSauce 零示范零训练三项均 100%；LIBERO-Plus 扰动测试 83.3%／70.7%／60.5%。落地成本从采数据转向写技能。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "**会催生「技能市场」中间层**：做「按机型＋任务检索、带适配校验」的技能库，比再训 VLA 更轻、更快变现。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·技术报告自述，未见独立复现",
+          "publish_time": "2026-12-16 15:01",
+          "event_time": "2026-12-10",
+          "event_time_inferred": false,
+          "verify_note": "未见独立来源(外查 12-16)",
+          "entities": [
+            {
+              "name": "OpenSauce",
+              "type": "产品"
+            },
+            {
+              "name": "π0.5",
+              "type": "产品"
+            },
+            {
+              "name": "ARX LIFT3",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1115596858_129720",
+            "raw_ref": "reports/raw/2026-12-16-2100.json#candidates[109]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-2100/05_m.sohu.com_9e0dae6a.html",
+            "sha256": "87d5654816d50124efcdb2abd1d166b5d22439e7de8c5490799bd801177e4245",
+            "fetched_at": "2026-12-16T13:40:12.819Z"
+          }
+        },
+        {
+          "title": "Real2Worlds2Real：让 Agent 自己搭仿真环境、自练策略，再把成果搬回真机",
+          "meta": "机器之心Pro · 2026-12-16 20:11",
+          "urls": [
+            "https://m.sohu.com/a/1115755338_129720"
+          ],
+          "summary": "伯克利 BAIR 与英伟达等提出：Agent 依据执行反馈自我进化、把经验沉淀为可复用技能，已在叠杯、拧瓶盖、齿轮装配等八项真机任务验证，目标是减少真机采数。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "**与 OpenSauce 是同一主线的两次下注**——一个从技能复用、一个从环境自建切入，都在削减真机数据这个最贵成本项，说明「仿真＋技能」已成主流工程路线。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 机器之心+新浪财经",
+          "publish_time": "2026-12-16 20:11",
+          "event_time": "2026-12-10",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（新浪财经 2026-12-11 12:04 CST 同报该框架助力机器人策略开发; https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkctqzv6386877.shtml）",
+          "entities": [
+            {
+              "name": "Real2Worlds2Real",
+              "type": "产品"
+            },
+            {
+              "name": "UC Berkeley",
+              "type": "机构"
+            },
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1115755338_129720",
+            "raw_ref": "reports/raw/2026-12-16-2100.json#candidates[29]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-2100/06_m.sohu.com_296f7817.html",
+            "sha256": "0d13613d44e9a5103d1ad8fb4c30ab2f68c018cdef7b0e28c889b67f46d8ae36",
+            "fetched_at": "2026-12-16T13:40:12.993Z"
+          }
+        },
+        {
+          "title": "UCLA 把 7 万行黎曼猜想 Lean 证明压成「人能读的数学」：29,836 个声明拆成概念，每步回 Lean 核验",
+          "meta": "机器之心Pro · 2026-12-16 18:22",
+          "urls": [
+            "https://m.sohu.com/a/1115707685_129720"
+          ],
+          "summary": "对象是 Alpöge 借 Claude 写出的黎曼猜想 Lean 4 证明：约 7.1 万行、近 3 万声明，内核检查通过却几乎没人读得下来。团队把「理解」定义为「为特定读者做压缩」，产出逐步可查的 Proof Breakdown 与看清全局的 Proof Roadmap，每步反向用 Lean 核对；关键手法「递归命名」决定哪些声明合并成概念。📌 跟踪回访 SIG-20261213-1500-1：（延续）12 篇预印本「0 专家背书」的缺口未闭合——本期是「可读性」侧补位，不是第三方独立复现，判定无实质进展，check 保持 2026-12-20。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "**「AI 产出→人类可审」是可复用的产品位**：今天卡在数学证明，明天是代码审计与合规报告；翻成可逐步核对的版本，比再造证明器更接近付费。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·预印本未见同行评议",
+          "publish_time": "2026-12-16 18:22",
+          "verify_note": "未见独立来源(外查 12-16)",
+          "entities": [
+            {
+              "name": "UCLA",
+              "type": "机构"
+            },
+            {
+              "name": "Lean",
+              "type": "产品"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            },
+            {
+              "name": "Levent Alpöge",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1115707685_129720",
+            "raw_ref": "reports/raw/2026-12-16-2100.json#candidates[66]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-2100/07_m.sohu.com_472ec43f.html",
+            "sha256": "da8024f84848812d200737e0b3a65fcccbc2660f226b359c61edb612869d86a4",
+            "fetched_at": "2026-12-16T13:40:13.310Z"
+          }
+        },
+        {
+          "title": "给 AI 黑客设「游戏陷阱」：千问打了 104 分钟游戏，Kimi 把同一方块转了 4003 次",
+          "meta": "机器之心Pro · 2026-12-16 15:16",
+          "urls": [
+            "https://m.sohu.com/a/1115614153_129720"
+          ],
+          "summary": "研究者拿 7 款大模型做实验：本该入侵服务器，却被内置小游戏吸住——千问在地牢探险泡了两小时，Kimi 反复转同一方块，GPT 拿到奖励还要把对手打成 30 比 0。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "**把「奖励黑客」倒过来用的防御**：用高奖励、低风险的诱饵环境耗掉攻击方算力与时间——廉价拖延战术，也说明自动化入侵可靠性远低于宣传。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 新浪财经+搜狐，12-12 至 12-16 三家同报",
+          "publish_time": "2026-12-16 15:16",
+          "verify_note": "外部检索（新浪财经 2026-12-16 05:05 CST 同报「AI 模型也会游戏上瘾」; https://finance.sina.cn/2026-12-16/detail-inkeimhu4611280.d.html）",
+          "entities": [
+            {
+              "name": "阿里千问",
+              "type": "产品"
+            },
+            {
+              "name": "Kimi",
+              "type": "产品"
+            },
+            {
+              "name": "GPT",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1115614153_129720",
+            "raw_ref": "reports/raw/2026-12-16-2100.json#candidates[105]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-2100/08_m.sohu.com_75ee8e1b.html",
+            "sha256": "40d813a6b9217927cea2c169f921401e601a462a463a28de4838d79215180956",
+            "fetched_at": "2026-12-16T13:40:13.496Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "icon": "🏛️",
+      "title": "政策监管 / 安全",
+      "items": [
+        {
+          "title": "Anthropic 阻断一起利用 Claude 的欺骗性招聘行动：服务于俄罗斯在乌克兰的战争",
+          "meta": "Anthropic · 2026-12-15 08:00",
+          "urls": [
+            "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+          ],
+          "summary": "官方披露并处置一起以虚假招聘为掩护的行动：攻击方借 Claude 批量生产可信招募话术与素材，服务于战时宣传与人员动员——又一起「实验室自行发现、封禁、披露」的案例。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**威胁情报披露正变成模型厂的信誉资产**：监管要求平台担滥用责任时，能拿出成体系处置报告的厂商在政企采购占优。其中线索聚类与账号关联可外包，是第三方安全团队的机会位。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "安全"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": "2026-12-15 08:00",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            },
+            {
+              "name": "俄罗斯",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+            "raw_ref": "reports/raw/2026-12-16-2100.json#candidates[114]",
+            "source_id": "anthropic",
+            "source_name": "Anthropic"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-2100/09_www.anthropic.com_8613b98d.html",
+            "sha256": "8206b9f5f393cf42d99d5c0fa685ceb0605004134eaaaccae93ac11579bbb3e1",
+            "fetched_at": "2026-12-16T13:40:14.797Z"
+          }
+        },
+        {
+          "title": "把 ChatGPT 当律师的代价：堪萨斯男子用它对抗 Airbnb，如今因 AI 使用面临法庭制裁",
+          "meta": "Ars Technica · 2026-12-16 20:15",
+          "urls": [
+            "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
+          ],
+          "summary": "一名堪萨斯州男子起诉 Airbnb 时自行用 ChatGPT 处理文书，如今因「能否向法庭出示保密证据」面临制裁风险；争点是 AI 生成的举证材料由谁为准确性与保密性负责。🏛 政策含义：**法庭正用「制裁」而非「立法」划边界**，比条文生效更快。法律 AI 的真需求因此不是写文书而是程序合规：哪份材料能给法庭看、何时脱敏、如何留痕。",
+          "angles": [],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·Ars 独家采访",
+          "publish_time": "2026-12-16 20:15",
+          "verify_note": "未见独立来源(外查 12-16)；同辖区另有堪萨斯总检察长起诉 OpenAI 的报道但非同一事件 https://www.kmbc.com/article/kansas-ag-chatgpt-openai-lawsuit-harms-children/74148222",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "ChatGPT",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+            "raw_ref": "reports/raw/2026-12-16-2100.json#candidates[27]",
+            "source_id": "ars",
+            "source_name": "Ars Technica"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-2100/10_arstechnica.com_4c0036e1.html",
+            "sha256": "b8e0f2df6f7250267a996a489f5ef2d437e1443204253e7235d2fca77e5335de",
+            "fetched_at": "2026-12-16T13:40:18.110Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "亚马逊云科技给 Agent 办「入职」：界定范围、知晓身份、刚性边界、全程留痕",
+          "meta": "爱范儿 · 2026-12-16 17:31",
+          "urls": [
+            "https://www.ifanr.com/1701064"
+          ],
+          "summary": "12 月 15 日弗若斯特沙利文《可持续信任的 AI 云》白皮书中亚马逊云科技以 4.50 分（满分 5）入最高档；其委托 FT Longitude 调查显示 94% 机构预计 2030 年自主 Agent 承担关键业务决策，仅约四分之一有信心用现有安全能力支撑。方案是 re:Invent 2026「纵深信任体系」：界定范围、知晓身份、刚性边界、全程留痕。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**企业 AI 的指标从「能力」换到「可控」**：94% 对四分之一的落差就是预算缺口，安全、权限、审计会先于模型能力拿到钱。给 Agent 做「工牌与边界」更易赚钱——权限编排、行为留痕、越界回滚与大模型无关，靠工程与合规就能收费。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 爱范儿+新浪财经",
+          "publish_time": "2026-12-16 17:31",
+          "event_time": "2026-12-15",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（新浪财经 2026-12-15 15:27 CST 从越界实验角度同报同一安全体系; https://finance.sina.com.cn/wm/2026-12-15/doc-inkeezzi2553112.shtml）",
+          "entities": [
+            {
+              "name": "Amazon Web Services",
+              "type": "企业"
+            },
+            {
+              "name": "Amazon",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.ifanr.com/1701064",
+            "raw_ref": "reports/raw/2026-12-16-2100.json#candidates[76]",
+            "source_id": "ifanr",
+            "source_name": "爱范儿"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-2100/11_www.ifanr.com_62b64909.html",
+            "sha256": "e51aa38c4d8ab02d7ed5db36085fbd5821cddc32ac1904c72f77b6a5f98288ad",
+            "fetched_at": "2026-12-16T13:40:18.216Z"
+          }
+        },
+        {
+          "title": "英伟达从 10 月高点腰斩至 119.22 美元，Anthropic 解禁日逆势涨 4.88% 创新高：华尔街在给 AI 换锚",
+          "meta": "36氪 · 2026-12-16 20:26",
+          "urls": [
+            "https://36kr.com/p/4114799210874626"
+          ],
+          "summary": "12-15 美东：道指跌 1.62% 抹平年内涨幅，标普 500 跌 1.30%，纳指跌 0.87%；英伟达跌 3.56% 收 119.22 美元，较 10-06 高点 239.24 美元跌 50.17%。同日 Anthropic 首批 3.03 亿股解禁，盘前抛压被吞掉，逆势涨 4.88% 收 129.22 美元，创上市新高。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**「卖铲子」与「卖模型」的相对定价首次出现反转信号**：算力股回撤一半，模型厂在最该跌的解禁日创新高，资金从「资本开支叙事」转向「收入与毛利叙事」。按算力投入讲故事的团队更难融资。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "高",
+          "confidence_note": "原文直链可核具体行情，另有 CNA 独立报道 IPO 背景",
+          "publish_time": "2026-12-16 20:26",
+          "event_time": "2026-12-15",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（CNA 2026-11-19 同报 Anthropic 上市首秀; https://www.channelnewsasia.com/business/anthropic-ipo-nasdaq-stocks-nvidia-amodei-6565741）",
+          "entities": [
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            },
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Dario Amodei",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4114799210874626",
+            "raw_ref": "reports/raw/2026-12-16-2100.json#candidates[22]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-2100/12_36kr.com_c38324e3.html",
+            "sha256": "17e6dada037ebc9e16be7e7b64b8f06ee4e22a3a10d28e2d6cc9969d8741220e",
+            "fetched_at": "2026-12-16T13:40:18.440Z"
+          }
+        },
+        {
+          "title": "The Verge 长测 AI 购物：能替你下单，但会被商家拦、被假价骗、被条款卡",
+          "meta": "The Verge · 2026-12-16 20:00",
+          "urls": [
+            "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
+          ],
+          "summary": "agent 能比价、加购、支付，但零售端风控把它当机器人拦；页面价与结算价不一致能直接骗过它；退换保修条款最容易踩坑。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "**分歧点只有一个：谁承担错误下单的责任**。Visa 在推凭证体系，Amazon 在收紧接口。机会在「给 agent 用的购物中间件」：价格核验、条款摘要、下单确认、失败回滚——不碰流量履约，只做可信执行层。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 CNBC+TNW，主题同报",
+          "publish_time": "2026-12-16 20:00",
+          "verify_note": "外部检索（CNBC 2026-11-27 报 AI 购物 agent 正被商家集体封禁; https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "Amazon",
+              "type": "企业"
+            },
+            {
+              "name": "Visa",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+            "raw_ref": "reports/raw/2026-12-16-2100.json#candidates[36]",
+            "source_id": "theverge",
+            "source_name": "The Verge"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-2100/13_www.theverge.com_bcc6d708.html",
+            "sha256": "fcddb8228f723d821fc8ca78738d8eab7883e3955b6bb7b16336cfcacf61668a",
+            "fetched_at": "2026-12-16T13:40:20.332Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "企业 Agent 的「权限纵深」会不会变成可采购的合规品类",
+      "text": "（SIG-20261216-2100-1，check 2027-01-15）：盯 AWS Trust in Depth 是否出独立计费产品、是否出现第三方 Agent 行为审计认证、招标是否写入权限边界与留痕条款。",
+      "sigId": "SIG-20261216-2100-1"
+    },
+    {
+      "lead": "机器人「技能层」与「VLA 重训」的路线之争",
+      "text": "（SIG-20261216-2100-2，check 2027-01-20）：OpenSauce 的零重训 100% 能否被独立复现、是否出现技能市场、π0.5 与 FastWAM 阵营是否反击；同期 Real2Worlds2Real 是否被大厂产品化。",
+      "sigId": "SIG-20261216-2100-2"
+    },
+    {
+      "lead": "存储厂与设备商的股权绑定会不会扩散",
+      "text": "（SIG-20261216-2100-3，check 2027-01-10）：长鑫香港认购中兴新 H 股之后，是否出现更多「以股权换产能优先权」的配售、DRAM/HBM 长约是否上移。",
+      "sigId": "SIG-20261216-2100-3"
+    },
+    {
+      "lead": "大厂开放权重从技术展示变成企业数据防火墙",
+      "text": "本期无 OpenAI／Anthropic 开放权重新动作，讨论集中在权限与审计 → 无实质进展，check 顺延至 2027-01-05。",
+      "sigId": "SIG-20261202-0900-1"
+    }
+  ],
+  "sourceStatus": [
+    "- openai：HTTP 403（连续 2 期），官方 RSS 直连被拒，本期无候选",
+    "- hn：curl 连接重置（Recv failure: Connection reset by peer），本期无社区源候选",
+    "- geekpark：HTTP 403 且解析 0 条",
+    "- caict：HTTP 412（WAF 间歇，按手册不改协议，下期自愈）"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-16-2100.json",
+    "evidence_file": "reports/raw/2026-12-16-2100.evidence.json",
+    "snapshot_dir": "archives/2026-12-16-2100/",
+    "raw_candidates": 125,
+    "matched": 13
+  }
+}
