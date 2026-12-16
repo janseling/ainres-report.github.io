@@ -1,0 +1,813 @@
+{
+  "id": "2026-12-16-1500",
+  "date": "2026-12-16",
+  "time": "15:00",
+  "title": "AI 情报 · 12-16 15:00 场",
+  "generatedAt": "2026-12-16T07:27:24.294Z",
+  "coverage": "2026-12-16 09:00 → 15:05（Asia/Shanghai）",
+  "notes": [
+    "本日 09:00 场已报 12 条，本期已去重（OpenAI 辣椒芯片、Goodfire、Copilot 8000 万、Gemini Mac computer use、比尔猜想、METR、AI-Hulud、Nemotron 3.5、英伟达暂停对华、Anthropic 内嵌评估者、NYT×Google、Allstate 均不重收）"
+  ],
+  "itemCount": 14,
+  "rawStats": {
+    "candidates": 161,
+    "selected": 14
+  },
+  "overview": [
+    "Jeff Dean 的 Discovery Loop 估值冲到 220 亿美元，AI for Science 成了当下最贵的叙事。",
+    "字节一天三动作：Seedance 2.6 发布、梁汝波定调坚定投入 AI、芯片高管施云峰出走做推理芯片。",
+    "欧盟拟立法禁止用 AI 单独裁人或处分员工，人事决定权必须留在人手里。",
+    "谷歌 Gemini Decision2 登顶决策模型榜，1 秒扫 100 份 PDF、速度快 42% 而价格不变。",
+    "国行 Apple 智能上线、Siri 接入阿里千问；Meta 把 Muse 智能体推进印度。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "Jeff Dean 的 Discovery Loop 估值冲到 220 亿美元，AI for Science 成了最贵的叙事",
+          "meta": "36氪 · 2026-12-16 14:48",
+          "urls": [
+            "https://36kr.com/p/4114541998360328"
+          ],
+          "summary": "这家由前谷歌首席科学家 Jeff Dean 创办的公司，正以约 220 亿美元估值谈新一轮融资；12 月初它刚以 12 亿美元种子轮起步，估值在两周内被抬了一个量级。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "AI for Science 从「论文叙事」变成「可定价资产」——资本愿意为「自动做科研」付溢价，但 220 亿对应的是尚未验证的产出曲线，泡沫与真需求并存。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "对创业者最直接的信号是「窄领域科研自动化」可被单独估值；做实验设计、文献推理、材料筛选的垂直工具，正被这类基座公司当作数据入口收购或合作。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+Business Insider",
+          "publish_time": "2026-12-16 14:48",
+          "event_time": "2026-12-16",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（Business Insider 2026-12-15 20:41 GMT 同报 220 亿美元估值; https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12）",
+          "entities": [
+            {
+              "name": "Discovery Loop",
+              "type": "企业"
+            },
+            {
+              "name": "Jeff Dean",
+              "type": "人物"
+            },
+            {
+              "name": "Google",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4114541998360328",
+            "raw_ref": "reports/raw/2026-12-16-1500.json#candidates[2]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-1500/01_36kr.com_7d44c3ee.html",
+            "sha256": "7f6757da335444ac4a33e7185157a5138eaee1b3ff5fbe317005b57227dcd4e3",
+            "fetched_at": "2026-12-16T07:22:19.529Z"
+          }
+        },
+        {
+          "title": "前智源具身模型负责人创业五个月，子午线光年拿下亿元种子轮，高瓴领投",
+          "meta": "36氪 · 2026-12-16 09:30",
+          "urls": [
+            "https://36kr.com/p/4113246622615299"
+          ],
+          "summary": "王鹏伟带队做「通用物理 AI 基座模型」，成立五个月即完成亿元级种子轮，高瓴创投领投，红杉中国、光源资本跟投。📌 跟踪回访 SIG-20261202-1500-2（资本从云端转向端侧物理 AI / 先进封装，check 2026-12-16）：**已兑现**——本期子午线光年亿元种子轮（端侧物理 AI 基座）＋美光 HBM 涨价预期（先进封装上游）双线同时出现，该信号可置 closed。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这是「端侧物理 AI」赛道在 12 月的第二笔亿元级下注，与 12-02 场记录的 OmAI 联汇形成连续样本——资本正把「把智能嵌进设备」当作独立主线。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "物理 AI 基座的护城河在数据与仿真闭环，不在模型结构；早期团队真正的壁垒是能否拿到真实机器人/产线的操作数据。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+机器人大讲堂",
+          "publish_time": "2026-12-16 09:30",
+          "event_time": "2026-12-15",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（机器人大讲堂 2026-12-15 09:03 GMT 同报亿元种子轮; https://news.qq.com/rain/a/20261216A06EJ500）",
+          "entities": [
+            {
+              "name": "子午线光年",
+              "type": "企业"
+            },
+            {
+              "name": "智源研究院",
+              "type": "机构"
+            },
+            {
+              "name": "高瓴创投",
+              "type": "机构"
+            },
+            {
+              "name": "红杉中国",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4113246622615299",
+            "raw_ref": "reports/raw/2026-12-16-1500.json#candidates[116]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-1500/02_36kr.com_e8430983.html",
+            "sha256": "14bb031bd43e5b6b4063b8409d5d1cc9bee5ae2b9f79e23e227a4b2f5187ea8c",
+            "fetched_at": "2026-12-16T07:22:19.730Z"
+          }
+        },
+        {
+          "title": "字节芯片核心高管施云峰将离职创业，押注 AF 分离架构的 AI 推理芯片",
+          "meta": "36氪 · 2026-12-16 10:32",
+          "urls": [
+            "https://36kr.com/p/4114288714925576"
+          ],
+          "summary": "字节芯片业务核心高管施云峰即将离职创业，方向是「AF 分离架构」的 AI 推理芯片，瞄准推理与大规模 agent 负载。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "推理芯片创业在 2026 年成了「大厂高管出走」的首选赛道——训练卡被英伟达锁死，推理侧还有架构创新的窗口与国产替代的政策红利。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "AF 分离（Attention/FFN 解耦）是绕开单卡显存墙的工程路线，若成立，中小团队可用更便宜的卡跑同等吞吐，这是最值得盯的技术赌注。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "人事变动"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·硬氪独家，新浪/证券之星为同源转述",
+          "publish_time": "2026-12-16 10:32",
+          "verify_note": "外部检索（新浪财经 2026-12-15 13:11 GMT 转述同一独家，无独立第二源; https://finance.sina.com.cn/roll/2026-12-16/doc-inkehysr1813836.shtml）",
+          "entities": [
+            {
+              "name": "字节跳动",
+              "type": "企业"
+            },
+            {
+              "name": "施云峰",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4114288714925576",
+            "raw_ref": "reports/raw/2026-12-16-1500.json#candidates[84]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-1500/03_36kr.com_fbf84555.html",
+            "sha256": "780fae8fd190ba4f59a880b5d087eb8a7cac62084604e959b6aa6bc3d03d4c4c",
+            "fetched_at": "2026-12-16T07:22:19.960Z"
+          }
+        },
+        {
+          "title": "字节 Seedance 2.6 正式发布，视频模型一周内集体换代，3.0 已在路上",
+          "meta": "爱范儿 · 2026-12-16 14:17",
+          "urls": [
+            "https://www.ifanr.com/1701883"
+          ],
+          "summary": "Seedance 2.6 主打「导演意图」可控与长视频生成，官方称是当前能力覆盖最全面、表现最均衡的一代；爱范儿称 3.0 已在路上。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "视频模型进入「一周一版」的军备竞赛，价格战已开打（财新同日报道各厂商集中发布并降价），短期利好内容生产方、挤压中小模型厂。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "短剧、广告、电商素材是最近的三条变现路径；真正的门槛从「能不能生成」转向「能不能按分镜稳定复现」，工作流工具比模型本身更值钱。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 爱范儿+腾讯新闻",
+          "publish_time": "2026-12-16 14:17",
+          "event_time": "2026-12-16",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（腾讯新闻 2026-12-15 15:40 GMT 同报发布并称新一代 SOTA; https://news.qq.com/rain/a/20261216A09ITT00）",
+          "entities": [
+            {
+              "name": "字节跳动",
+              "type": "企业"
+            },
+            {
+              "name": "Seedance",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.ifanr.com/1701883",
+            "raw_ref": "reports/raw/2026-12-16-1500.json#candidates[13]",
+            "source_id": "ifanr",
+            "source_name": "爱范儿"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-1500/04_www.ifanr.com_2384e209.html",
+            "sha256": "b428d192c06391ea8746599542d5cfa04b36b2001f31d8b2c3652d220856bf1a",
+            "fetched_at": "2026-12-16T07:22:20.073Z"
+          }
+        },
+        {
+          "title": "大摩：美光 HBM 售价明年有望翻倍，长约到期打开涨价窗口",
+          "meta": "36氪 · 2026-12-16 14:10",
+          "urls": [
+            "https://36kr.com/p/4114504156153350"
+          ],
+          "summary": "摩根士丹利判断，随着长约到期，美光 HBM 售价明年有望翻倍，存储进入新一轮涨价周期。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "HBM 是 AI 算力最硬的瓶颈之一，涨价直接推高推理成本；对下游是成本压力，对存储链是确定性利润，二级市场的「算力硬件」板块今日已走强。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "推理成本上行会加速端侧/小模型/量化替代——省显存的推理优化、KV Cache 压缩是被涨价直接催生的采购品类。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 财联社+新浪财经+搜狐",
+          "publish_time": "2026-12-16 14:10",
+          "verify_note": "外部检索（新浪财经 2026-12-15 16:00 GMT 同报大摩预测; https://finance.sina.com.cn/roll/2026-12-16/doc-inkeieyq6965063.shtml）",
+          "entities": [
+            {
+              "name": "美光",
+              "type": "企业"
+            },
+            {
+              "name": "摩根士丹利",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4114504156153350",
+            "raw_ref": "reports/raw/2026-12-16-1500.json#candidates[17]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-1500/05_36kr.com_bfa6569d.html",
+            "sha256": "88ee8d718c335e635edeb502c07a690edde9893afa8b1b734338804fd01a8317",
+            "fetched_at": "2026-12-16T07:22:20.272Z"
+          }
+        },
+        {
+          "title": "梁汝波定调：字节坚定投入 AI，把模型能力转化为客户的创造力",
+          "meta": "36氪 · 2026-12-16 14:41",
+          "urls": [
+            "https://36kr.com/p/4114534380504578"
+          ],
+          "summary": "梁汝波在内部场合表态「坚定投入 AI」，并披露豆包工作日活 1200 万、飞书+豆包工作 ARR 破 65 亿；同时澄清视频生成仅占推理 Token 的 1.4%，不挤占大模型算力。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这是对「字节把算力砸向爽剧」质疑的正面回应——用 1.4% 的数字把视频生成与基座训练切割，稳住「大模型优先」的叙事。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "65 亿 ARR 说明「办公 + 助手」是国内最先跑通付费的场景，做企业侧 agent 绕不开飞书/豆包的入口竞争。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 腾讯新闻+搜狐+智东西",
+          "publish_time": "2026-12-16 14:41",
+          "event_time": "2026-12-16",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（腾讯新闻 2026-12-15 16:48 GMT 同报表态; https://news.qq.com/rain/a/20261216A0A9XG00）",
+          "entities": [
+            {
+              "name": "字节跳动",
+              "type": "企业"
+            },
+            {
+              "name": "梁汝波",
+              "type": "人物"
+            },
+            {
+              "name": "豆包",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4114534380504578",
+            "raw_ref": "reports/raw/2026-12-16-1500.json#candidates[4]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-1500/06_36kr.com_eb45205f.html",
+            "sha256": "48f2c8756d825b98814f0ccb5ddf273f1095b4d42ce3b1dc49eea08084bdc201",
+            "fetched_at": "2026-12-16T07:22:20.510Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "谷歌 Gemini Decision2 登顶决策模型榜：1 秒扫 100 份 PDF，速度快 42% 而价格不变",
+          "meta": "36氪 · 2026-12-16 11:10",
+          "urls": [
+            "https://36kr.com/p/4114307404908039"
+          ],
+          "summary": "谷歌新一代决策模型在文档理解类基准登顶，主打超长文档批量扫描与结构化决策输出，速度提升 42% 而 API 价格不变。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "决策模型（Decision Model）正从「聊天」转向「批量结构化判断」，这是 RAG 与文档自动化的直接替代品；速度与价格同时优化，意味着单位决策成本在快速下降。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·性能数字未获第二源",
+          "publish_time": "2026-12-16 11:10",
+          "verify_note": "外部检索（MSN 财经 2026-12-15 22:00 GMT 提及 Gemini Decision2 发布，42%/100份PDF 数字仅 36氪 单源; https://www.msn.cn/zh-cn/money/%E9%80%9A%E7%94%A8/%E8%BD%AF%E4%BB%B6etf%E9%B9%8F%E5%8D%8E-560790-%E7%A7%91%E5%88%9Baietf%E9%B9%8F%E5%8D%8E-589090-%E6%A0%87%E7%9A%84%E6%8C%87%E6%95%B0%E5%9D%87%E7%BA%A2%E7%9B%98%E5%90%91%E4%B8%8A-%E8%B0%B7%E6%AD%8C%E6%8E%A8%E5%87%BA%E5%89%8D%E6%B2%BF%E5%86%B3%E7%AD%96%E6%A8%A1%E5%9E%8Bgemini-decision2/ar-AA2jEIzx）",
+          "entities": [
+            {
+              "name": "Google",
+              "type": "企业"
+            },
+            {
+              "name": "Gemini",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4114307404908039",
+            "raw_ref": "reports/raw/2026-12-16-1500.json#candidates[72]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-1500/07_36kr.com_06e6f354.html",
+            "sha256": "cbaf74b1eac7f64be4b64633c083e539d625e0cf0afbba966bd7efd06bed948a",
+            "fetched_at": "2026-12-16T07:22:20.755Z"
+          }
+        },
+        {
+          "title": "MiniMax M4 论文自曝 MSA2 架构：在算力与显存双受限下继续把模型做聪明",
+          "meta": "新智元 · 2026-12-16 14:23",
+          "urls": [
+            "https://m.sohu.com/a/1115590100_473283"
+          ],
+          "summary": "MiniMax 在 M4 论文中公开 MSA2 架构，核心是在算力与显存受限条件下提升有效容量，官方称实现「全架构突破」。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "国产模型在「卡不够」的约束下被迫做架构创新，MSA2 若可复现，对同等硬件跑更大上下文有直接价值——这是被出口管制逼出来的工程红利。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 新智元+腾讯新闻",
+          "publish_time": "2026-12-16 14:23",
+          "verify_note": "外部检索（腾讯新闻 2026-12-15 15:48 GMT 独立解读 MSA2 架构; https://news.qq.com/rain/a/20261215A0G62200）",
+          "entities": [
+            {
+              "name": "MiniMax",
+              "type": "企业"
+            },
+            {
+              "name": "MiniMax M4",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1115590100_473283",
+            "raw_ref": "reports/raw/2026-12-16-1500.json#candidates[9]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-1500/08_m.sohu.com_eb5847b7.html",
+            "sha256": "feb1be0ea00f93028877050f8de512656aaa7a3105f60722846e3c55a2a3a6ad",
+            "fetched_at": "2026-12-16T07:22:20.943Z"
+          }
+        },
+        {
+          "title": "ATTUNER：让 Agent 上下文不必每次重读，直读现成 Skill 与记忆 KV Cache",
+          "meta": "机器之心 · 2026-12-16 10:40",
+          "urls": [
+            "https://m.sohu.com/a/1115468781_129720"
+          ],
+          "summary": "机器之心介绍 ATTUNER 方法：agent 可直接复用现成 Skill 与记忆的 KV Cache，避免每轮重读上下文，降低长会话的推理开销。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "这是「agent 记忆」从工程技巧走向可复用组件的信号；若被主流框架吸收，长任务 agent 的 token 成本会显著下降，直接影响按 token 计费的商业模式。"
+            }
+          ],
+          "source_tier": null,
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-16 10:40",
+          "verify_note": "未见独立来源(外查 12-16)",
+          "entities": [
+            {
+              "name": "ATTUNER",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1115468781_129720",
+            "raw_ref": "reports/raw/2026-12-16-1500.json#candidates[80]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-1500/09_m.sohu.com_4261dad7.html",
+            "sha256": "98721545018fb1350c3e1ad669a0441a0813a4275a6d226c189fe5eda4372fa9",
+            "fetched_at": "2026-12-16T07:22:21.139Z"
+          }
+        },
+        {
+          "title": "OpenAI Skydive 刚发布就被逆向，GitHub 项目光速 6.3k 星",
+          "meta": "36氪 · 2026-12-16 09:37",
+          "urls": [
+            "https://36kr.com/p/4114212328785665"
+          ],
+          "summary": "OpenAI 的 Skydive（语音实时操控电脑）发布不到一天即被社区逆向，相关 GitHub 项目迅速冲到 6.3k 星。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "桌面操控能力一旦被逆向，护城河就从「模型」退到「分发与合规」——纯能力型产品窗口期极短。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·逆向细节未获第二源",
+          "publish_time": "2026-12-16 09:37",
+          "event_time": "2026-12-15",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（PCMarket HK 2026-12-15 01:37 GMT 同报 Skydive 发布，逆向与星数仅 36氪 单源; https://www.pcmarket.com.hk/openai-skydive-realtime-voice-computer-control/）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "Skydive",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4114212328785665",
+            "raw_ref": "reports/raw/2026-12-16-1500.json#candidates[110]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-1500/10_36kr.com_1aec48fb.html",
+            "sha256": "ffdd6d82b6d62fdf37e3f9a69ae35a40dcf1a2fbafbd23beebb1adcd971f0a4f",
+            "fetched_at": "2026-12-16T07:22:21.385Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "icon": "🏛️",
+      "title": "政策监管",
+      "items": [
+        {
+          "title": "欧盟拟立法禁止用 AI 单独裁人或处分员工，人事决定权必须留在人手里",
+          "meta": "36氪 · 2026-12-16 14:30",
+          "urls": [
+            "https://36kr.com/p/4114523948303875"
+          ],
+          "summary": "欧盟委员会在「优质就业法案」（Quality Jobs Act）草案中提出：禁止仅凭算法做出解雇或重大纪律决定，人事决定权须由人类保留，并拟写入「离线权」。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这是 AI 治理从「内容合规」转向「劳动决策合规」的分水岭——HR 科技、绩效评估、排班调度类 SaaS 将被迫加「人类复核」环节，合规成本上升但审计/留痕产品受益。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "面向欧洲的 HR AI 需提前设计「人类在环」证据链；合规审计、决策日志、可解释性报告工具是直接受益方。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 Le Monde+Politico+CNBC",
+          "publish_time": "2026-12-16 14:30",
+          "event_time": "2026-12-15",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（Le Monde 2026-12-15 08:19 GMT 同报提案; https://www.lemonde.fr/en/pixels/article/2026/12/15/eu-proposes-banning-ai-from-firing-workers_6804580_13.html）",
+          "entities": [
+            {
+              "name": "欧盟委员会",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4114523948303875",
+            "raw_ref": "reports/raw/2026-12-16-1500.json#candidates[7]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-1500/11_36kr.com_cfa3d663.html",
+            "sha256": "8476cb6e3eb261cbc35f246b6e9efcc5c41664c8cb42bd6ba3f2f973cfebde05",
+            "fetched_at": "2026-12-16T07:22:21.587Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "Meta 把 Muse 智能体推进印度，几天前刚把竞品 agent 赶出 WhatsApp",
+          "meta": "36氪 · 2026-12-16 13:53",
+          "urls": [
+            "https://36kr.com/p/4114480967649026"
+          ],
+          "summary": "Meta 在印度上线 Muse AI 智能体（含 WhatsApp 入口与订阅档），时点紧随其把竞品 agent 清出 WhatsApp 之后；英国 CMA 已就封禁 Instinct 一事要求 WhatsApp 开放。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "平台「既做裁判又做选手」的模式在印度重演——先用规则清场、再推自家 agent，这是分发权变现的最直接样本。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "第三方 agent 在超级 App 内空间被压缩，绕开平台做独立入口（浏览器、桌面、硬件）的价值反而上升。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 TechCrunch+Reuters+Business Standard",
+          "publish_time": "2026-12-16 13:53",
+          "event_time": "2026-12-16",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（Business Standard 2026-12-15 22:16 GMT 同报 Muse 印度上线与订阅档; https://www.business-standard.com/technology/tech-news/meta-launches-muse-ai-agent-in-india-what-it-can-do-subscription-plans-126121600360_1.html）",
+          "entities": [
+            {
+              "name": "Meta",
+              "type": "企业"
+            },
+            {
+              "name": "Muse",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4114480967649026",
+            "raw_ref": "reports/raw/2026-12-16-1500.json#candidates[22]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-1500/12_36kr.com_b6f2530a.html",
+            "sha256": "79092c0bd387c86144a8f253de331f45941adb1af2d085844dd6a9d0c41e4182",
+            "fetched_at": "2026-12-16T07:22:21.823Z"
+          }
+        },
+        {
+          "title": "国行 Apple 智能正式上线，Siri 直接调用阿里千问",
+          "meta": "36氪 · 2026-12-16 09:39",
+          "urls": [
+            "https://36kr.com/p/4113604189640580"
+          ],
+          "summary": "国行 Apple 智能正式上线，Siri 可调用阿里千问，覆盖 iPhone 15 Pro 起的多设备；实测评价「一半欢喜一半忧」。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "苹果在中国选择「本地模型供应商」而非自建，等于把入口让给阿里——这是国产模型拿到的最大的 C 端分发场景，也是阿里云 to C 的关键筹码。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "国行 AI 能力边界由千问决定，围绕 Siri 的快捷指令与场景插件会迎来一波适配需求。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 腾讯新闻+搜狐+爱范儿",
+          "publish_time": "2026-12-16 09:39",
+          "event_time": "2026-12-15",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（腾讯新闻 2026-12-14 23:03 GMT 同报国行 AI 上线、千问接入 Siri; https://news.qq.com/rain/a/20261215A04PQF00）",
+          "entities": [
+            {
+              "name": "Apple",
+              "type": "企业"
+            },
+            {
+              "name": "阿里巴巴",
+              "type": "企业"
+            },
+            {
+              "name": "千问",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4113604189640580",
+            "raw_ref": "reports/raw/2026-12-16-1500.json#candidates[109]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-1500/13_36kr.com_0379ea5e.html",
+            "sha256": "886794080370c07875ad49e8528fbbb321d33372145fd4b694dc0601797e96a0",
+            "fetched_at": "2026-12-16T07:22:22.001Z"
+          }
+        },
+        {
+          "title": "ChatGPT 重大改版：Chat 与 Work 合二为一，额度与 Codex 共用",
+          "meta": "36氪 · 2026-12-16 09:40",
+          "urls": [
+            "https://36kr.com/p/4113327277999622"
+          ],
+          "summary": "ChatGPT 上线重大改版，把 Chat 与 Work 合并为统一入口，额度与 Codex 共用。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "把「聊天」与「干活」合并，是 OpenAI 把订阅从「问答工具」推向「工作台」的关键一步，直接对标微软 Copilot 与各类办公 agent。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "额度共用让重度用户更快触顶，第三方「额度管理/成本优化」中间层有生存空间。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·多站转述 36氪",
+          "publish_time": "2026-12-16 09:40",
+          "verify_note": "未见独立来源(外查 12-16)",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "ChatGPT",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4113327277999622",
+            "raw_ref": "reports/raw/2026-12-16-1500.json#candidates[108]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-16-1500/14_36kr.com_79d7da98.html",
+            "sha256": "a49aad8f8403cb691f7efebc9ae77948fab92acbf6887dd3bbb50b63c3ff3b90",
+            "fetched_at": "2026-12-16T07:22:22.216Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "AI for Science 的估值锚会不会被证",
+      "text": "AI for Science 的估值锚会不会被证伪（check 2026-12-30）——Discovery Loop 两周内从 12 亿种子轮到 220 亿估值。盯：是否有第三方复现其科研产出；下一轮是否被机构砍价；同类「自动科研」公司是否跟进抬价。",
+      "sigId": "SIG-20261216-1500-1"
+    },
+    {
+      "lead": "字节芯片人才外溢与 AF 分离推理芯片能否落地（",
+      "text": "字节芯片人才外溢与 AF 分离推理芯片能否落地（check 2027-01-15）——施云峰出走做 AF 分离架构推理芯片。盯：新公司融资与团队构成；AF 分离是否有可复现的吞吐数据；国产推理卡是否跟进该架构。",
+      "sigId": "SIG-20261216-1500-2"
+    },
+    {
+      "lead": "欧盟 Quality Jobs Act 的立法进",
+      "text": "欧盟 Quality Jobs Act 的立法进程与合规产品化（check 2027-03-31）——草案拟禁 AI 单独裁人。盯：是否进入正式立法程序；HR 科技厂商是否推出「人类在环」合规模块；是否出现决策审计类新品类。",
+      "sigId": "SIG-20261216-1500-3"
+    },
+    {
+      "lead": "国行 AI 的模型供应商格局（check 202",
+      "text": "国行 AI 的模型供应商格局（check 2027-01-30）——苹果选阿里千问做国行 Siri 底座。盯：其他外企（三星/特斯拉）在华是否同样选国产模型；千问是否借此拿到更多终端入口；是否出现「模型即入口」的排他协议。",
+      "sigId": "SIG-20261216-1500-4"
+    },
+    {
+      "lead": "模型厂从租云走向自持算力",
+      "text": "本期施云峰创业属「推理芯片创业」而非模型厂自建算力，Anthropic/Google/字节无自建定制芯片公告 → 无实质进展，check 顺延至 2026-12-30。",
+      "sigId": "SIG-20261202-1500-1"
+    }
+  ],
+  "sourceStatus": [
+    "- caict（中国信通院）：DOWN，curl 超时 25s 无响应（WAF 间歇，下期自愈，勿改协议）。",
+    "- geekpark（极客公园）：HTTP 403，parse 0 条。",
+    "- openai（官方 RSS）：HTTP 403，parse 0 条（本期 OpenAI 条目由 36氪/爱范儿等二手源覆盖）。",
+    "- arxiv（cs.AI）：HTTP 403，parse 0 条。",
+    "- hn（Hacker News）：curl 超时 25s，parse 0 条。",
+    "- 其余源正常；kr36 42 条、anthropic 22 条、reddit 74 条、gh-trending 11 条为本次主力。"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-16-1500.json",
+    "evidence_file": "reports/raw/2026-12-16-1500.evidence.json",
+    "snapshot_dir": "archives/2026-12-16-1500/",
+    "raw_candidates": 137,
+    "matched": 14
+  }
+}

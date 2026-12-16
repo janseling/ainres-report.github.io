@@ -1,6 +1,32 @@
 {
-  "count": 232,
+  "count": 233,
   "reports": [
+    {
+      "id": "2026-12-16-1500",
+      "date": "2026-12-16",
+      "time": "15:00",
+      "title": "AI 情报 · 12-16 15:00 场",
+      "itemCount": 14,
+      "coverage": "2026-12-16 09:00 → 15:05（Asia/Shanghai）",
+      "note": "本日 09:00 场已报 12 条，本期已去重（OpenAI 辣椒芯片、Goodfire、Copilot 8000 万、Gemini Mac computer use、比尔猜想、METR、AI-Hulud、Nemotron 3.5、英伟达暂停对华、Anthropic 内嵌评估者、NYT×Google、Allstate 均不重收）",
+      "overview": [
+        "Jeff Dean 的 Discovery Loop 估值冲到 220 亿美元，AI for Science 成了当下最贵的叙事。",
+        "字节一天三动作：Seedance 2.6 发布、梁汝波定调坚定投入 AI、芯片高管施云峰出走做推理芯片。",
+        "欧盟拟立法禁止用 AI 单独裁人或处分员工，人事决定权必须留在人手里。",
+        "谷歌 Gemini Decision2 登顶决策模型榜，1 秒扫 100 份 PDF、速度快 42% 而价格不变。",
+        "国行 Apple 智能上线、Siri 接入阿里千问；Meta 把 Muse 智能体推进印度。"
+      ],
+      "sectionCounts": {
+        "product": 6,
+        "tech": 4,
+        "policy": 1,
+        "industry": 3
+      },
+      "rawStats": {
+        "candidates": 161,
+        "selected": 14
+      }
+    },
     {
       "id": "2026-12-16-0900",
       "date": "2026-12-16",
