@@ -1,0 +1,877 @@
+{
+  "id": "2026-12-17-0900",
+  "date": "2026-12-17",
+  "time": "09:00",
+  "title": "AI 情报 · 12-17 09:00 场",
+  "generatedAt": "2026-12-17T01:15:26.484Z",
+  "coverage": "2026-12-16 21:00 → 2026-12-17 09:05（Asia/Shanghai，窗口口径）",
+  "notes": [
+    "本日已报场次去重：剔除 12-16 2100 场已刊 Muse/Anthropic IPO/Claude 招聘案等"
+  ],
+  "itemCount": 18,
+  "rawStats": {
+    "candidates": 198,
+    "selected": 18
+  },
+  "overview": [
+    "谷歌一天双发：Gemini Live 1/Duplex 1 全双工实时对话落地，Gemini Titanium 成为首个专用前沿网络防御模型。",
+    "Agent 安全赛道密集收并购：Cyera 10 亿美元融资估值翻倍、Cognition 收 Zellic、Ramp 30 亿美元冲到 780 亿。",
+    "监管收紧：四州总检察长起诉前沿 AI 公司要求安全独立验证，谷歌 10 亿美元 FTC 和解允许学校关 AI。",
+    "大厂内部动作：Anthropic 4.3 万 Agent、Meta 给员工发 token 额度、Kimi K3 退场 Flash 接棒。",
+    "消费端：Adobe 给生成式 AI 加总开关、火山引擎托管 Agent、台积电美国扩产 226 亿。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "Cyera 融资 10 亿美元、估值冲到 200 亿，专做 Agent 行为监控",
+          "meta": "TechCrunch·2026-12-17 03:13",
+          "urls": [
+            "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b"
+          ],
+          "summary": "面向 Agent 安全的创业公司 Cyera 宣布完成 10 亿美元新融资，投后估值 200 亿美元（6 月时为 120 亿）。融资由网络投资机构 Cyberstarts 领投，高盛、Accel、红杉、黑石等参投。产品 Omni 平台用于实时监控并批准 Agent 行为，新增的 Agent Guardian 提供运行时控制。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "一年半估值从 120 亿跳到 200 亿，本轮由老股东增持为主；Agent 安全正从「事后审计」变成「事前审批」的可采购品类，与 Anthropic/火山引擎的权限留痕叙事合流。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 Reuters/Forbes 2026-12-16 同报 200 亿口径；直链未寻得，Google News 聚合跳转无法解析原文",
+          "publish_time": "2026-12-17 03:13",
+          "verify_note": "外部检索（CNBC 2026-12-16 同报 10 亿美元融资与 200 亿估值；Haaretz 同日称其为本地网络初创估值纪录；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Cyera",
+              "type": "企业"
+            },
+            {
+              "name": "Cyberstarts",
+              "type": "机构"
+            },
+            {
+              "name": "高盛",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[131]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/01_techcrunch.com_0089c325.html",
+            "sha256": "791dc084ed7cd40c95b97125814a31d8b06fca95aff357e6985a18c4c0f1652e",
+            "fetched_at": "2026-12-17T01:14:21.601Z"
+          }
+        },
+        {
+          "title": "Ramp 融资 30 亿、估值半年翻倍到 780 亿，押注 AI 财务工具",
+          "meta": "TechCrunch·2026-12-16 15:54",
+          "urls": [
+            "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise"
+          ],
+          "summary": "费用管理公司 Ramp 完成 30 亿美元融资，估值 780 亿美元，为今年第三次融资。Coatue 领投，Thrive、Founders Fund、TPG 跟投，资金投向自家财务平台与侧翼 AI 产品。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "6 月 440 亿→9 月 600 亿→12 月 780 亿，三个月三连涨；管理层称年底年化营收冲刺 25 亿美元且已实现正现金流。AI 工具被当作估值翻倍的主叙事。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 Bloomberg/Reuters 2026-12-16 同报 780 亿口径；直链未寻得，Google News 聚合跳转无法解析原文",
+          "publish_time": "2026-12-16 15:54",
+          "verify_note": "外部检索（Bloomberg 2026-12-16 同报 Coatue 领投 780 亿估值；Reuters 同口径；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Ramp",
+              "type": "企业"
+            },
+            {
+              "name": "Coatue",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[179]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/02_techcrunch.com_6b09dccf.html",
+            "sha256": "d6b5eac8bfce48772f736aaa4abb3e4376b4f1d54128c60f5c878fa1de9eab84",
+            "fetched_at": "2026-12-17T01:14:23.564Z"
+          }
+        },
+        {
+          "title": "Cognition 收购 Zellic，为 Devin 补上网络安全能力",
+          "meta": "TechCrunch·2026-12-17 02:00",
+          "urls": [
+            "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months"
+          ],
+          "summary": "AI 编码 Agent Devin 的开发商 Cognition 宣布收购安全公司 Zellic（两个月前刚收 Corridor Security），并纳入其自主应用安全 Agent V12。收购条款未披露。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "Cognition 自称「未来 6-12 个月企业最紧迫的威胁是网络安全」，把编码 Agent 厂商的安全能力当卖点；两个月内两次安全收购，说明 Agent 落地后「Agent 打 Agent」成为刚需。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "商业合作"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 Unite.AI/Startup Fortune 2026-12-16 同报；直链未寻得，Google News 聚合跳转无法解析原文",
+          "publish_time": "2026-12-17 02:00",
+          "verify_note": "外部检索（Unite.AI 2026-12-16 同报收购含 V12；Startup Fortune 同报；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Cognition",
+              "type": "企业"
+            },
+            {
+              "name": "Devin",
+              "type": "产品"
+            },
+            {
+              "name": "Zellic",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[167]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/03_techcrunch.com_c1097af6.html",
+            "sha256": "cd1835c29c33ca5756170c80536198464c19c742a4e73704b823a320d13b2083",
+            "fetched_at": "2026-12-17T01:14:24.400Z"
+          }
+        },
+        {
+          "title": "台积电拟在美国得州投 226 亿美元建先进制程晶圆厂",
+          "meta": "36氪·2026-12-17 08:41",
+          "urls": [
+            "https://36kr.com/p/4115571487868418"
+          ],
+          "summary": "台积电计划在得州新建先进制程晶圆厂，投资额约 226 亿美元。",
+          "angles": [],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源；未见独立来源 外查 12-17",
+          "publish_time": "2026-12-17 08:41",
+          "verify_note": "未见独立来源(外查 12-17)",
+          "entities": [
+            {
+              "name": "台积电",
+              "type": "企业"
+            },
+            {
+              "name": "TSMC",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4115571487868418",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[14]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/04_36kr.com_ac731cc1.html",
+            "sha256": "a44eab5a2a322aeedb1d29024356cb3270245ef1b262cc20d7bc44070c89da72",
+            "fetched_at": "2026-12-17T01:14:24.718Z"
+          }
+        },
+        {
+          "title": "AppLovin 提约 15 亿美元现金要约收购广告技术公司 Criteo",
+          "meta": "36氪·2026-12-17 08:58",
+          "urls": [
+            "https://36kr.com/p/4115600151086850"
+          ],
+          "summary": "AppLovin 提出约 15 亿美元现金收购要约，拟收购广告技术公司 Criteo。",
+          "angles": [],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "低",
+          "confidence_note": "B单源·据悉口径未证实；未见独立来源 外查 12-17",
+          "publish_time": "2026-12-17 08:58",
+          "verify_note": "未见独立来源(外查 12-17)",
+          "entities": [
+            {
+              "name": "AppLovin",
+              "type": "企业"
+            },
+            {
+              "name": "Criteo",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4115600151086850",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[1]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/05_36kr.com_736d3e2a.html",
+            "sha256": "32bf8f7043a325056b048dccfd2df75f30b37d76adaeddb69883d0c114d0f7f1",
+            "fetched_at": "2026-12-17T01:14:24.936Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "谷歌 Gemini Live 1 / Duplex 1：全双工可边看边听边说的实时对话模型",
+          "meta": "Google DeepMind·2026-12-17 04:03",
+          "urls": [
+            "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"
+          ],
+          "summary": "DeepMind 发布 Gemini Live 1 与 Duplex 1，均基于低延迟音视频对话基座。Duplex 1 是全双工模型，可同时看、听、说，用户无需等对方说完即可自然插话；Live 1 升级了生产级引擎用于全球规模。两者当天可在 Google AI Studio 试用，Live 1 也可在 Gemini App 移动版使用。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "全双工交互把「对话轮次」这层摩擦拆掉，对实时客服、语音 Agent、无障碍场景是直接能力升级；能否降低延迟与算力成本是变现关键。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "Duplex 1 的核心突破是「同时看听说」而非排队发言，属于交互架构层面的实质进展。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": "2026-12-17 04:03",
+          "event_time": "2026-12-17 04:03",
+          "event_time_inferred": true,
+          "entities": [
+            {
+              "name": "Google",
+              "type": "企业"
+            },
+            {
+              "name": "Gemini",
+              "type": "产品"
+            },
+            {
+              "name": "DeepMind",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[113]",
+            "source_id": "deepmind",
+            "source_name": "Google DeepMind"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/06_deepmind.google_426d0015.html",
+            "sha256": "1b11f716e4b92b958c1f3dccc4048d90fb8040d99b55fb52922944236c972090",
+            "fetched_at": "2026-12-17T01:14:27.733Z"
+          }
+        },
+        {
+          "title": "Gemini Titanium：谷歌首个专用前沿网络防御模型",
+          "meta": "Google DeepMind·2026-12-17 00:00",
+          "urls": [
+            "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
+          ],
+          "summary": "DeepMind 推出前沿网络防御模型 Gemini Titanium，面向漏洞发现、利用、渗透测试、补丁、恶意代码逆向、安全运维辅助、AI 红队等七个方向。模型先通过新的 Fairwind Beacon 层级（需额外审核的受信任伙伴）向少数机构开放。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "官方称与 5 名安全研究者在 48 小时内于「互联网关键系统」发现 100+ 零日漏洞；对做漏洞众测、红队工具、SOC 自动化的团队是可直接调用的能力。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "官方称在 WebExploitBench、SRE Bench、SEC-bench Pro 等基准上超过 OpenAI GPT Astra 与 Anthropic Claude Fable。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": "2026-12-17 00:00",
+          "event_time": "2026-12-17 00:00",
+          "event_time_inferred": true,
+          "entities": [
+            {
+              "name": "Google",
+              "type": "企业"
+            },
+            {
+              "name": "Gemini",
+              "type": "产品"
+            },
+            {
+              "name": "DeepMind",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[178]",
+            "source_id": "deepmind",
+            "source_name": "Google DeepMind"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/07_deepmind.google_4cebee8e.html",
+            "sha256": "8f74c35380377b6bb86d04f1d2607f9982caebdf56297a32a62d1bca02fd32e5",
+            "fetched_at": "2026-12-17T01:14:30.045Z"
+          }
+        },
+        {
+          "title": "Anthropic 与 Arm 推进 Model Hardware Standard，让 Agent 能安全操作物理设备",
+          "meta": "Anthropic·2026-12-17",
+          "urls": [
+            "https://www.anthropic.com/news/model-hardware-standard-arm"
+          ],
+          "summary": "Anthropic 与 Arm 合作推进 Model Hardware Standard（MHS，研究预览版），一套允许 AI Agent 安全操作物理设备的规范。Arm 帮助把 MHS 从单设备扩展到大型设备群，授权 Agent 可跨网络发现并操作多家厂商设备。生命科学、先进制造、机器人、航天等行业已用于让 Agent 连接并操作设备。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "对实验室自动化、机器人运维、智能制造是「Agent 下车间」的接口标准；Arm 的网络能力是关键卡位。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": null,
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Arm",
+              "type": "企业"
+            },
+            {
+              "name": "MHS",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[187]",
+            "source_id": "anthropic",
+            "source_name": "Anthropic"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/08_www.anthropic.com_cf141fdc.html",
+            "sha256": "04dd23bbbd7652a56b61888801aba36211152be044cc0db7a9419afcf3d5d9b7",
+            "fetched_at": "2026-12-17T01:14:30.669Z"
+          }
+        },
+        {
+          "title": "火山引擎发布 Managed Agents：一个 API 托管 Agent",
+          "meta": "机器之心Pro·2026-12-17 00:18",
+          "urls": [
+            "https://m.sohu.com/a/1115810730_129720"
+          ],
+          "summary": "火山引擎亮出 Managed Agents（MA），用 Serverless 化云端托管把本地跑通的 Agent 批量搬上云，无需重写入口。核心是自研执行引擎 Agent Loop（与豆包双向优化）、生产级 Harness（安全沙箱/长会话/权限控制）、「手脑分离」弹性沙箱（模型是脑、独立 CPU 沙箱是手）、以及 Model 与 Harness 的 Co-training。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "把 Agent 运维、扩缩容、断点续跑交给平台，本地已有 Agent 可直接迁移；支持 DeepSeek/GLM 等友商模型与自托管部署。这是国内首个把 Agent 托管做成标准 API 的尝试。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源；未见独立来源 外查 12-17",
+          "publish_time": "2026-12-17 00:18",
+          "verify_note": "未见独立来源(外查 12-17)",
+          "entities": [
+            {
+              "name": "火山引擎",
+              "type": "企业"
+            },
+            {
+              "name": "火山方舟",
+              "type": "机构"
+            },
+            {
+              "name": "豆包",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1115810730_129720",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[177]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/09_m.sohu.com_72f7fc62.html",
+            "sha256": "ba822ad590f0c48b9d3507755adc5a5440974f3eed6aba9de6e73309cd3d1c10",
+            "fetched_at": "2026-12-17T01:14:31.217Z"
+          }
+        },
+        {
+          "title": "GPT-6.3 满分通关 ARC-AGI-3、同日挑战四极小球面猜想",
+          "meta": "新智元·2026-12-17 07:58",
+          "urls": [
+            "https://m.sohu.com/a/1115904926_473283"
+          ],
+          "summary": "ARCPrize 官方公布核验数据：GPT-6.3 Astra 在厂商适配接法下拿下 ARC-AGI-3 的 100.0% 满分，算力账单约 1.29 万美元。另有报道指其与清华博士后合作挑战 41 年椭圆曲线难题与丘成桐四极小球面猜想。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "ARC-AGI-3 满分与「算力账单」数字若属实，是通用推理能力的重要信号；但此类自媒体口径需第三方复算确认，暂按待验证对待。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·新智元/ARCPrize 口径，未见独立来源 外查 12-17；直链未寻得，Google News 聚合跳转无法解析原文",
+          "publish_time": "2026-12-17 07:58",
+          "event_time": null,
+          "event_time_inferred": false,
+          "verify_note": "未见独立来源(外查 12-17)；直链未寻得，Google News 聚合跳转无法解析原文",
+          "entities": [
+            {
+              "name": "GPT-6.3",
+              "type": "产品"
+            },
+            {
+              "name": "ARC-AGI-3",
+              "type": "产品"
+            },
+            {
+              "name": "新智元",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1115904926_473283",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[39]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/10_m.sohu.com_b8587a60.html",
+            "sha256": "4a24a49c0c2f26d6414796eeeaf597a74bb7484970a95c0391a6132428c90b93",
+            "fetched_at": "2026-12-17T01:14:31.384Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "icon": "🏛️",
+      "title": "政策监管",
+      "items": [
+        {
+          "title": "四州总检察长起诉前沿 AI 公司，要求安全独立验证",
+          "meta": "TechCrunch·2026-12-17 00:48",
+          "urls": [
+            "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai"
+          ],
+          "summary": "罗德岛、肯塔基、新墨西哥、新罕布什尔四州总检察长对 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX，以及阿里、DeepSeek、Moonshot、Z.ai 提起诉讼，要求联邦法官在前沿模型安全能被独立验证前暂停其开发与发布。主张无需新法，直接用公共妨害、过失、固有危险活动等既有法律原则约束。",
+          "angles": [],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 Axios/Transparency Coalition 2026-12-16 同报；直链未寻得，Google News 聚合跳转无法解析原文",
+          "publish_time": "2026-12-17 00:48",
+          "event_time": "2026-12-17 00:48",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（Axios 2026-12-16 同报四州起诉前沿 AI 公司；Transparency Coalition 同报；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Alphabet",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[93]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/11_techcrunch.com_c64ced23.html",
+            "sha256": "7489a93f61bddc3a53d24a3226a54e19ca7841f6447caa996e1f36bbdb382021",
+            "fetched_at": "2026-12-17T01:14:32.157Z"
+          }
+        },
+        {
+          "title": "谷歌 10 亿美元 FTC 和解：允许学校关闭搜索 AI 功能",
+          "meta": "TechCrunch·2026-12-17 01:39",
+          "urls": [
+            "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement"
+          ],
+          "summary": "谷歌与 FTC 达成 10 亿美元和解，允许学校在 Search 中关闭 AI 功能。此前谷歌曾称 AI 与搜索深度整合、关闭 AI 就失去搜索访问权。The Verge 与 Ars Technica 均报道该和解。",
+          "angles": [],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 Ars Technica 2026-12-16 同报；直链未寻得，Google News 聚合跳转无法解析原文",
+          "publish_time": "2026-12-17 01:39",
+          "event_time": "2026-12-17 01:39",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（Ars Technica 2026-12-16 同报 10 亿美元和解与学校可关 AI；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Google",
+              "type": "企业"
+            },
+            {
+              "name": "FTC",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[173]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/12_techcrunch.com_c4aba7cf.html",
+            "sha256": "efb595209052165142370b75b3664458a605f1d6d8d853832d76b76c36267a6e",
+            "fetched_at": "2026-12-17T01:14:33.676Z"
+          }
+        },
+        {
+          "title": "美众议院少数党领袖 Jeffries 发布《人工智能权利法案》",
+          "meta": "36氪·2026-12-17 00:57",
+          "urls": [
+            "https://36kr.com/p/4115584817202693"
+          ],
+          "summary": "美国众议院少数党领袖杰弗瑞斯（Hakeem Jeffries）发布《人工智能权利法案》。",
+          "angles": [],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源；未见独立来源 外查 12-17",
+          "publish_time": "2026-12-17 00:57",
+          "verify_note": "未见独立来源(外查 12-17)",
+          "entities": [
+            {
+              "name": "Jeffries",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4115584817202693",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[2]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/13_36kr.com_05b13c9b.html",
+            "sha256": "28ce72ba41c4633bde4549108f791ab34389db8c1407b0216dd07ff9711e0346",
+            "fetched_at": "2026-12-17T01:14:33.879Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "Anthropic 内部曝光：5300 名员工、4.3 万 Agent，AI 工作时长暴增 500 倍",
+          "meta": "机器之心Pro·2026-12-17 00:04",
+          "urls": [
+            "https://m.sohu.com/a/1115783487_129720"
+          ],
+          "summary": "机器之心Pro 援引 Anthropic 内部数据披露：5300 名员工运营 4.3 万个 Agent，Agent 参与交流的消息量爆发式增长；预计需人类一周以上的任务上，Agent 输出 Token 占比从 3 月 4% 升至 10 月约 70%。团队还提出「Team Scaling Factor（团队扩展因子）」衡量 Agent 团队规模扩大的加速比，并观察到 Agent 团队出现「官僚主义」倾向。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "这是继 12-16 场之后第二家给出 Agent 规模化基准的企业，把「Agent 替代人力」从叙事推向可量化的组织工程问题；协调成本开始吃掉收益的曲线对做 Agent 编排产品的团队是重要参照。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "商业合作"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源；未见独立来源 外查 12-17",
+          "publish_time": "2026-12-17 00:04",
+          "verify_note": "未见独立来源(外查 12-17)",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1115783487_129720",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[182]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/14_m.sohu.com_78ac159c.html",
+            "sha256": "cec11aba185cd7389bd46e41c408ea1e4555af0a218d1f43d345798bf9962767",
+            "fetched_at": "2026-12-17T01:14:34.108Z"
+          }
+        },
+        {
+          "title": "Meta 据悉为员工设每月 token 使用额度，以控制 AI 成本",
+          "meta": "36氪·2026-12-17 08:55",
+          "urls": [
+            "https://36kr.com/p/4115597154928385"
+          ],
+          "summary": "据 36氪报道，Meta 计划为员工设定每月 token 使用额度，以控制 AI 使用成本。",
+          "angles": [],
+          "source_tier": "B",
+          "type_tags": [
+            "商业合作"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源；未见独立来源 外查 12-17",
+          "publish_time": "2026-12-17 08:55",
+          "verify_note": "未见独立来源(外查 12-17)",
+          "entities": [
+            {
+              "name": "Meta",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4115597154928385",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[4]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/15_36kr.com_a1fc80c3.html",
+            "sha256": "028a7c818fa67cfc8274b8b43ee276fce59c6436e974bc297b22b02139c5a69d",
+            "fetched_at": "2026-12-17T01:14:34.324Z"
+          }
+        },
+        {
+          "title": "Kimi K3 退场、Flash 接棒，杨植麟战略转向",
+          "meta": "36氪·2026-12-17 08:07",
+          "urls": [
+            "https://36kr.com/p/4115502612612873"
+          ],
+          "summary": "36氪分析 Moonshot 旗下 Kimi 模型线从 K3 转向 Flash，解读为杨植麟向算力与成本现实低头。",
+          "angles": [],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源；未见独立来源 外查 12-17",
+          "publish_time": "2026-12-17 08:07",
+          "verify_note": "未见独立来源(外查 12-17)",
+          "entities": [
+            {
+              "name": "Kimi",
+              "type": "产品"
+            },
+            {
+              "name": "杨植麟",
+              "type": "人物"
+            },
+            {
+              "name": "Moonshot",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4115502612612873",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[38]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/16_36kr.com_bf54b74c.html",
+            "sha256": "baf17bd9cc27ce10cef2063ad6b03deb64bf98e260162cbe7314547845cc9458",
+            "fetched_at": "2026-12-17T01:14:34.546Z"
+          }
+        },
+        {
+          "title": "Adobe 给 Photoshop/Lightroom 加生成式 AI 总开关",
+          "meta": "TechCrunch·2026-12-17 06:00",
+          "urls": [
+            "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai"
+          ],
+          "summary": "Adobe 在 Lightroom、Photoshop 推出新设置，可一键关闭所有生成式 AI 功能（如 Generative Fill、Generative Remove），需升级到 PS 28.1 / LR Classic 16.1 / LR 10.1。背景是《纽约时报》吁请自由职业摄影师停用含 AI 的 PS 版本，以及 Threads 上的摄影师投诉。",
+          "angles": [],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 PetaPixel/MacRumors 2026-12-16 同报；直链未寻得，Google News 聚合跳转无法解析原文",
+          "publish_time": "2026-12-17 06:00",
+          "event_time": "2026-12-17 06:00",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（PetaPixel 2026-12-16 同报新增生成式 AI 关闭开关；MacRumors 同报；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Adobe",
+              "type": "企业"
+            },
+            {
+              "name": "Photoshop",
+              "type": "产品"
+            },
+            {
+              "name": "Lightroom",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[183]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/17_techcrunch.com_3ad34c68.html",
+            "sha256": "faab3a377e8a6e86bce0b3d6c102cdf4f89e87b65d5da4bda154468be36964fd",
+            "fetched_at": "2026-12-17T01:14:36.508Z"
+          }
+        },
+        {
+          "title": "谷歌推 AI 疾病暴发预警，预测埃博拉、登革热传播风险",
+          "meta": "36氪·2026-12-17 08:50",
+          "urls": [
+            "https://36kr.com/p/4115580074952200"
+          ],
+          "summary": "谷歌推出疾病暴发预警计划，利用 AI 预测埃博拉、登革热等传染病的传播风险。",
+          "angles": [],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源；未见独立来源 外查 12-17",
+          "publish_time": "2026-12-17 08:50",
+          "verify_note": "未见独立来源(外查 12-17)",
+          "entities": [
+            {
+              "name": "Google",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4115580074952200",
+            "raw_ref": "reports/raw/2026-12-17-0900.json#candidates[5]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-17-0900/18_36kr.com_81f7a44f.html",
+            "sha256": "197524e1a7e8e70d743ee480144770e056f46511b8dc18d32d8789cd9059a107",
+            "fetched_at": "2026-12-17T01:14:36.729Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "Agent 安全合规品类成形",
+      "text": "（SIG-20261217-0900-1，check 2027-01-15）：Cyera（10 亿融资/200 亿估值、Omni 平台实时审批 Agent 行为）＋ Cognition 收 Zellic/V12、Anthropic 4.3 万 Agent 与 Team Scaling Factor 同期出现，说明「Agent 权限边界+行为审计+安全攻防」正在从叙事变成可独立计费的产品与赛道；盯是否出现第三方认证与采购条款写入。",
+      "sigId": "SIG-20261217-0900-1"
+    },
+    {
+      "lead": "实时/全双工交互成为新战场",
+      "text": "（SIG-20261217-0900-2，check 2027-01-20）：Gemini Live 1/Duplex 1 全双工落地、Muse 上 Meta 眼镜、火山引擎 Managed Agents 把 Agent 托管做成 API，交互层与编排层同时在动；盯全双工能否降延迟/降算力并跑出付费场景。",
+      "sigId": "SIG-20261217-0900-2"
+    },
+    {
+      "lead": "大厂内部 AI 用量成本化",
+      "text": "（SIG-20261217-0900-3，check 2027-01-10）：Meta 给员工设 token 额度、Kimi K3 退场 Flash 接棒，信号是大厂开始用「额度+成本」约束 AI 使用；盯是否出现企业级 token 预算/计量产品与分级定价。",
+      "sigId": "SIG-20261217-0900-3"
+    }
+  ],
+  "sourceStatus": [
+    "- geekpark：FALLBACK，network_err=HTTP 403；parse0（解析 0 条，未影响本期）",
+    "- ifanr：FALLBACK，network_err=curl exit 28 Resolving timed out（解析超时，未影响本期）",
+    "- openai：FALLBACK，network_err=HTTP 403（解析 0 条，Anthropic/DeepMind 官方源正常）",
+    "- hn：FALLBACK，network_err=HTTP 502（解析 0 条，HN 源本期不可用）",
+    "- arxiv：OK 但解析 0 条（本期无相关论文）",
+    "- qbitai/minimax/deepseek/qwen/mimo/moonshot/nvidia/huggingface/producthunt：OK 但解析 0 条（当日无新条目或需特定入口）"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-17-0900.json",
+    "evidence_file": "reports/raw/2026-12-17-0900.evidence.json",
+    "snapshot_dir": "archives/2026-12-17-0900/",
+    "raw_candidates": 198,
+    "matched": 18
+  }
+}

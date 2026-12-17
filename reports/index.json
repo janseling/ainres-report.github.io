@@ -1,6 +1,32 @@
 {
-  "count": 234,
+  "count": 235,
   "reports": [
+    {
+      "id": "2026-12-17-0900",
+      "date": "2026-12-17",
+      "time": "09:00",
+      "title": "AI 情报 · 12-17 09:00 场",
+      "itemCount": 18,
+      "coverage": "2026-12-16 21:00 → 2026-12-17 09:05（Asia/Shanghai，窗口口径）",
+      "note": "本日已报场次去重：剔除 12-16 2100 场已刊 Muse/Anthropic IPO/Claude 招聘案等",
+      "overview": [
+        "谷歌一天双发：Gemini Live 1/Duplex 1 全双工实时对话落地，Gemini Titanium 成为首个专用前沿网络防御模型。",
+        "Agent 安全赛道密集收并购：Cyera 10 亿美元融资估值翻倍、Cognition 收 Zellic、Ramp 30 亿美元冲到 780 亿。",
+        "监管收紧：四州总检察长起诉前沿 AI 公司要求安全独立验证，谷歌 10 亿美元 FTC 和解允许学校关 AI。",
+        "大厂内部动作：Anthropic 4.3 万 Agent、Meta 给员工发 token 额度、Kimi K3 退场 Flash 接棒。",
+        "消费端：Adobe 给生成式 AI 加总开关、火山引擎托管 Agent、台积电美国扩产 226 亿。"
+      ],
+      "sectionCounts": {
+        "product": 5,
+        "tech": 5,
+        "policy": 3,
+        "industry": 5
+      },
+      "rawStats": {
+        "candidates": 198,
+        "selected": 18
+      }
+    },
     {
       "id": "2026-12-16-2100",
       "date": "2026-12-16",
