@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:26:20 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:09:16 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 12-17 21:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-12-17-2100.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-17-2100.html</guid>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 GMT</pubDate>
+      <description>开源阵营与华盛顿撞车：Jeff Dean、吴恩达领衔 75 人联署反对 TRACE 法案把模型下载变成身份证闸口。</description>
+    </item>
     <item>
       <title>AI 情报 · 12-17 15:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-12-17-1500.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-11-1500.html</guid>
       <pubDate>Fri, 11 Dec 2026 07:00:00 GMT</pubDate>
       <description>Anthropic 把 Claude Duet 从研究预览全量放开，取消排队、覆盖 150 多国，独立客户端挂 Opus 5.5。</description>
-    </item>
-    <item>
-      <title>AI 情报 · 12-11 09:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-12-11-0900.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-11-0900.html</guid>
-      <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Anthropic 把「自动化 AI 研发」风险从 low 上调为 uncertain，首次在官方文件里点名内部模型 Model 7。</description>
     </item>
   </channel>
 </rss>
