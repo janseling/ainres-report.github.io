@@ -1,6 +1,32 @@
 {
-  "count": 238,
+  "count": 239,
   "reports": [
+    {
+      "id": "2026-12-18-1500",
+      "date": "2026-12-18",
+      "time": "15:00",
+      "title": "AI 情报 · 12-18 15:00 场",
+      "itemCount": 14,
+      "coverage": "2026-12-18 09:00 → 2026-12-18 15:05（Asia/Shanghai）",
+      "note": "本日 0900 场已报 10 条（Claude 语音、Muse 语音、Lovable、Anthropic 生物猜想、Nemotron Decision、芯片走私立法、Mistral 双模型、Mercor 安全事件、Grok 诉讼），本期不重收",
+      "overview": [
+        "Thinking Machines 把「实时交互模型」Inkling 推入限量预览，距首次亮相七个月。",
+        "三星把德州投资抬到 1330 亿美元，再加三座晶圆厂，HBM 定制产能前置卡位。",
+        "铠侠 300 亿日元买回东芝菲律宾 SSD 组装厂，存储供应链内制化。",
+        "智源开源 OCDDE v0.1，把药物发现从「单构象预测」改成「系综采样+决策框架」。",
+        "Meta 路易斯安那 7 座燃气电厂获批，撞上刚生效的 BAAJA 新法。"
+      ],
+      "sectionCounts": {
+        "product": 5,
+        "tech": 4,
+        "policy": 2,
+        "industry": 3
+      },
+      "rawStats": {
+        "candidates": 56,
+        "selected": 14
+      }
+    },
     {
       "id": "2026-12-18-0900",
       "date": "2026-12-18",

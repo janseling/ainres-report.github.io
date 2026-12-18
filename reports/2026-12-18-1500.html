@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script defer src="/analytics.js?v=2"></script>
+<!-- SHARE-CARD:BEGIN publish_web.js 生成（会按期重生成，勿手改） -->
+<title>AI 情报 · 12-18 15:00 场</title>
+<meta name="description" content="Thinking Machines 把「实时交互模型」Inkling 推入限量预览，距首次亮相七个月。；三星把德州投资抬到 1330 亿美元，再加三座晶圆厂，HBM 定制产能前置卡位。；铠侠 300 亿日元买回东芝菲律宾 SSD 组装厂，存储供应链内制化。；智源开源 OCDDE v0.1，把药物发现从「单构象预测」改成「系综采样+决策框架」。；Meta 路易斯安那 7 座燃气电厂获批，撞上刚生效的 BAAJA 新法。">
+<meta property="og:title" content="AI 情报 · 12-18 15:00 场">
+<meta property="og:description" content="Thinking Machines 把「实时交互模型」Inkling 推入限量预览，距首次亮相七个月。；三星把德州投资抬到 1330 亿美元，再加三座晶圆厂，HBM 定制产能前置卡位。；铠侠 300 亿日元买回东芝菲律宾 SSD 组装厂，存储供应链内制化。；智源开源 OCDDE v0.1，把药物发现从「单构象预测」改成「系综采样+决策框架」。；Meta 路易斯安那 7 座燃气电厂获批，撞上刚生效的 BAAJA 新法。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ainews.im-max.com/reports/2026-12-18-1500.html">
+<meta property="og:image" content="https://ainews.im-max.com/icon.png">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="600">
+<meta property="og:site_name" content="AI 情报日报">
+<meta property="og:locale" content="zh_CN">
+<!-- SHARE-CARD:END -->
+<link rel="icon" href="/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="AI 情报日报" href="/rss.xml">
+<style>
+:root{
+  --bg:#0c0d10; --panel:#15171e; --panel2:#191c24;
+  --line:#262a33; --line2:#31353f;
+  --ink:#d8d5c9; --ink2:#a5a294; --dim:#77746a;
+  --amber:#e8a33d; --amber2:#f5c069; --green:#8cc07a; --red:#d0684f;
+  --steel:#8fb3d9; --lav:#b8a8d4;
+  --mono:ui-monospace,"SF Mono","JetBrains Mono","Cascadia Code",Menlo,Consolas,monospace;
+  --sans:-apple-system,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  background:
+    repeating-linear-gradient(0deg,transparent 0 2px,rgba(255,255,255,.008) 2px 4px),
+    radial-gradient(ellipse 120% 80% at 50% -10%,#13161e 0%,var(--bg) 58%);
+  color:var(--ink);font-family:var(--sans);min-height:100vh;font-size:14.5px;line-height:1.8;
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:var(--amber2);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* ==== top bar ==== */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(12,13,16,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar .in{max-width:1080px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:12px}
+.tb-brand{font-family:var(--mono);font-size:12px;letter-spacing:.16em;color:var(--dim);white-space:nowrap}
+.tb-logo{width:18px;height:18px;border-radius:4px;display:inline-block;vertical-align:-3px;margin-right:6px}
+.totop{position:fixed;right:18px;bottom:22px;width:40px;height:40px;border-radius:50%;background:#16181d;border:1px solid var(--line2);color:var(--ink2);display:none;align-items:center;justify-content:center;z-index:60;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.4);opacity:.78}
+.totop:hover{opacity:1;color:var(--amber);border-color:rgba(232,163,61,.45)}
+.totop.on{display:flex}
+.totop svg{width:16px;height:16px}
+.tb-brand b{color:var(--amber);font-weight:600}
+.topbar .in{position:relative}
+.tb-nav{display:flex;gap:8px;font-family:var(--mono);font-size:12px}
+.tb-nav a{color:var(--ink2);border:1px solid var(--line2);border-radius:999px;padding:3px 10px}
+.tb-nav a:hover{color:var(--amber)}
+.tb-nav a.srch{color:var(--amber2);border-color:rgba(232,163,61,.55);background:rgba(232,163,61,.07)}
+.tb-nav a:disabled{color:#3d4048;pointer-events:none}
+.tb-mode{margin-left:8px;font-family:var(--mono);font-size:12px;color:var(--amber);cursor:pointer;white-space:nowrap;user-select:none}
+.tb-mode:hover{text-decoration:underline;text-underline-offset:3px}
+.item{scroll-margin-top:64px}
+
+/* ==== masthead ==== */
+.masthead{padding:18px 0 14px;position:relative}
+.crumb{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.crumb .no{color:var(--amber)}
+.crumb.hline{align-items:baseline}
+.crumb.hline .title{margin:0;font-size:20px}
+.title{font-size:20px;font-weight:800;letter-spacing:.03em;margin:8px 0 2px;line-height:1.35}
+.cov{margin-top:10px;padding:5px 2px 5px 14px;border-left:3px solid var(--amber);background:none;color:var(--ink2);font-size:12.5px;line-height:1.7}
+
+/* ==== section nav ==== */
+.navchips{margin:14px 0 2px;display:flex;gap:7px;flex-wrap:wrap}
+.nchip{font-family:var(--mono);font-size:11.5px;color:var(--ink2);border:1px solid var(--line2);padding:4px 11px;border-radius:20px;text-decoration:none;transition:.2s}
+.nchip:hover{border-color:var(--amber);color:var(--amber);text-decoration:none}
+
+/* ==== sections & items ==== */
+section{margin-top:46px}
+.sec-h{display:flex;align-items:baseline;gap:12px;padding-bottom:8px;border-bottom:1px solid var(--line2);margin-bottom:4px;cursor:pointer;user-select:none}
+.sec-h .no{font-family:var(--mono);font-size:12px;color:var(--amber);letter-spacing:.1em}
+.sec-h h2{font-size:19px;font-weight:700;letter-spacing:.04em}
+.sec-h .n{font-family:var(--mono);font-size:11px;color:var(--dim);margin-left:auto}
+section.collapsed > :not(.sec-h){display:none}
+.sec-h::after{content:"▾";font-size:11px;color:var(--dim)}
+section.collapsed .sec-h::after{content:"▸"}
+.item{border-top:1px dashed var(--line);padding:16px 0 4px;margin:26px 0 10px;background:transparent;animation:up .45s cubic-bezier(.2,.7,.3,1) both;animation-delay:calc(var(--i,0)*.04s)}
+.item:first-of-type{border-top:none}
+.i-title{font-size:16px;font-weight:700;line-height:1.6}
+.i-title a{color:var(--ink)}
+.i-title a:hover{color:var(--amber2);text-decoration:none}
+.i-title .ext{font-size:12px;font-weight:700;color:var(--amber);margin-left:10px;font-family:var(--mono);border:1px solid rgba(232,163,61,.5);background:rgba(232,163,61,.08);padding:2px 10px;border-radius:12px;white-space:nowrap;vertical-align:2px}
+.i-title a.ext:hover{color:var(--amber);text-decoration:none}
+.i-meta{font-family:var(--mono);font-size:10.5px;color:var(--dim);margin-top:6px;letter-spacing:.03em}
+.i-summary{margin-top:12px;color:#d6dae1;font-size:13px;line-height:1.9}
+.i-summary .ent{color:var(--amber);text-decoration:none;border-bottom:1px solid rgba(232,163,61,.35)}
+.i-summary .ent:hover{border-bottom-color:rgba(232,163,61,.7)}
+.i-summary a{border-bottom:1px dotted var(--steel);color:var(--steel)}
+
+.angles{margin-top:0}
+.angle{border-left:2px solid var(--steel);padding:6px 0 2px 12px;margin-top:14px;border-radius:0;font-size:12.5px;line-height:1.85;color:var(--ink2)}
+.angle .tag{display:inline;color:var(--steel);font-family:var(--mono);font-size:10.5px;margin-right:6px;letter-spacing:.04em}
+.angle .txt{color:var(--ink2)}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.item{animation:none}}
+
+/* ==== v3 chips（类型/置信度/时间/实体） ==== */
+.i-v3{margin-top:9px;display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-family:var(--mono);font-size:10.5px;letter-spacing:.03em;padding:2.5px 8px;border-radius:3px;border:1px solid var(--line2);color:var(--ink2);display:inline-flex;align-items:center;gap:4px;line-height:1.5;white-space:nowrap}
+.chip i{font-style:normal;color:var(--dim)}
+.chip.t3{color:var(--amber2);border-color:rgba(232,163,61,.32);background:rgba(232,163,61,.06)}
+.chip.c3.hi{color:var(--green);border-color:rgba(140,192,122,.38)}
+.chip.c3.md{color:var(--amber2);border-color:rgba(232,163,61,.38)}
+.chip.c3.lo{color:var(--red);border-color:rgba(208,104,79,.42)}
+.chip.s3{color:var(--steel)}
+.chip.e3{color:var(--lav)}
+.i-verify{margin-top:10px;color:#7f9377;font-size:11.5px;font-family:var(--mono);line-height:1.85;overflow-wrap:anywhere}
+.i-verify a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+details.prov{margin-top:6px;font-family:var(--mono);font-size:10.5px;color:var(--dim)}
+details.prov summary{cursor:pointer;letter-spacing:.05em;user-select:none}
+details.prov summary:hover{color:var(--amber)}
+details.prov .prov-body{margin-top:5px;display:flex;flex-direction:column;gap:2px;line-height:1.7}
+details.prov .prov-body span{overflow-wrap:anywhere}
+
+
+/* ==== overview (速览) ==== */
+.ovlist{margin-top:12px}
+.ov-item{padding:6px 2px 6px 14px;margin:6px 0;color:var(--ink2);font-size:14px;line-height:1.72;border-left:3px solid var(--amber)}
+.ov-item.canjump{cursor:pointer}
+.ov-item.canjump:hover{color:var(--ink)}
+.jumptag{float:right;font-family:var(--mono);font-size:10.5px;color:var(--dim);opacity:.7;padding-left:12px}
+.sigtag{font-family:var(--mono);font-size:10.5px;color:var(--amber);border:1px solid rgba(232,163,61,.4);background:rgba(232,163,61,.07);padding:0 7px;border-radius:10px;margin-left:8px;white-space:nowrap;letter-spacing:.04em;vertical-align:1px}
+.siglink{color:var(--amber);text-decoration:none;border-bottom:1px solid rgba(232,163,61,.35)}
+.siglink:hover{border-bottom-color:rgba(232,163,61,.7)}
+.i-summary .siglink{color:var(--amber)}
+.ov-item[id^="sig-"]{scroll-margin-top:64px}
+
+/* ==== signals ==== */
+.signals{margin-top:14px}
+.sig{display:flex;gap:14px;padding:15px 2px;border-bottom:1px dashed var(--line)}
+.sig:last-child{border-bottom:none}
+.sig .sno{font-family:var(--mono);font-size:18px;color:var(--amber);flex:none;width:34px;font-weight:700;opacity:.9}
+.sig .body b{color:var(--ink);font-weight:700;display:block;margin-bottom:2px}
+.sig .body{color:var(--ink2);font-size:14px}
+
+.rawline{margin-top:14px;font-family:var(--mono);font-size:11px;color:#5a584f;letter-spacing:.04em}
+
+/* ==== pager ==== */
+.pager{margin:36px 0 10px;display:flex;gap:10px;justify-content:space-between;align-items:center}
+.pager a{display:block;padding:8px 10px;border:none;border-radius:0;font-family:var(--mono);font-size:12px;color:var(--ink2);transition:.2s}
+.pager a:hover{border-color:var(--amber);color:var(--amber);text-decoration:none}
+.pager a:disabled{color:#3d4048;border-color:var(--line);pointer-events:none}
+.pager .mid{font-family:var(--mono);font-size:11px;color:var(--dim)}
+
+.msg{padding:70px 0;text-align:center;color:var(--dim)}
+.msg h2{font-size:18px;color:var(--ink2);margin-bottom:10px}
+.foot{padding:20px 0 44px;border-top:1px solid var(--line);margin-top:40px;color:var(--dim);font-size:12px;font-family:var(--mono);display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
+.foot a{color:var(--dim)}
+.nv{display:flex;flex-wrap:wrap;align-items:center;font-family:var(--mono);font-size:12px;margin-left:auto}
+.nv a{color:var(--ink2);text-decoration:none;white-space:nowrap;padding:6px 8px;border-radius:6px}
+.nv a:hover{color:var(--amber)}
+.nv a.srch{color:var(--amber2)}
+.nv-btn{display:none;margin-left:auto;background:none;border:1px solid var(--line2);border-radius:6px;color:var(--ink2);font-size:15px;line-height:1;padding:4px 10px;cursor:pointer}
+@media(max-width:720px){
+.nv-btn{display:block}
+.nv{display:none;position:absolute;top:40px;right:0;left:auto;z-index:90;flex-direction:column;align-items:stretch;background:var(--panel);border:1px solid var(--line2);border-radius:8px;padding:8px;box-shadow:0 10px 28px rgba(0,0,0,.45);margin-left:0;min-width:200px}
+.nv.open{display:flex}
+.nv a{padding:8px 12px}
+.nv a:hover{background:rgba(232,163,61,.06)}
+}
+.foot a:last-child,.sfoot a:last-child{margin-left:auto}
+.fw-star{cursor:pointer;font-size:14px;line-height:1;color:var(--dim,#77746a);background:none;border:0;flex:none;padding:0 3px;transition:color .15s,transform .1s;display:inline-block}
+.fw-star:hover{color:var(--amber,#e8a33d);transform:scale(1.18)}
+.fw-star.fw-on{color:var(--amber,#e8a33d)}
+.fw-toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--panel,#15171e);border:1px solid var(--line2,#31353f);color:var(--ink2,#a5a294);font:11.5px/1.5 var(--mono,monospace);padding:10px 14px;border-radius:8px;box-shadow:0 10px 28px rgba(0,0,0,.45);z-index:96;opacity:.97;transition:opacity .5s;white-space:nowrap}
+.fw-toast.fw-out{opacity:0}
+@media(max-width:720px){.foot a[href*="github"],.sfoot a[href*="github"]{display:none}}
+</style>
+</head>
+<body>
+<script>window.__PAGE_DATA__={"rep":{"id":"2026-12-18-1500","date":"2026-12-18","time":"15:00","title":"AI 情报 · 12-18 15:00 场","generatedAt":"2026-12-18T07:25:22.910Z","coverage":"2026-12-18 09:00 → 2026-12-18 15:05（Asia/Shanghai）","notes":["本日 0900 场已报 10 条（Claude 语音、Muse 语音、Lovable、Anthropic 生物猜想、Nemotron Decision、芯片走私立法、Mistral 双模型、Mercor 安全事件、Grok 诉讼），本期不重收"],"itemCount":14,"rawStats":{"candidates":56,"selected":14},"overview":["Thinking Machines 把「实时交互模型」Inkling 推入限量预览，距首次亮相七个月。","三星把德州投资抬到 1330 亿美元，再加三座晶圆厂，HBM 定制产能前置卡位。","铠侠 300 亿日元买回东芝菲律宾 SSD 组装厂，存储供应链内制化。","智源开源 OCDDE v0.1，把药物发现从「单构象预测」改成「系综采样+决策框架」。","Meta 路易斯安那 7 座燃气电厂获批，撞上刚生效的 BAAJA 新法。"],"sections":[{"key":"product","icon":"📦","title":"产品发布 / 融资","items":[{"title":"Thinking Machines 把实时交互模型 Inkling 推入限量预览，距首次亮相七个月","meta":"TechCrunch·2026-12-18 09:32","urls":["https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it"],"summary":"Murati 团队的 Inkling Interaction 走「语音实时对话+低延迟打断」路线，先在美国开放免费预览，未公布定价与参数规模。","angles":[{"kind":"invest","icon":"💰","label":"投资/商业","text":"实时语音赛道已被 Meta Muse、Claude 语音、OpenAI 实时 API 三面夹击，以「免费预览」进场是先抢开发者心智再谈商业化。"},{"kind":"startup","icon":"🛠️","label":"产品/创业","text":"实时语音的门槛已从「模型能力」下移到「端到端延迟与打断体验」，这正是小团队可切的一层——做垂直场景的语音 Agent（客服、陪练、无障碍），不必自研底座。"}],"source_tier":"B","type_tags":["产品发布"],"confidence":"高","confidence_note":"双源佐证 TC+TechTimes","publish_time":"2026-12-18 09:32","verify_note":"外部检索（TechTimes 2026-12-18 00:00 同报限量预览：https://www.techtimes.vn/en/thinking-machines-launches-real-time-ai-model-inkling-interaction-in-limited-pre/）","entities":[{"name":"Thinking Machines Lab","type":"企业"},{"name":"Inkling","type":"产品"},{"name":"Mira Murati","type":"人物"}],"provenance":{"url":"https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it","raw_ref":"reports/raw/2026-12-18-1500.json#candidates[49]","source_id":"techcrunch","source_name":"TechCrunch"},"snapshot":{"file":"archives/2026-12-18-1500/01_techcrunch.com_2a479877.html","sha256":"025b543567be83aff95129b44328b0c5071a28bce9a4ca578b71dfac172e5262","fetched_at":"2026-12-18T07:23:14.207Z"},"summaryHtml":"Murati 团队的 \u003ca class=\"ent\" href=\"../search.html?e=Inkling\" title=\"Inkling · 实体检索\">Inkling\u003c/a> Interaction 走「语音实时对话+低延迟打断」路线，先在\u003ca class=\"ent\" href=\"../search.html?e=%E7%BE%8E%E5%9B%BD\" title=\"美国 · 实体检索\">美国\u003c/a>开放免费预览，未公布定价与参数规模。"},{"title":"三星把德州投资抬到 1330 亿美元，再加三座晶圆厂专供 HBM 与定制芯片","meta":"36氪·2026-12-18 14:27","urls":["https://36kr.com/p/4117352556417028"],"summary":"泰勒市原有两座厂扩至五座，新增产能指向 HBM 堆叠与客户定制逻辑芯片。","angles":[{"kind":"invest","icon":"💰","label":"投资/商业","text":"130 万亿韩元级别的资本开支，是存储厂对「AI 内存即瓶颈」的押注：谁先把 HBM 产能锁在客户身边，谁就拿到定价权。"},{"kind":"startup","icon":"🛠️","label":"产品/创业","text":"厂务自动化、良率 AI、设备预测性维护这类配套订单金额大、周期长，适合有工程能力的团队做分包。"}],"source_tier":"B","type_tags":["融资交易"],"confidence":"高","confidence_note":"双源佐证 36氪+CNBC","publish_time":"2026-12-18 14:27","event_time":"2026-12-16","event_time_inferred":true,"verify_note":"外部检索（CNBC 2026-12-16 15:15 报道三星追加三座厂：https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html）","entities":[{"name":"Samsung","type":"企业"},{"name":"Taylor","type":"机构"}],"provenance":{"url":"https://36kr.com/p/4117352556417028","raw_ref":"reports/raw/2026-12-18-1500.json#candidates[6]","source_id":"kr36","source_name":"36氪"},"snapshot":{"file":"archives/2026-12-18-1500/02_36kr.com_4f209f13.html","sha256":"cf3c5e700c1c1da1a7cd435b9521c5ccf972b4051f8ad37e52dbd6351dd7a16d","fetched_at":"2026-12-18T07:23:14.450Z"},"summaryHtml":"泰勒市原有两座厂扩至五座，新增产能指向 \u003ca class=\"ent\" href=\"../search.html?e=HBM\" title=\"HBM · 实体检索\">HBM\u003c/a> 堆叠与客户定制逻辑芯片。"},{"title":"铠侠 300 亿日元收购东芝菲律宾 SSD 组装厂，把组装环节收回自营","meta":"36氪·2026-12-18 13:04","urls":["https://36kr.com/p/4117259448078592"],"summary":"该厂原本为铠侠代工 SSD 组装，收购后组装产能与闪存产能同属一家。","angles":[{"kind":"invest","icon":"💰","label":"投资/商业","text":"AI 服务器对 eSSD 的拉动让存储厂重新重视「最后一公里」的毛利，内制化是把代工利润收回自己口袋。"},{"kind":"startup","icon":"🛠️","label":"产品/创业","text":"存储涨价周期里，做数据分层、冷热分离、向量库压缩的软件层，性价比窗口正在打开——硬件贵了，省硬件的软件就值钱。"}],"source_tier":"B","type_tags":["融资交易"],"confidence":"高","confidence_note":"双源佐证 36氪+Nikkei Asia","publish_time":"2026-12-18 13:04","verify_note":"外部检索（Nikkei Asia 2026-12-18 00:53 报道收购金额超 300 亿日元：https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom）","entities":[{"name":"Kioxia","type":"企业"},{"name":"Toshiba","type":"企业"}],"provenance":{"url":"https://36kr.com/p/4117259448078592","raw_ref":"reports/raw/2026-12-18-1500.json#candidates[20]","source_id":"kr36","source_name":"36氪"},"snapshot":{"file":"archives/2026-12-18-1500/03_36kr.com_79c6c139.html","sha256":"b3b05f239060d231c17c0040cd4e5dd2fb0fd263d43a6f91547721d53ed6bb9e","fetched_at":"2026-12-18T07:23:14.700Z"},"summaryHtml":"该厂原本为铠侠代工 SSD 组装，收购后组装产能与闪存产能同属一家。"},{"title":"光速创投在 Anthropic 上浮盈超 240 亿美元，下一笔重注押向企业 Agent","meta":"36氪·2026-12-18 11:59","urls":["https://36kr.com/p/4117153081575430"],"summary":"Anthropic 11 月 19 日敲钟，成立仅 5 年 9 个月；光速是其最大财务投资方，企业应用赛道早期项目已转向多智能体编排、ServiceNow 对标、AI 邮件入口。","angles":[{"kind":"invest","icon":"💰","label":"投资/商业","text":"头部 VC 的钱正在从「模型层」整体迁往「工作流层」，这是估值逻辑从参数规模切换到席位与 ARR 的信号。"},{"kind":"startup","icon":"🛠️","label":"产品/创业","text":"报告点名的三个早期方向（Agent 权限编排、跨系统任务执行、邮件入口）都是「薄壳+深集成」，国内同类还有空位。"}],"source_tier":"B","type_tags":["融资交易"],"confidence":"中","confidence_note":"B单源，240 亿浮盈口径未获独立确认","publish_time":"2026-12-18 11:59","event_time":"2026-11-19","event_time_inferred":false,"verify_note":"外部检索（Moneycontrol 2026-11-19 报道 Anthropic 上市最大赢家含早期 VC，未单独确认 240 亿浮盈数字：https://www.moneycontrol.com/news/business/ipo/the-biggest-winners-in-anthropic-s-landmark-public-offering-14084517.html）","entities":[{"name":"Lightspeed","type":"企业"},{"name":"Anthropic","type":"企业"}],"provenance":{"url":"https://36kr.com/p/4117153081575430","raw_ref":"reports/raw/2026-12-18-1500.json#candidates[27]","source_id":"kr36","source_name":"36氪"},"snapshot":{"file":"archives/2026-12-18-1500/04_36kr.com_3cb8f044.html","sha256":"d0efe6a5ac1486280a3b081903f3890b3776921179d6d802d87a70d8a67e854a","fetched_at":"2026-12-18T07:23:14.920Z"},"summaryHtml":"\u003ca class=\"ent\" href=\"../search.html?e=Anthropic\" title=\"Anthropic · 实体检索\">Anthropic\u003c/a> 11 月 19 日敲钟，成立仅 5 年 9 个月；光速是其最大财务投资方，企业应用赛道早期项目已转向多智能体编排、\u003ca class=\"ent\" href=\"../search.html?e=ServiceNow\" title=\"ServiceNow · 实体检索\">ServiceNow\u003c/a> 对标、\u003ca class=\"ent\" href=\"../search.html?e=AI\" title=\"AI · 实体检索\">AI\u003c/a> 邮件入口。"},{"title":"韩国批准向德州 AI 供电项目再汇 76 亿美元","meta":"36氪·2026-12-18 13:57","urls":["https://36kr.com/p/4117204060653832"],"summary":"这是韩国对美投资承诺的第二笔付款，标的为德州燃气发电项目。","angles":[{"kind":"invest","icon":"💰","label":"投资/商业","text":"算力竞争的外溢已从芯片扩到电网：AI 数据中心的瓶颈不再是 GPU，而是谁能签下长期供电合同。"},{"kind":"startup","icon":"🛠️","label":"产品/创业","text":"电力侧的机会在「并网排队管理」和「数据中心负荷调度软件」，属于典型的低关注度高毛利细分。"}],"source_tier":"B","type_tags":["融资交易"],"confidence":"高","confidence_note":"双源佐证 SCMP+JoongAng","publish_time":"2026-12-18 13:57","verify_note":"外部检索（SCMP 2026-12-18 03:54 报道韩方批准 76 亿美元：https://www.scmp.com/news/asia/east-asia/article/3378559/south-korea-approves-us76-billion-texas-power-plant-ahead-trump-talks）","entities":[{"name":"South Korea","type":"机构"}],"provenance":{"url":"https://36kr.com/p/4117204060653832","raw_ref":"reports/raw/2026-12-18-1500.json#candidates[13]","source_id":"kr36","source_name":"36氪"},"snapshot":{"file":"archives/2026-12-18-1500/05_36kr.com_712ffed8.html","sha256":"0aea5578c51d3de49b5e40aac8ed37b6953d6151c4c10c6724dd4bd60c2c6820","fetched_at":"2026-12-18T07:23:15.152Z"},"summaryHtml":"这是韩国对美投资承诺的第二笔付款，标的为德州燃气发电项目。"}]},{"key":"tech","icon":"🔬","title":"技术突破 / 模型进展","items":[{"title":"字节 Anew Labs 跑通湿实验 LLM 强化学习闭环，从头设计的环肽获实测活性","meta":"机器之心·2026-12-18 12:04","urls":["https://m.sohu.com/a/1116538193_129720"],"summary":"团队把高通量 mRNA Display 实验数据做成模型的学习环境，用 Agentic RL 训练 AnewMind，从随机氨基酸序列出发设计出可测活的环肽。","angles":[{"kind":"tech","icon":"⚡","label":"技术/可行性","text":"关键不在「生成分子」，而在把真实实验反馈接进训练回路——这意味着 AI4S 的瓶颈从算法转向「谁能拿到高通量湿实验数据」。"},{"kind":"startup","icon":"🛠️","label":"产品/创业","text":"湿实验数据即资产，拥有自动化实验平台的小团队对模型公司有议价权，可做数据授权而非卖软件。"}],"source_tier":null,"type_tags":["技术进展"],"confidence":"中","confidence_note":"B单源，未见独立来源","publish_time":"2026-12-18 12:04","verify_note":"未见独立来源(外查 12-18)","entities":[{"name":"ByteDance","type":"企业"},{"name":"Anew Labs","type":"机构"}],"provenance":{"url":"https://m.sohu.com/a/1116538193_129720","raw_ref":"reports/raw/2026-12-18-1500.json#candidates[26]","source_id":"sohu-jqzx","source_name":"机器之心Pro(搜狐同步)"},"snapshot":{"file":"archives/2026-12-18-1500/06_m.sohu.com_7e3c0b61.html","sha256":"f694e63d6ea231eeebe35095832a02c90f91a40daa436d6dcf054e71f9bedce2","fetched_at":"2026-12-18T07:23:15.308Z"},"summaryHtml":"团队把高通量 mRNA Display 实验数据做成模型的学习环境，用 Agentic RL 训练 AnewMind，从随机氨基酸序列出发设计出可测活的环肽。"},{"title":"上海交大、复旦逆向 Skydive 后开源双脑桌面智能体 Open Skydive","meta":"机器之心·2026-12-18 10:52","urls":["https://m.sohu.com/a/1116493301_129720"],"summary":"架构为「慢脑规划+快脑执行」，自研 4B 级快速决策模型 Valen-CUA-Preview 负责意图判断、目标定位与操作复核，全双工下持续接收语音与屏幕输入。","angles":[{"kind":"tech","icon":"⚡","label":"技术/可行性","text":"双脑拆分的价值是把「看得懂」和「点得准」解耦，4B 小模型扛实时性、大模型扛长程规划，是目前 CUA 最务实的工程解。"},{"kind":"startup","icon":"🛠️","label":"产品/创业","text":"开源桌面智能体可直接改造成垂直 RPA（财务对账、ERP 录入），比通用 Agent 更容易签单。"}],"source_tier":null,"type_tags":["技术进展"],"confidence":"中","confidence_note":"B单源，未见独立来源","publish_time":"2026-12-18 10:52","verify_note":"未见独立来源(外查 12-18)","entities":[{"name":"上海交通大学","type":"机构"},{"name":"复旦大学","type":"机构"},{"name":"Open Skydive","type":"产品"}],"provenance":{"url":"https://m.sohu.com/a/1116493301_129720","raw_ref":"reports/raw/2026-12-18-1500.json#candidates[39]","source_id":"sohu-jqzx","source_name":"机器之心Pro(搜狐同步)"},"snapshot":{"file":"archives/2026-12-18-1500/07_m.sohu.com_30969a2f.html","sha256":"c355687467c153a7d12d60631a650b26cf8f89b3a35b40eb111df5500833d86c","fetched_at":"2026-12-18T07:23:15.524Z"},"summaryHtml":"架构为「慢脑规划+快脑执行」，自研 4B 级快速决策模型 Valen-CUA-Preview 负责意图判断、目标定位与操作复核，全双工下持续接收语音与屏幕输入。"},{"title":"北大团队用 AOCI 索引技术登顶黎曼猜想形式化验证贡献榜，贡献者非数学专业","meta":"36氪·2026-12-18 10:18","urls":["https://36kr.com/p/4115976582072068"],"summary":"30 万行 Lean 代码、809 个文件、关联约 5.3 万个上游库文件，AOCI 把整仓压成模型单窗口可读的索引，让 Agent 先建全局认知再改代码，ID alkor2000 两周内从 50 名外升到第一。","angles":[{"kind":"tech","icon":"⚡","label":"技术/可行性","text":"这是「上下文工程」的一次硬验证——不改模型、不加参数，只改喂给模型的仓库表示，就能把大仓维护能力拉一个量级。"},{"kind":"startup","icon":"🛠️","label":"产品/创业","text":"代码库索引层（把 10 万行级私有仓库压成可读地图）是明确的工具位，卖给有大量遗留系统的企业。"}],"source_tier":"B","type_tags":["技术进展"],"confidence":"中","confidence_note":"B单源，未见独立来源","publish_time":"2026-12-18 10:18","verify_note":"未见独立来源(外查 12-18)","entities":[{"name":"北京大学","type":"机构"},{"name":"刘晋实","type":"人物"},{"name":"Lean","type":"产品"}],"provenance":{"url":"https://36kr.com/p/4115976582072068","raw_ref":"reports/raw/2026-12-18-1500.json#candidates[43]","source_id":"kr36","source_name":"36氪"},"snapshot":{"file":"archives/2026-12-18-1500/08_36kr.com_d3e748bb.html","sha256":"06f26d4350ad1e2c8d13213281bac1168b0d588bf83525b363f895b5ca8788f7","fetched_at":"2026-12-18T07:23:15.731Z"},"summaryHtml":"30 万行 \u003ca class=\"ent\" href=\"../search.html?e=Lean\" title=\"Lean · 实体检索\">Lean\u003c/a> 代码、809 个文件、关联约 5.3 万个上游库文件，AOCI 把整仓压成模型单窗口可读的索引，让 Agent 先建全局认知再改代码，ID alkor2000 两周内从 50 名外升到第一。"},{"title":"NVIDIA 用 Nemotron 3.5 Transcribe 做阿拉伯语 ASR，提示语言选择直接影响准确率","meta":"Hugging Face·2026-12-18 13:00","urls":["https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"],"summary":"官方博客给出对照实验：同一段阿拉伯语音频，提示用英语、现代标准阿拉伯语或方言，转写质量差异显著。","angles":[{"kind":"tech","icon":"⚡","label":"技术/可行性","text":"多语种 ASR 的误差有相当部分来自「提示语种」而非声学模型，可迁移到中文方言场景。"},{"kind":"startup","icon":"🛠️","label":"产品/创业","text":"做中东、东南亚语音产品，先调提示语种即可在不改模型时拿到可感知提升。"}],"source_tier":"A","type_tags":["技术进展"],"confidence":"高","confidence_note":"A源·官方原文","publish_time":"2026-12-18 13:00","entities":[{"name":"NVIDIA","type":"企业"},{"name":"Nemotron","type":"产品"}],"provenance":{"url":"https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts","raw_ref":"reports/raw/2026-12-18-1500.json#candidates[21]","source_id":"huggingface","source_name":"Hugging Face"},"snapshot":{"file":"archives/2026-12-18-1500/09_huggingface.co_bfb1dfb3.html","sha256":"e0368c7b6b19010ac0412d21ed0f227a861398db7c58fddd67f3331824803fc3","fetched_at":"2026-12-18T07:23:52.266Z"},"summaryHtml":"官方博客给出对照实验：同一段阿拉伯语音频，提示用英语、现代标准阿拉伯语或方言，转写质量差异显著。"}]},{"key":"policy","icon":"🏛️","title":"政策监管","items":[{"title":"Meta 路易斯安那数据中心 7 座燃气电厂获批，撞上刚生效的 BAAJA 新法","meta":"The Verge·2026-12-18 10:01","urls":["https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"],"summary":"为供 Hyperion 园区，Entergy 拟建 7 座燃气电厂；Sierra Club 指该方案不符合 BAAJA 对「数据中心自担成本」的要求，唯一反对票委员持同意见。","angles":[{"kind":"invest","icon":"💰","label":"投资/商业","text":"这条是 AI 资本开支第一次被「谁付电费」的立法正面约束：若 BAAJA 被严格执行，数据中心的隐性补贴将被剥离，选址成本曲线整体上移。"},{"kind":"startup","icon":"🛠️","label":"产品/创业","text":"合规侧的生意会先起来——数据中心并网合规审计、成本分摊建模，属于政策驱动的确定性需求。"}],"source_tier":"B","type_tags":["政策监管"],"confidence":"高","confidence_note":"双源佐证 Verge+Bloomberg","publish_time":"2026-12-18 10:01","event_time":"2026-12-16","event_time_inferred":false,"verify_note":"外部检索（Bloomberg 2026-12-16 15:26 报道 Meta 获路易斯安那供电批准：https://www.bloomberg.com/news/articles/2026-12-16/meta-wins-louisiana-approval-to-power-its-biggest-data-center）","entities":[{"name":"Meta","type":"企业"},{"name":"Entergy","type":"企业"},{"name":"Sierra Club","type":"机构"}],"provenance":{"url":"https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law","raw_ref":"reports/raw/2026-12-18-1500.json#candidates[45]","source_id":"theverge","source_name":"The Verge"},"snapshot":{"file":"archives/2026-12-18-1500/10_www.theverge.com_9f85da13.html","sha256":"46dd02b043f4ec72bfe25e9612b54f82341eac88217280157724e7a5d2e91afa","fetched_at":"2026-12-18T07:23:54.079Z"},"summaryHtml":"为供 Hyperion 园区，\u003ca class=\"ent\" href=\"../search.html?e=Entergy\" title=\"Entergy · 实体检索\">Entergy\u003c/a> 拟建 7 座燃气电厂；@@EN\u003ca class=\"ent\" href=\"../search.html?e=T5\" title=\"T5 · 实体检索\">T5\u003c/a>62@@ 指该方案不符合 BAAJA 对「数据中心自担成本」的要求，唯一反对票委员持同意见。"},{"title":"英伟达停发 Hopper、BIS 封堵远程算力，华为昇腾 910C 在智驾训练上被指反超 H100","meta":"新智元·2026-12-18 11:57","urls":["https://m.sohu.com/a/1116554870_473283"],"summary":"文章援引车百智库报告：BEVFormer、SparseDrive 等端到端模型上昇腾 910C 训练性能为 H100 的 1.25~1.65 倍，VLA 多模态模型上更高；同期 BIS 新规把「远程访问先进算力」也纳入许可，英伟达确认停发 Hopper 数据中心产品。","angles":[{"kind":"tech","icon":"⚡","label":"技术/可行性","text":"需要提醒的是，1.25~1.65 倍是客户实测的单点数字，缺集群规模、并行策略与调优条件，不能直接当作「整体反超」。"},{"kind":"startup","icon":"🛠️","label":"产品/创业","text":"国产算力适配（算子移植、混合精度调优、训练框架迁移）会是一个持续数年的服务市场。"}],"source_tier":"B","type_tags":["政策监管"],"confidence":"中","confidence_note":"B单源，性能数据未见独立复现","publish_time":"2026-12-18 11:57","event_time":"2026-12-10","event_time_inferred":false,"verify_note":"未见独立来源(外查 12-18)","entities":[{"name":"NVIDIA","type":"企业"},{"name":"Huawei","type":"企业"},{"name":"Ascend 910C","type":"产品"}],"provenance":{"url":"https://m.sohu.com/a/1116554870_473283","raw_ref":"reports/raw/2026-12-18-1500.json#candidates[29]","source_id":"sohu-xzy","source_name":"新智元(搜狐同步)"},"snapshot":{"file":"archives/2026-12-18-1500/11_m.sohu.com_4d6433a6.html","sha256":"1890a4d9d6cc64f1cffde7cdbd56cb38b6d5760f0bed65f8e77ca4afaf8a5a2d","fetched_at":"2026-12-18T07:23:54.297Z"},"summaryHtml":"文章援引车百智库报告：BEVFormer、SparseDrive 等端到端模型上\u003ca class=\"ent\" href=\"../search.html?e=%E6%98%87%E8%85%BE%20910C\" title=\"昇腾 910C · 实体检索\">昇腾 910C\u003c/a> 训练性能为 H100 的 1.25~1.65 倍，VLA 多模态模型上更高；同期 \u003ca class=\"ent\" href=\"../search.html?e=BIS\" title=\"BIS · 实体检索\">BIS\u003c/a> 新规把「远程访问先进算力」也纳入许可，\u003ca class=\"ent\" href=\"../search.html?e=%E8%8B%B1%E4%BC%9F%E8%BE%BE\" title=\"英伟达 · 实体检索\">英伟达\u003c/a>确认停发 Hopper 数据中心产品。"}]},{"key":"industry","icon":"🌐","title":"行业动向 / 应用玩法","items":[{"title":"Jeff Dean 离开谷歌的内幕：布林收回算力分配权，三个 Gemini 技术负责人算力配额被砍","meta":"36氪·2026-12-18 09:39","urls":["https://36kr.com/p/4117026291992836"],"summary":"FT 援引三名知情人士：布林对 Dean 负责的 AI 芯片硬件项目不满，先试图砍掉项目，再抽走其算力转投 Gemini 预训练与递归自我改进；Noam Shazeer、Oriol Vinyals 的配额同期也被削减。","angles":[{"kind":"invest","icon":"💰","label":"投资/商业","text":"谷歌的组织信号很明确：没有正式头衔的创始人正在用「算力审批权」实现事实上的技术路线独裁，这比任何架构调整都更能说明资源往哪走。"},{"kind":"startup","icon":"🛠️","label":"产品/创业","text":"大厂内部算力再分配会外溢成云上 GPU 的供需波动，做算力套利与预留容量转售的窗口会周期性打开。"}],"source_tier":"B","type_tags":["人事变动"],"confidence":"高","confidence_note":"双源佐证 FT+36氪","publish_time":"2026-12-18 09:39","event_time":"2026-12-16","event_time_inferred":true,"verify_note":"外部检索（FT 2026-12-17 05:00 报道布林重塑谷歌 AI：https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0）","entities":[{"name":"Google","type":"企业"},{"name":"Jeff Dean","type":"人物"},{"name":"Sergey Brin","type":"人物"},{"name":"Gemini","type":"产品"}],"provenance":{"url":"https://36kr.com/p/4117026291992836","raw_ref":"reports/raw/2026-12-18-1500.json#candidates[48]","source_id":"kr36","source_name":"36氪"},"snapshot":{"file":"archives/2026-12-18-1500/12_36kr.com_d388853e.html","sha256":"220146df6326fa3079733b238f9e0cedcad31776b18e0dad386d35c7fd52fcbb","fetched_at":"2026-12-18T07:23:54.512Z"},"summaryHtml":"\u003ca class=\"ent\" href=\"../search.html?e=FT\" title=\"FT · 实体检索\">FT\u003c/a> 援引三名知情人士：布林对 Dean 负责的 \u003ca class=\"ent\" href=\"../search.html?e=AI\" title=\"AI · 实体检索\">AI\u003c/a> 芯片硬件项目不满，先试图砍掉项目，再抽走其算力转投 \u003ca class=\"ent\" href=\"../search.html?e=Gemini\" title=\"Gemini · 实体检索\">Gemini\u003c/a> 预训练与递归自我改进；Noam Shazeer、Oriol Vinyals 的配额同期也被削减。"},{"title":"AI 卷到床上：睡眠硬件成为大模型进物理世界的新入口","meta":"36氪·2026-12-18 13:36","urls":["https://36kr.com/p/4117233608855558"],"summary":"Eight Sleep 以近两万元起售的温控床罩拿到 15 亿美元估值；小米系管理者接连创业睡眠方向，智元出现在两家睡眠公司股东名单；2026 年 3 月实施的《家具智能等级评定及标识》国标从感知、决策、执行、反馈四维评估。","angles":[{"kind":"invest","icon":"💰","label":"投资/商业","text":"床是家里唯一与人保持 8 小时连续身体接触的物品，传感与执行天然一体，这是具身智能最容易被低估的落地场景。"},{"kind":"startup","icon":"🛠️","label":"产品/创业","text":"国标给了明确的验收维度，做「睡眠数据→调节策略」的算法中间层，比做整床硬件更轻、更容易被品牌方采购。"}],"source_tier":"B","type_tags":["产品发布"],"confidence":"中","confidence_note":"B单源","publish_time":"2026-12-18 13:36","verify_note":"未见独立来源(外查 12-18)","entities":[{"name":"Eight Sleep","type":"企业"},{"name":"智元机器人","type":"企业"},{"name":"舒达","type":"企业"}],"provenance":{"url":"https://36kr.com/p/4117233608855558","raw_ref":"reports/raw/2026-12-18-1500.json#candidates[16]","source_id":"kr36","source_name":"36氪"},"snapshot":{"file":"archives/2026-12-18-1500/13_36kr.com_7295bf29.html","sha256":"2cb5636036293ef2800d28985c626ee63516442e3ce89a13893cad580c470325","fetched_at":"2026-12-18T07:23:54.713Z"},"summaryHtml":"@@EN\u003ca class=\"ent\" href=\"../search.html?e=T5\" title=\"T5 · 实体检索\">T5\u003c/a>65@@ 以近两万元起售的温控床罩拿到 15 亿美元估值；\u003ca class=\"ent\" href=\"../search.html?e=%E5%B0%8F%E7%B1%B3\" title=\"小米 · 实体检索\">小米\u003c/a>系管理者接连创业睡眠方向，\u003ca class=\"ent\" href=\"../search.html?e=%E6%99%BA%E5%85%83\" title=\"智元 · 实体检索\">智元\u003c/a>出现在两家睡眠公司股东名单；2026 年 3 月实施的《家具智能等级评定及标识》国标从感知、决策、执行、反馈四维评估。"},{"title":"微信安全团队回应 Citizen Lab 漏洞报告：称已快速完成全量修复","meta":"36氪·2026-12-18 13:58","urls":["https://36kr.com/p/4117323917938949"],"summary":"微信方面表示已对报告所述问题完成全量修复，未披露漏洞细节与影响版本范围。","angles":[{"kind":"startup","icon":"🛠️","label":"产品/创业","text":"企业 IM 合规检测与终端取证有稳定客户，端侧加密需求会被这类报告持续推高。"}],"source_tier":"B","type_tags":["安全"],"confidence":"中","confidence_note":"B单源，未见独立来源","publish_time":"2026-12-18 13:58","verify_note":"未见独立来源(外查 12-18)","entities":[{"name":"Tencent","type":"企业"},{"name":"微信","type":"产品"},{"name":"Citizen Lab","type":"机构"}],"provenance":{"url":"https://36kr.com/p/4117323917938949","raw_ref":"reports/raw/2026-12-18-1500.json#candidates[12]","source_id":"kr36","source_name":"36氪"},"snapshot":{"file":"archives/2026-12-18-1500/14_36kr.com_48773059.html","sha256":"3421d0eaeec6140ab42370e4d03055154fdef5cb554f7d518b33ce1ccef837c3","fetched_at":"2026-12-18T07:23:54.943Z"},"summaryHtml":"\u003ca class=\"ent\" href=\"../search.html?e=%E5%BE%AE%E4%BF%A1\" title=\"微信 · 实体检索\">微信\u003c/a>方面表示已对报告所述问题完成全量修复，未披露漏洞细节与影响版本范围。"}]}],"signals":[{"lead":"实时语音模型进入价格战","text":"（SIG-20261218-1500-1，check 2027-01-15）：盯 Thinking Machines 是否公布 Inkling 定价与延迟指标，以及 Meta Muse、Claude 语音、OpenAI 实时 API 是否在 30 天内跟进降价。","sigId":"SIG-20261218-1500-1"},{"lead":"AI 数据中心电费立法执行口径","text":"（SIG-20261218-1500-2，check 2027-01-20）：盯 BAAJA 下 LPSC 的批准是否被诉、其他州是否照此审查 Meta/OpenAI 的并网申请。","sigId":"SIG-20261218-1500-2"},{"lead":"湿实验闭环成为 AI4S 竞争主轴","text":"（SIG-20261218-1500-3，check 2027-02-10）：盯是否有第二家公布「LLM+高通量实验」闭环并给出可复现活性数据，以及 Anew Labs 是否开放数据授权。","sigId":"SIG-20261218-1500-3"},{"lead":"大仓代码索引层工具化","text":"（SIG-20261218-1500-4，check 2027-01-10）：盯 AOCI 是否开源、是否有 IDE/CI 厂商集成「仓库压缩索引」，以及是否有独立团队复现其在 Lean 大仓上的效果。","sigId":"SIG-20261218-1500-4"}],"sourceStatus":["- gh-trending DOWN（curl exit 28 超时，0 字节，连续 1 期）","- qbitai OK 但 items=0；geekpark HTTP 403 parse0；openai HTTP 403 parse0；arxiv HTTP 403 parse0","- hn HTTP 502（已走 Algolia fallback，仍 0 条）","- sohu-xzy/sohu-jqzx/sohu-jzgn 各 parse_loss 3~4 条（列表页解析丢失，非源故障）"],"provenance_meta":{"raw_file":"reports/raw/2026-12-18-1500.json","evidence_file":"reports/raw/2026-12-18-1500.evidence.json","snapshot_dir":"archives/2026-12-18-1500/","raw_candidates":56,"matched":14}},"ctx":{"no":"239","older":{"id":"2026-12-18-0900","date":"2026-12-18","time":"09:00"},"newer":null}}</script>
+
+<div class="topbar"><div class="in">
+  <a class="tb-brand" href="/" style="text-decoration:none"><img class="tb-logo" src="/icon.png" alt="">AI<b>情报</b>DB</a>
+  <nav class="tb-nav">
+    <a href="javascript:void 0" id="tbPrev">‹ 上一期</a>
+    <a href="javascript:void 0" id="tbNext">下一期 ›</a>
+  </nav>
+  <nav class="nv" id="nv">
+    <a href="/">首页</a><a href="/api.html">API 字段说明</a><a href="/rss.xml" target="_blank" rel="noopener">RSS 订阅 ↗</a><a href="/about.html">关于</a><a class="srch" href="/search.html">🔍 站内检索</a>
+  </nav>
+  <button class="nv-btn" id="nvBtn" aria-label="菜单">☰</button>
+  <span class="tb-mode" id="tbMode" title="速读：证据链全收起；深度：证据链全部展开" style="display:none">🔍 速读</span>
+</div></div>
+
+<div class="wrap" id="wrap">
+  <div class="msg"><span id="loadmsg">正在加载期报…</span></div>
+</div>
+
+<footer class="wrap foot">
+  <a href="/">首页</a><a href="/api.html">API 字段说明</a><a href="/rss.xml" target="_blank" rel="noopener">RSS 订阅 ↗</a><a href="/about.html">关于</a><a href="/search.html">🔍 站内检索</a><a href="https://github.com/janseling" target="_blank" rel="noopener">github/janseling</a>
+</footer>
+<button class="totop" id="toTop" title="返回顶部" aria-label="返回顶部"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 9.5 8 4.5l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 5v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mdLinks = s => esc(s).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (_m,t,u)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`);
+const SIGRE = /SIG-(\d{4})(\d{2})(\d{2})-(\d{4})-(\d+)/g;
+const SIGONE = /SIG-\d{8}-\d{4}-\d+/;
+const SIGTAKEN = Object.create(null);
+const sigLink = txt => txt.replace(SIGRE, (_m,y,mo,dd,tm,n)=>{
+    const slug = 'sig-'+y+mo+dd+'-'+tm+'-'+n;
+    const refid = SIGTAKEN[slug] ? '' : ` id="refsig-${y}${mo}${dd}-${tm}-${n}"`;
+    SIGTAKEN[slug] = 1;
+    return `<a class="siglink"${refid} href="../topic/${slug}.html" title="信号专题 · 事件时间线">${_m}</a>`;
+  });
+const URL_RE = /https?:\/\/[^\s，。；、）)<>"]+/g;
+const hostOf = u => { try { return new URL(u).hostname.replace('www.',''); } catch(e) { return '链接'; } };
+const domPill = u => `<a class="dp" href="${esc(u)}" title="${esc(u)}" target="_blank" rel="noopener">${esc(hostOf(u))} ↗</a>`;
+/* 佐证行：单一链接 → 挂到佐证描述文字上（原型口径「华尔街见闻 10-10 04:08 同报 ↗」）；无链接 → 纯文本；多链接 → 域名胶囊兜底 */
+/* 无协议链接补 https://（10-12 起 composer 佐证偶以裸域名给出；渲染端统一归一化） */
+const SLINK_RE = /(^|[^\w/@.:-])((?:[a-z0-9-]+\.)+[a-z0-9]{2,10}\/[^\s，。；、）)<>",]*)/g;
+const fixSchemeless = s => String(s).replace(SLINK_RE, (m, lead, rest) => lead + 'https://' + rest);
+function verifyFmt(note){
+  const s = fixSchemeless(note);
+  const urls = s.match(URL_RE) || [];
+  if (!urls.length) return esc(s);
+  if (urls.length > 1) return esc(s).replace(URL_RE, um => domPill(um));
+  const u = urls[0], i = s.indexOf(u);
+  let head = s.slice(0, i);
+  head = head.trimEnd();
+  if (head.endsWith(';') || head.endsWith('；')) head = head.slice(0, -1).trimEnd();
+  const op = head.indexOf('（');
+  let prefix = '', txt = head;
+  if (op >= 0){ prefix = head.slice(0, op + 1); txt = head.slice(op + 1); }
+  if (!txt.trim()) txt = hostOf(u);
+  return esc(prefix) + `<a class="dp" href="${esc(u)}" title="${esc(u)}" target="_blank" rel="noopener">${esc(txt)} ↗</a>` + esc(s.slice(i + u.length));
+}
+
+const SEC_META = {
+  product:{icon:'📦', zh:'产品发布 / 融资'}, tech:{icon:'🔬', zh:'技术突破 / 模型进展'},
+  policy:{icon:'🏛️', zh:'政策监管'}, industry:{icon:'🌐', zh:'行业动向 / 应用玩法'},
+};
+// 信源分级直白化展示（数据仍存 A/B/C/D 字母码，sources.json tier）；悬停 title 给完整口径
+const TIER_ZH = { A:'官方源', B:'主流媒体源', C:'聚合源', D:'社区源' };
+const TIER_TIP = {
+  A:'官方一手信息（公司博客 / 官方公告 / arXiv 论文）',
+  B:'主流科技与 AI 垂直媒体（TechCrunch / 量子位 等）',
+  C:'聚合榜单（Hacker News / GitHub Trending / Product Hunt）',
+  D:'社区讨论（Reddit 等，未经证实比例较高）',
+};
+const params = new URLSearchParams(location.search);
+const wantId = params.get('id') || (location.hash ? location.hash.slice(1) : '');
+// 站内链接：静态期报页（reports/<id>.html）直跳同目录文件；SPA 模式走 ?id=
+const repUrl = id => (window.__PAGE_DATA__ ? id + '.html' : 'report.html?id=' + id);
+const MODE_KEY = 'aid-mode';
+function modeSet(){
+  const bm = document.getElementById('tbMode'); if(!bm) return;
+  const deep = localStorage.getItem(MODE_KEY) === 'deep';
+  bm.textContent = deep ? '📖 深度' : '🔍 速读';
+  document.querySelectorAll('details.prov').forEach(d => d.open = deep);
+}
+document.getElementById('tbMode').addEventListener('click', () => {
+  const deep = localStorage.getItem(MODE_KEY) === 'deep';
+  localStorage.setItem(MODE_KEY, deep ? 'fast' : 'deep'); modeSet();
+});
+
+async function init(){
+  const P = window.__PAGE_DATA__;   // publish_web.js 生成的静态期报页内联数据，免 fetch 直渲
+  if(P && P.rep){
+    render(P.rep, null, 0, P.ctx);
+    document.querySelectorAll('[href="./"]').forEach(a => a.setAttribute('href','../'));
+    return;
+  }
+  let manifest;
+  try{
+    const r = await fetch('reports/index.json?v=' + Date.now());
+    if(!r.ok) throw new Error('manifest ' + r.status);
+    manifest = await r.json();
+  }catch(e){
+    document.getElementById('loadmsg').innerHTML = '⚠️ 索引加载失败（' + esc(e.message) + '）<br><br><a href="/">返回首页</a>';
+    return;
+  }
+  const rs = manifest.reports || [];
+  if(!rs.length){ document.getElementById('loadmsg').textContent = '归档为空'; return; }
+  let idx = rs.findIndex(x => x.id === wantId);
+  if(idx < 0) idx = 0;
+  const meta = rs[idx];
+  let rep;
+  try{
+    const r = await fetch('reports/' + meta.id + '.json?v=' + Date.now());
+    if(!r.ok) throw new Error(r.status);
+    rep = await r.json();
+  }catch(e){
+    document.getElementById('loadmsg').innerHTML = '⚠️ 报告数据加载失败（' + esc(e.message) + '）<br><br><a href="/">返回首页</a>';
+    return;
+  }
+  render(rep, rs, idx);
+}
+
+function render(rep, rs, idx, ctx){
+  if(!window.__PAGE_DATA__) document.title = rep.title + ' · AI 情报';
+  const no = ctx ? ctx.no : String(rs.length - idx).padStart(2,'0');
+  const newer = ctx ? ctx.newer : rs[idx-1];
+  const older = ctx ? ctx.older : rs[idx+1];
+  const setPager = (id, el) => { const a = document.getElementById(el); if(id){ a.href = repUrl(id); } else { a.disabled = true; a.removeAttribute('href'); } };
+  setPager(newer && newer.id, 'tbNext'); setPager(older && older.id, 'tbPrev');
+
+
+  const secsHtml = (rep.sections||[]).map((sec, si)=>{
+    const sm = SEC_META[sec.key] || {icon:sec.icon||'📋', zh:sec.title||sec.key};
+    const items = sec.items.map((it, ii)=>{
+      const main = it.urls && it.urls[0];
+      const angles = (it.angles||[]).map(a=>`<div class="angle ${a.kind}"><span class="tag">${a.icon} ${esc(a.label)}</span><span class="txt">${sigLink(mdLinks(a.text))}</span></div>`).join('');
+      const C3 = { '高':'hi', '中':'md', '低':'lo' };
+      const v3chips = [];
+      if (it.confidence) v3chips.push(`<span class="chip c3 ${C3[it.confidence]||''}">● ${esc(it.confidence)}${it.confidence_note?` · ${esc(it.confidence_note)}`:''}</span>`);
+      if (it.source_tier){ const tz = TIER_ZH[it.source_tier] || (it.source_tier + '级源');
+        v3chips.push(`<span class="chip s3"${TIER_TIP[it.source_tier]?` title="${esc(TIER_TIP[it.source_tier])}"`:''}>${esc(tz)}</span>`); }
+      (it.type_tags||[]).forEach(t=>v3chips.push(`<span class="chip t3">${esc(t)}</span>`));
+      if (it.snapshot) v3chips.push(`<span class="chip x3" title="${esc(it.snapshot.file)}">快照 ✓</span>`);
+      if ((it.entities||[]).length) v3chips.push(`<span class="chip e3">实体: ${esc(it.entities.map(e=>e.name).join(' / '))}</span>`);
+      const v3html = v3chips.length?`<div class="i-v3">${v3chips.join('')}</div>`:'';
+      const provBits = [];
+      const pv = it.provenance || {};
+      if (pv.raw_ref || pv.source_id) provBits.push(`<span>溯源 ${esc(pv.raw_ref || '—')}${pv.source_name?` · 源 ${esc(pv.source_name)}`:''}</span>`);
+      if (it.snapshot) provBits.push(`<span>原文快照 ✓ ${esc(it.snapshot.file)} · sha256 ${(it.snapshot.sha256||'').slice(0,8)}</span>`);
+      if (it.original_title) provBits.push(`<span>原题：${esc(it.original_title)}</span>`);
+      const provHtml = provBits.length?`<details class="prov"><summary>证据链 ▾</summary><div class="prov-body">${provBits.join('')}</div></details>`:'';
+      const verParts = [];
+      if (it.verify_note) verParts.push(verifyFmt(it.verify_note));
+      (it.urls||[]).slice(1).forEach(u=>verParts.push(domPill(u)));
+      const verHtml = verParts.length?`<div class="i-verify">✓ 外部佐证：${verParts.join(' · ')}</div>`:'';
+
+      return `<article class="item" id="it-${esc(sec.key)}-${ii}" style="--i:${ii}">
+        <h3 class="i-title">${main?`<a href="${esc(main)}" target="_blank" rel="noopener">${esc(it.title)}</a><a class="ext" href="${esc(main)}" target="_blank" rel="noopener">原文 ↗</a>`:esc(it.title)}</h3>
+        ${it.meta?`<div class="i-meta">${esc(it.meta)}${it.event_time?` ｜ ${it.event_time_inferred?'~ ':''}事件 ${esc(it.event_time)}${it.event_time_inferred?'（推断）':''}`:''}</div>`:''}
+        ${v3html}
+        ${it.summary?`<div class="i-summary">${sigLink(it.summaryHtml || mdLinks(it.summary))}</div>`:''}
+        ${angles?`<div class="angles">${angles}</div>`:''}
+        ${verHtml}${provHtml}
+      </article>`;
+    }).join('');
+    return `<section id="sec-${esc(sec.key)}">
+      <div class="sec-h"><span class="no">0${si+1}</span><h2>${sm.icon} ${esc(sm.zh)}</h2><span class="n">${sec.items.length} 条</span></div>
+      ${items}
+    </section>`;
+  }).join('');
+
+  const navChips = (rep.sections||[]).map(s=>{
+      const sm = SEC_META[s.key]||{icon:s.icon||'📋',zh:s.title};
+      return `<a class="nchip" href="#sec-${esc(s.key)}">${sm.icon} ${esc((sm.zh||'').split(' / ')[0])} ${s.items.length}</a>`;
+    }).join('');
+
+  const grams2 = s => { s = String(s).toLowerCase().replace(/\s+/g,''); const a=[]; for(let i=0;i<=s.length-2;i++)a.push(s.slice(i,i+2)); return a; };
+  const anchorOf = ovText => {
+    const ovn = String(ovText).toLowerCase().replace(/\s+/g,'');
+    if(!ovn || !ovn.length || !(rep.sections||[]).length) return null;
+    let best=null, bestScore=0;
+    (rep.sections||[]).forEach(sec=>(sec.items||[]).forEach((it,ii)=>{
+      const tg=grams2(it.title||''); if(tg.length<4) return;
+      let hits=0; tg.forEach(g=>{ if(ovn.includes(g)) hits++; });
+      const sc=hits/tg.length;
+      if(sc>bestScore){bestScore=sc;best=sec.key+'-'+ii;}
+    }));
+    return bestScore>=0.4?best:null;
+  };
+    /* 速览与跟踪信号合并：分句 2-gram 双向相似度 ≥0.38 去重；锚定=标题@0.4 优先，标记/追加行用 标题+原题+摘要 分句兜底 @0.3 */
+  const normT = s => grams2(s).join('');
+  const CLAUSE_RE = new RegExp('[；;。]');
+  const SIG_TH = 0.38;
+  const rowsClauses = t => String(t).split(CLAUSE_RE).map(c=>c.trim()).filter(c=>c).map(c=>({ n:normT(c), g:grams2(c) }));
+  const itemIdx = [];
+  (rep.sections||[]).forEach(sec=>(sec.items||[]).forEach((it,ii)=>{
+    const hay = (it.title||'') + '；' + (it.original_title||'') + '；' + (it.summary||'');
+    itemIdx.push({ id: sec.key + '-' + ii, cl: rowsClauses(hay) });
+  }));
+  const bestItem = text => {
+    const tcs = rowsClauses(text);
+    let best = null, bs = 0;
+    itemIdx.forEach(rec=>{
+      let m = 0;
+      tcs.forEach(tc=>{
+        if(!tc.n) return;
+        rec.cl.forEach(ic=>{
+          if(!ic.n) return;
+          let h1 = 0; tc.g.forEach(g=>{ if(ic.n.indexOf(g) >= 0) h1++; });
+          let h2 = 0; ic.g.forEach(g=>{ if(tc.n.indexOf(g) >= 0) h2++; });
+          m = Math.max(m, Math.max(tc.g.length? h1/tc.g.length : 0, ic.g.length? h2/ic.g.length : 0));
+        });
+      });
+      if(m > bs){ bs = m; best = rec.id; }
+    });
+    return best ? { id: best, sc: bs } : null;
+  };
+  const ovRows = (rep.overview||[]).map(o=>({ text:o, sig:false, anc:null, aScore:0 }));
+  const ovClauses = ovRows.map(r=>rowsClauses(r.text));
+  (rep.signals||[]).forEach((s,si)=>{
+    const blob = (s.lead||'') + '，' + (s.text||'');
+    const bn = normT(blob), sb = grams2(blob);
+    let bi = -1, bs = 0;
+    ovRows.forEach((r,ri)=>{
+      ovClauses[ri].forEach(cl=>{
+        if(!cl.n) return;
+        let h1 = 0; sb.forEach(g=>{ if(cl.n.indexOf(g) >= 0) h1++; });
+        let h2 = 0; cl.g.forEach(g=>{ if(bn.indexOf(g) >= 0) h2++; });
+        const sc = Math.max(sb.length? h1/sb.length : 0, cl.g.length? h2/cl.g.length : 0);
+        if(sc > bs){ bs = sc; bi = ri; }
+      });
+    });
+    if(bi >= 0 && bs >= SIG_TH){
+      ovRows[bi].sig = true; if(!ovRows[bi].sigSeq){ ovRows[bi].sigSeq = si+1; ovRows[bi].sigId = s.sigId; } ovRows[bi].sigLead = s.lead || ''; ovRows[bi].sigText = s.text || '';
+      if(ovRows[bi].aScore < 0.3){
+        const b = bestItem(blob);
+        if(b && b.sc > ovRows[bi].aScore){ ovRows[bi].anc = b.id; ovRows[bi].aScore = b.sc; }
+      }
+    } else {
+      const t = (s.lead? s.lead + '：' : '') + (s.text||'');
+      const b = bestItem(t);
+      const anc = (b && b.sc >= 0.3) ? b.id : null;
+      const asc = (b && b.sc >= 0.3) ? b.sc : 0;
+      ovRows.push({ text:t, sig:true, sigSeq:si+1, sigId:s.sigId, sigLead:s.lead || '', sigText:s.text || '', anc:anc, aScore:asc });
+      ovClauses.push(rowsClauses(t));
+    }
+  });
+  const ovHtml = ovRows.map(r=>{
+    const a = anchorOf(r.text) || r.anc || null;
+  const ownStamp = String(rep.id).replace(/^(\d{4})-(\d{2})-(\d{2})-(\d{4})$/, '$1$2$3-$4');
+  const preTaken = {};
+  (rep.signals||[]).forEach(s=>{ if(s.sigId) preTaken['sig-' + String(s.sigId).replace('SIG-','')] = 1; });
+    const sid = r.sigId ? 'sig-' + String(r.sigId).replace('SIG-','') : (r.sig && r.sigSeq && !preTaken['sig-' + ownStamp + '-' + r.sigSeq] ? 'sig-' + ownStamp + '-' + r.sigSeq : null);
+    const cr = (!a && r.sig && older && older.id) ? older.id : null;
+    const ct = cr ? (r.text||'') + '；' + (r.sigLead||'') + '；' + (r.sigText||'') : '';
+    const mark = r.sig?`<span class="sigtag" title="${esc('值得跟踪：'+(r.sigLead||'跟踪信号'))}">🧭 跟踪</span>`:'';
+    return `<div class="ov-item${(a||cr)?' canjump':''}"${sid?` id="${sid}"`:''}${a?` data-jump="it-${esc(a)}"`:''}${cr?` data-cross="${esc(cr)}" data-crosstext="${esc(ct)}"`:''}>${sigLink(mdLinks(r.text))}${mark}${r.sigId?`<span class="fw-star" data-fw="${esc(r.sigId)}" data-name="${esc(r.sigLead||'')}">☆</span>`:''}${a?'<span class="jumptag">条目 ↳</span>':(cr?'<span class="jumptag">上期 ↳</span>':'')}</div>`;
+  }).join('');
+
+  document.getElementById('wrap').innerHTML = `
+  <header class="masthead">
+    <div class="crumb hline"><span class="no">NO.${no}</span><h1 class="title">${esc(rep.date)} ${esc(rep.time)} 场</h1></div>
+    <blockquote class="cov">${esc(String(rep.coverage||'').replace(/（[^）]*）$/,''))}</blockquote>
+    <div class="navchips">${navChips}</div>
+  </header>
+  ${ovRows.length?`<section id="sec-overview"><div class="sec-h"><span class="no">🔭</span><h2>速览</h2><span class="n">${ovRows.length} 条</span></div><div class="ovlist">${ovHtml}</div></section>`:''}
+  ${secsHtml || '<div class="msg">本期无条目</div>'}
+  ${rep.rawStats && rep.rawStats.candidates?`<div class="rawline">▸ raw archive: reports/raw/${esc(rep.id)}.json（候选 ${rep.rawStats.candidates.toLocaleString()}${rep.rawStats.selected?'／入选 '+rep.rawStats.selected:''}）${rep.provenance_meta&&rep.provenance_meta.evidence_file?` · 证据链 ${esc(rep.provenance_meta.evidence_file)}`:''}${rep.provenance_meta&&rep.provenance_meta.snapshot_dir?` · 快照 ${esc(rep.provenance_meta.snapshot_dir)}`:''}</div>`:''}
+  <nav class="pager">
+    ${older?`<a href="${repUrl(esc(older.id))}">‹ ${esc(older.date.slice(5))} ${esc(older.time)}</a>`:'<a disabled>‹ 已是早期</a>'}
+    <a href="/" style="border:none">☰ 首页</a>
+    ${newer?`<a href="${repUrl(esc(newer.id))}">${esc(newer.date.slice(5))} ${esc(newer.time)} ›</a>`:'<a disabled>已是最新 ›</a>'}
+  </nav>`;
+  window.__fwHyd && window.__fwHyd();
+
+  /* 速览行点击：本页锚直接滚；跨期行→拉上一期数据→同款分句匹配→跳上一期条目 */
+  const crossJump = (el, cid) => {
+    if(el.dataset.bsy) return;
+    el.dataset.bsy = '1';
+    const jt = el.querySelector('.jumptag');
+    const say = msg => { if(jt){ jt.textContent = msg; setTimeout(()=>{ if(jt) jt.textContent = '上期 ↳'; }, 1800); } };
+    const base = window.__PAGE_DATA__ ? '' : 'reports/';
+    fetch(base + cid + '.json?v=' + Date.now())
+      .then(r=>r.ok?r.json():null)
+      .then(d=>{
+        if(!d || !d.sections){ say('上期数据缺失'); return; }
+        const idx2 = [];
+        (d.sections||[]).forEach(sec=>(sec.items||[]).forEach((it,ii)=>{
+          const hay = (it.title||'') + '；' + (it.original_title||'') + '；' + (it.summary||'');
+          idx2.push({ id: sec.key + '-' + ii, cl: rowsClauses(hay) });
+        }));
+        const tcs = rowsClauses(el.getAttribute('data-crosstext') || '');
+        let best = null, bs = 0;
+        idx2.forEach(rec=>{
+          let m = 0;
+          tcs.forEach(tc=>{
+            if(!tc.n) return;
+            rec.cl.forEach(ic=>{
+              if(!ic.n) return;
+              let h1 = 0; tc.g.forEach(g=>{ if(ic.n.indexOf(g) >= 0) h1++; });
+              let h2 = 0; ic.g.forEach(g=>{ if(tc.n.indexOf(g) >= 0) h2++; });
+              m = Math.max(m, Math.max(tc.g.length? h1/tc.g.length : 0, ic.g.length? h2/ic.g.length : 0));
+            });
+          });
+          if(m > bs){ bs = m; best = rec.id; }
+        });
+        if(best && bs >= 0.3){
+          location.href = repUrl(cid) + '#it-' + best;
+        } else {
+          say('上期未匹配');
+        }
+      })
+      .catch(()=>say('加载失败'))
+      .finally(()=>{ el.dataset.bsy = ''; });
+  };
+  document.querySelectorAll('.ov-item[data-jump], .ov-item[data-cross]').forEach(el=>el.addEventListener('click',ev=>{ if(ev.target.closest('a')||ev.target.closest('.fw-star')) return;
+    const hj = el.getAttribute('data-jump');
+    if(hj){
+      location.hash = hj;
+      const t = document.getElementById(hj);
+      if(t) t.scrollIntoView({block:'start'});
+      return;
+    }
+    const cid = el.getAttribute('data-cross');
+    if(cid) crossJump(el, cid);
+  }));
+  /* 板块折叠：点板块头切换展开/收起，默认全部展开 */
+  document.querySelectorAll("section .sec-h").forEach(secHead=>secHead.addEventListener("click",ev=>{
+    if(ev.target.closest("a")) return;
+    secHead.parentElement.classList.toggle("collapsed");
+  }));
+  /* 阅读档位落地（内层重建后重放）+ 带锚直达时滚到条目 */
+  modeSet();
+  if(location.hash){ const hid=location.hash.replace(/[^#A-Za-z0-9_-]/g,''); const hop=()=>{ const el=document.querySelector(hid); if(el) el.scrollIntoView({block:'start',behavior:'instant'}); }; hop(); [250,900,1600,2600,4000].forEach(ms=>setTimeout(hop,ms)); }
+}
+(function(){ const ns=document.getElementById('navSearch'); if(ns) ns.href = window.__PAGE_DATA__ ? '../search.html' : 'search.html'; })();
+init();
+</script>
+<script>
+(function(){
+  var b = document.getElementById('toTop'); if(!b) return;
+  var tick = function(){ b.classList.toggle('on', (window.scrollY||0) > 360); };
+  window.addEventListener('scroll', tick, {passive:true}); tick();
+  b.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+<script>(function(){var b=document.getElementById("nvBtn"),n=document.getElementById("nv");if(b&&n){b.addEventListener("click",function(e){e.stopPropagation();n.classList.toggle("open")});document.addEventListener("click",function(e){if(!n.contains(e.target)&&!b.contains(e.target))n.classList.remove("open")});}})();</script>
+<script>(function(){var K="aiintelfollow",HK="aiintelfollowhint";function rd(){try{var d=JSON.parse(localStorage.getItem(K)||"");if(d&&d.v===1&&Array.isArray(d.list))return d}catch(e){}return{v:1,list:[]}}function wr(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}}function has(id){return rd().list.some(function(x){return x.id===id})}function tn(){try{var d=JSON.parse(localStorage.getItem(HK)||"{}");return(d&&d.n)||0}catch(e){return 0}}function paint(el){var on=has(el.getAttribute("data-fw"));el.classList.toggle("fw-on",on);el.setAttribute("aria-pressed",on?"true":"false");el.textContent=on?"★":"☆";el.title=on?"取消关注":"关注这个信号"}function hyd(){var els=document.querySelectorAll("[data-fw]");for(var i=0;i<els.length;i++)paint(els[i])}function toast(){var t=document.createElement("div");t.className="fw-toast";t.textContent="⭐ 关注仅保存在当前浏览器，更换浏览器或设备后不会保留";document.body.appendChild(t);setTimeout(function(){t.classList.add("fw-out")},3600);setTimeout(function(){if(t.parentNode)t.parentNode.removeChild(t)},4200)}document.addEventListener("click",function(ev){var el=ev.target?ev.target.closest("[data-fw]"):null;if(!el)return;ev.preventDefault();ev.stopPropagation();var id=el.getAttribute("data-fw"),name=el.getAttribute("data-name")||"";var d=rd(),i=-1,j;for(j=0;j<d.list.length;j++)if(d.list[j].id===id){i=j;break}var on;if(i>=0){d.list.splice(i,1);on=false}else{d.list.push({id:id,n:String(name),t:Date.now()});on=true}wr(d);paint(el);if(on&&tn()<3){try{localStorage.setItem(HK,JSON.stringify({n:tn()+1}))}catch(e){}toast()}try{document.dispatchEvent(new CustomEvent("followchange",{detail:{id:id,on:on}}))}catch(e){}});window.addEventListener("storage",function(e){if(!e||(e.key===K))hyd()});if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",hyd);else hyd();window.__fwHyd=hyd;window.__fwHas=has;window.__fwList=rd;})();</script>
+</body>
+</html>
