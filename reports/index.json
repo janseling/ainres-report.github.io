@@ -1,6 +1,32 @@
 {
-  "count": 239,
+  "count": 240,
   "reports": [
+    {
+      "id": "2026-12-18-2100",
+      "date": "2026-12-18",
+      "time": "21:00",
+      "title": "AI 情报 · 12-18 21:00 场",
+      "itemCount": 12,
+      "coverage": "2026-12-18 15:00 → 2026-12-18 21:05（Asia/Shanghai）",
+      "note": "本日 0900/1500 场已报 Anthropic 语音任务、Muse Realtime Voice、Claude 270 项生物学猜想、Open Skydive、Jeff Dean 离职内幕等，本期不再收",
+      "overview": [
+        "英伟达把 GPU 从卖设备改成当包租公，每 GPU 小时先取 5 美元再谈分成",
+        "国行 Apple 智能随 iOS 27.3 落地：千问做生成、百度管 Siri 视觉",
+        "Meta Muse Video 2 拿下四榜第一，30 秒音画同出压到 2.4 美元",
+        "九部门印发人形机器人标准指南，目标 2028 年建成体系、100 项关键标准",
+        "大厂 Agent 集体关停：阿里 JVS Claw、腾讯 QClaw 相继下线"
+      ],
+      "sectionCounts": {
+        "product": 4,
+        "tech": 3,
+        "policy": 1,
+        "industry": 4
+      },
+      "rawStats": {
+        "candidates": 104,
+        "selected": 12
+      }
+    },
     {
       "id": "2026-12-18-1500",
       "date": "2026-12-18",
