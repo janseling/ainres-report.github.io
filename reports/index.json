@@ -1,6 +1,32 @@
 {
-  "count": 240,
+  "count": 241,
   "reports": [
+    {
+      "id": "2026-12-19-0900",
+      "date": "2026-12-19",
+      "time": "09:00",
+      "title": "AI 情报 · 12-19 09:00 场",
+      "itemCount": 13,
+      "coverage": "2026-12-18 21:00 → 2026-12-19 09:00（Asia/Shanghai）",
+      "note": "本日 12-18 三场已报 Anthropic 语音任务、Muse Realtime Voice、Claude 270 项生物学猜想、Jeff Dean 离职内幕、Gemini Live Duplex 1、英伟达算力收租等，相关线索本期只做后续或不再重收",
+      "overview": [
+        "Gemini Helium 上线即取代上市 36 天的 Hydrogen，版本号直接不带「4」",
+        "Anthropic 收盘涨 12% 首破 2 万亿美元市值，赶在纳斯达克 100 纳入前夜",
+        "OpenAI 首份公益报告：12 亿周活，承认今年两次暂停前沿训练",
+        "FTC 与 DOJ 定调：反向 acquihire 必须走 HSR 反垄断申报",
+        "地平线征程 7P 公布，2027 年量产，直指 L4"
+      ],
+      "sectionCounts": {
+        "product": 5,
+        "tech": 3,
+        "policy": 3,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": null,
+        "selected": 13
+      }
+    },
     {
       "id": "2026-12-18-2100",
       "date": "2026-12-18",

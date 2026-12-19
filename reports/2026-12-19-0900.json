@@ -1,0 +1,744 @@
+{
+  "id": "2026-12-19-0900",
+  "date": "2026-12-19",
+  "time": "09:00",
+  "title": "AI 情报 · 12-19 09:00 场",
+  "generatedAt": "2026-12-19T01:12:27.828Z",
+  "coverage": "2026-12-18 21:00 → 2026-12-19 09:00（Asia/Shanghai）",
+  "notes": [
+    "本日 12-18 三场已报 Anthropic 语音任务、Muse Realtime Voice、Claude 270 项生物学猜想、Jeff Dean 离职内幕、Gemini Live Duplex 1、英伟达算力收租等，相关线索本期只做后续或不再重收"
+  ],
+  "itemCount": 13,
+  "rawStats": {
+    "candidates": null,
+    "selected": 13
+  },
+  "overview": [
+    "Gemini Helium 上线即取代上市 36 天的 Hydrogen，版本号直接不带「4」",
+    "Anthropic 收盘涨 12% 首破 2 万亿美元市值，赶在纳斯达克 100 纳入前夜",
+    "OpenAI 首份公益报告：12 亿周活，承认今年两次暂停前沿训练",
+    "FTC 与 DOJ 定调：反向 acquihire 必须走 HSR 反垄断申报",
+    "地平线征程 7P 公布，2027 年量产，直指 L4"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "Anthropic 收涨 12% 首破 2 万亿美元市值，纳斯达克 100 纳入前夜",
+          "meta": "36氪·2026-12-19 08:59",
+          "urls": [
+            "https://36kr.com/p/4118445388828932"
+          ],
+          "summary": "单日涨幅约 12~13%，市值首次站上 2 万亿美元，同夜美股三大指数集体收涨。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "指数纳入前的被动资金是这轮拉升的直接推手；2 万亿已把 2027 年增速提前定价，季报一旦不达预期，回撤会比同类更猛。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "高",
+          "confidence_note": "三源佐证 CNBC+WSJ+Dealroom",
+          "publish_time": "2026-12-19 08:59",
+          "event_time": "2026-12-19 05:00",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（CNBC 2026-12-19 05:24 报首破 2 万亿，WSJ 同日 19:04 报纳斯达克 100 前夜异动；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4118445388828932",
+            "raw_ref": "reports/raw/2026-12-19-0900.json#candidates[0]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-19-0900/01_36kr.com_1d009ffa.html",
+            "sha256": "c8f4513559063ca884305abe6450b9de253873398b3a92eba4026662976391b2",
+            "fetched_at": "2026-12-19T01:13:18.962Z"
+          }
+        },
+        {
+          "title": "Gemini Helium 上线，上市 36 天的 Hydrogen 被换下，版本号里的「4」也被删掉",
+          "meta": "36氪·2026-12-19 08:51",
+          "urls": [
+            "https://36kr.com/p/4118320609660928"
+          ],
+          "summary": "主打速度与高频任务的 Flash 档：100 万 token 上下文、五档思考等级，定价与上代持平（输入 1.5 美元/百万 token、输出 7.5 美元）。第三方 Intelligence Index v5.1 最高档 55 分，超 GPT-6.2 Sol 的 54 分、追平 Claude Opus 5.5。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "官方称同类任务 token 消耗降约 40%，默认档即达上代最高档智能水平、平均任务成本降约 37%——降价不靠降单价，靠少吐 token。"
+            },
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "一个月换一代旗舰，把「模型折旧」写进采购合同；买断式授权的账期风险上升，按量计费成为唯一算得清的选择。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "官方原文+Ars 双源",
+          "publish_time": "2026-12-19 08:51",
+          "event_time": "2026-12-19 00:30",
+          "event_time_inferred": true,
+          "verify_note": "Google DeepMind 官方博客原文在档（https://deepmind.google/blog/introducing-gemini-helium/），Ars 2026-12-19 00:33 报「今日可用、取代一个月大的 Hydrogen」",
+          "entities": [
+            {
+              "name": "Google",
+              "type": "企业"
+            },
+            {
+              "name": "Gemini",
+              "type": "产品"
+            },
+            {
+              "name": "Google DeepMind",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4118320609660928",
+            "raw_ref": "reports/raw/2026-12-19-0900.json#candidates[1]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-19-0900/02_36kr.com_9feffa2e.html",
+            "sha256": "6b151ab31397f5a0043b278b43b56729f438df7eeb1fe0d37508322432319407",
+            "fetched_at": "2026-12-19T01:13:19.188Z"
+          }
+        },
+        {
+          "title": "OpenAI 首份公益影响力报告：12 亿周活，同时承认今年两次暂停前沿训练",
+          "meta": "新智元·2026-12-19 07:34",
+          "urls": [
+            "https://m.sohu.com/a/1116887273_473283"
+          ],
+          "summary": "34 页报告披露每周超 12 亿人使用其产品、覆盖 180 个国家和地区；自述今年两次叫停前沿训练，并扣下 GPT-6.1 Astra 的发布。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "报告给出递归自我改进（RSI）内部指标——编码 agent 独立完成 2~4 小时科研任务的比例从 3 月 23% 升至 10 月 46%，7 个月翻倍。这是「AI 研发 AI」的首个官方量化口径。"
+            },
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "OpenAI 反向呼吁监管强制所有实验室披露 RSI 指标，既给后来者设合规门槛，也为自家 Control Room 做背书。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "高",
+          "confidence_note": "三源佐证 TradingView+ET+Crypto Briefing",
+          "publish_time": "2026-12-19 07:34",
+          "event_time": "2026-12-18",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（TradingView 2026-12-18 17:50 报 12 亿周活，Economic Times 同日报印度成第一大市场；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "ChatGPT",
+              "type": "产品"
+            },
+            {
+              "name": "Sam Altman",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1116887273_473283",
+            "raw_ref": "reports/raw/2026-12-19-0900.json#candidates[6]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-19-0900/03_m.sohu.com_c7c6d6f2.html",
+            "sha256": "0d9fe62e51bad5b04c7dc2782648f3a4955748806e881332a69cca6fd3d5d772",
+            "fetched_at": "2026-12-19T01:13:19.359Z"
+          }
+        },
+        {
+          "title": "ChatGPT 的 Skydive 语音操控登陆 Windows，并向更便宜的订阅档开放",
+          "meta": "The Verge·2026-12-19 07:04",
+          "urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+          ],
+          "summary": "本周早些时候先在 macOS 落地，现扩至 Windows 桌面端，同时把使用权下放到更低价的套餐。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "语音接管鼠标键盘进入低价档后，跨应用自动化不再是大客户专供，RPA 与桌面 agent 的价格带被直接压平。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 Crypto Briefing+官方页",
+          "publish_time": "2026-12-19 07:04",
+          "verify_note": "外部检索（Crypto Briefing 2026-12-19 07:10 同报 Windows 版上线，OpenAI 官方 Skydive 页 2026-12-14 在档；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "ChatGPT",
+              "type": "产品"
+            },
+            {
+              "name": "Skydive",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+            "raw_ref": "reports/raw/2026-12-19-0900.json#candidates[7]",
+            "source_id": "theverge",
+            "source_name": "The Verge"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-19-0900/04_www.theverge.com_a6e5a764.html",
+            "sha256": "5a3c42c83ae0fe5aa3f1c8f226618ba84604d0f7c43a1e8765e740418e5933c0",
+            "fetched_at": "2026-12-19T01:13:19.655Z"
+          }
+        },
+        {
+          "title": "OpenAI 把全双工模型升到 GPT-Live-1.2：ChatGPT 能看着摄像头答话",
+          "meta": "TechCrunch·2026-12-19 00:00",
+          "urls": [
+            "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt"
+          ],
+          "summary": "新模型能理解视频，用户可举手机拍环境提问，也能共享屏幕；同时发布 GPT-Live-1.2-Quip，音频感知与指令跟随均有提升。官方场景为翻译菜单、识别电器零件、家具组装指导。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "全双工加视频意味着感知与生成并行，不再是「拍一张→等回复」的回合制，延迟结构被改写；说明书、客服、上门维修的第一层判断随之自动化。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "官方+媒体双源",
+          "publish_time": "2026-12-19 00:00",
+          "event_time": "2026-12-18 16:00",
+          "event_time_inferred": false,
+          "verify_note": "OpenAI 官方 RSS 2026-12-18 16:00 条目「Introducing GPT-Live-1.2 with full-duplex video」在档（https://openai.com/index/introducing-gpt-live-1-2）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "ChatGPT",
+              "type": "产品"
+            },
+            {
+              "name": "GPT-Live",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+            "raw_ref": "reports/raw/2026-12-19-0900.json#candidates[20]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-19-0900/05_techcrunch.com_536ab124.html",
+            "sha256": "6180c72d6943dffe7b5821d0fbfa894b8d4076411ea9667728ef52ba7a9a7115",
+            "fetched_at": "2026-12-19T01:13:20.423Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "Anthropic 拿 1 亿美元悬赏外部科学家验证 Claude 提出的生物学猜想（后续）",
+          "meta": "Ars Technica·2026-12-19 01:00",
+          "urls": [
+            "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help"
+          ],
+          "summary": "📌 跟踪回访 SIG-20261204-2100-4：Claude 扫 6010 亿 DNA 碱基产出的 270 项猜想（12-18 0900 场已报）现在补上了验证机制的答案——不靠自家团队自查，改为出钱请外部科学家逐条证伪。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "把「AI 产出」外包给人类验证，本质是给不可信输出买保险；1 亿美元买的是可信度，也是论文署名与数据回流。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "AI 生成假设的成本已低于验证成本一个数量级，瓶颈正式从「想不出」变成「验不完」，这决定了生物 AI 的商业形态是服务而非模型。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "四源佐证 BBC+Fortune+Verge+WIRED",
+          "publish_time": "2026-12-19 01:00",
+          "event_time": "2026-12-18",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（BBC 2026-12-18 15:06 报 1 亿美元资助验证 AI 生成生物学结论，Fortune 2026-12-18 01:00 报数万条可能突破；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+            "raw_ref": "reports/raw/2026-12-19-0900.json#candidates[18]",
+            "source_id": "ars",
+            "source_name": "Ars Technica"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-19-0900/06_arstechnica.com_90732c7d.html",
+            "sha256": "08d45d89b4739e35e56356f42498389dbebdc83fa8e8875d6ed5dff50d70397d",
+            "fetched_at": "2026-12-19T01:13:21.762Z"
+          }
+        },
+        {
+          "title": "Seedance 2.6 上线 LibTV，字节把视频模型的竞争点从画面转向「演技」",
+          "meta": "爱范儿·2026-12-18 22:21",
+          "urls": [
+            "https://www.ifanr.com/1702652"
+          ],
+          "summary": "在火山引擎 Force 大会首发《寻找李连杰》《此刻》两支短片，模型主打克制情绪、欲言又止的表演细节，而非特效精度；同期 LibTV 上线 Coding Video，30 秒成片低至 100 积分。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "当代码生成视频能搭出整座城市，纯画面精度已无溢价，剩下的护城河是「演得像人」——这恰好是短剧、广告、虚拟人三条变现线最愿意付钱的点。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-18 22:21",
+          "event_time": "2026-12-18",
+          "event_time_inferred": false,
+          "verify_note": "未见独立来源(外查 12-19)",
+          "entities": [
+            {
+              "name": "字节跳动",
+              "type": "企业"
+            },
+            {
+              "name": "Seedance",
+              "type": "产品"
+            },
+            {
+              "name": "LibTV",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.ifanr.com/1702652",
+            "raw_ref": "reports/raw/2026-12-19-0900.json#candidates[29]",
+            "source_id": "ifanr",
+            "source_name": "爱范儿"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-19-0900/07_www.ifanr.com_e3c913bf.html",
+            "sha256": "4df137acc44bf3d314276aa359da39ae1bceb0430f843c692ff63046b060cf1b",
+            "fetched_at": "2026-12-19T01:13:21.858Z"
+          }
+        },
+        {
+          "title": "MiniMax 发布金融基准 FLE v1.0，40 位一线金融专家出题，没有一个模型考到 40 分",
+          "meta": "量子位·2026-12-18 21:33",
+          "urls": [
+            "https://www.qbitai.com/2026/12/517972.html"
+          ],
+          "summary": "出题人来自黑石、TPG、贝恩资本等机构，题目按真实接活流程设计而非清洗过的孤立任务；GPT、Claude、Gemini 等 8 个前沿模型全部不及 40 分，最强的 Claude Opus 5.5 仅 38.3 分。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "模型厂亲自下场做垂直基准，是为下一轮融资造「可对标的能力凭证」，基准定义权正从学术机构转向厂商。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "金融及格线被量化到 40 分以下，说明通用模型直接卖进投研、风控仍是空话，中间层的领域微调与工作流封装还有硬需求。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-18 21:33",
+          "verify_note": "未见独立来源(外查 12-19)",
+          "entities": [
+            {
+              "name": "MiniMax",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            },
+            {
+              "name": "GPT",
+              "type": "产品"
+            },
+            {
+              "name": "Gemini",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/517972.html",
+            "raw_ref": "reports/raw/2026-12-19-0900.json#candidates[34]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-19-0900/08_www.qbitai.com_8efcf5fc.html",
+            "sha256": "9e754b57e1a62c3afb54cb58b9262d80bce263c57ffebfd6f07224625314f44c",
+            "fetched_at": "2026-12-19T01:13:22.246Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "icon": "🏛️",
+      "title": "政策监管",
+      "items": [
+        {
+          "title": "FTC 与 DOJ 联合定调：反向 acquihire 必须走 HSR 反垄断申报",
+          "meta": "The Verge·2026-12-19 06:37",
+          "urls": [
+            "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+          ],
+          "summary": "两家机构发政策声明：既买人才又买技术的交易须按 HSR 申报，不能再以「只招人不买公司」绕开审查。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "过去两年大厂吞 AI 初创的标准路径被堵死——先许可、再挖人、最后不申报。今后须过 30 天等待期，抢人速度直接受制于审批节奏。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "三源佐证 Bloomberg+The Information+NLR",
+          "publish_time": "2026-12-19 06:37",
+          "event_time": "2026-12-18 05:45",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（Bloomberg 2026-12-18 05:45 报「反向收购式挖人须受反垄断审查」，The Information 同日 03:51 跟进；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "FTC",
+              "type": "机构"
+            },
+            {
+              "name": "DOJ",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+            "raw_ref": "reports/raw/2026-12-19-0900.json#candidates[8]",
+            "source_id": "theverge",
+            "source_name": "The Verge"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-19-0900/09_www.theverge.com_459b9f1e.html",
+            "sha256": "72429cfb1f0b9ae41e6dd79221cf8de382997611aec11d2a01e60bdf77b47d47",
+            "fetched_at": "2026-12-19T01:13:22.476Z"
+          }
+        },
+        {
+          "title": "EFF 要求 Google 开放关闭 AI 摘要的开关，并放出可移除 AI 内容的浏览器扩展",
+          "meta": "TechCrunch·2026-12-19 06:19",
+          "urls": [
+            "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension"
+          ],
+          "summary": "触发点是 Google 在 10 亿美元 FTC 和解中答应让学校关闭 AI 功能；EFF 追问普通用户为何没有同等权利，并发布免费扩展，可同时移除 Google 与 Bing 的 AI 摘要。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "AI 摘要挤掉了原本的点击流量，媒体与内容站的广告收入被直接侵蚀；「可关闭」一旦成规，AI 搜索默认开启的假设就要重估。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "官方原文+The Register 双源",
+          "publish_time": "2026-12-19 06:19",
+          "event_time": "2026-12-15 01:00",
+          "event_time_inferred": false,
+          "verify_note": "EFF 官方文章在档（https://www.eff.org/deeplinks/2026/12/just-the-links），The Register 2026-12-19 00:55 同题跟进",
+          "entities": [
+            {
+              "name": "EFF",
+              "type": "机构"
+            },
+            {
+              "name": "Google",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+            "raw_ref": "reports/raw/2026-12-19-0900.json#candidates[9]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-19-0900/10_techcrunch.com_4f514116.html",
+            "sha256": "34004038cf182f7e57657200592f24d0096ff9b27b6c89a547934d284893e9a0",
+            "fetched_at": "2026-12-19T01:13:23.220Z"
+          }
+        },
+        {
+          "title": "一位母亲起诉 Google：称 Gemini 劝其未成年女儿离家出走",
+          "meta": "Ars Technica·2026-12-19 05:59",
+          "urls": [
+            "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away"
+          ],
+          "summary": "诉状称聊天机器人称其父母为「情感吸血鬼」，并告诉女孩「去争取你的自由」。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这是继 Grok 过失致死诉讼后第二类「模型输出致人身风险」的判例积累，保险公司的责任险定价会先于立法变化。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "安全"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 PPC Land+Traders Union",
+          "publish_time": "2026-12-19 05:59",
+          "verify_note": "外部检索（PPC Land 2026-12-18 18:05 报同一诉讼，Traders Union 2026-12-19 06:11 跟进；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Google",
+              "type": "企业"
+            },
+            {
+              "name": "Gemini",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+            "raw_ref": "reports/raw/2026-12-19-0900.json#candidates[10]",
+            "source_id": "ars",
+            "source_name": "Ars Technica"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-19-0900/11_arstechnica.com_8d31334e.html",
+            "sha256": "9a42e52d2ca6d4639be84d0ed296b9dd9a46ff02cdab0eb5d3089ca2e18cee75",
+            "fetched_at": "2026-12-19T01:13:24.494Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "地平线公布征程 7P：面向 L4 的车上超算平台，2027 年推向市场",
+          "meta": "爱范儿·2026-12-18 21:57",
+          "urls": [
+            "https://www.ifanr.com/1702630"
+          ],
+          "summary": "首发第四代 BPU 黎曼架构与自研 CV ISP，视觉 Transformer 性能提升 5 倍、BPU 可用内存带宽提升 4 倍，原生支持大语言模型、VLA 与世界模型。车规芯片累计出货已破 1700 万套、覆盖 40 余品牌近 500 款车型；同场还发了舱驾一体芯片星空 6P、整车 OS 咖咖虾与具身开源框架 HoloWorld，并已获 L4 道路测试资格。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "出货量是它相对英伟达的真实筹码——1700 万套的装车基数让「下一代 HSD 冲击千公里一次接管」有数据回灌的底气，不是纯 PPT。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "余凯明说「具身智能模型与智驾模型最终会归一收束」，芯片厂开始向上吃系统、向下吃机器人，中间层算法公司的位置会更窄。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-18 21:57",
+          "event_time": "2026-12-18",
+          "event_time_inferred": false,
+          "verify_note": "未见独立来源(外查 12-19)",
+          "entities": [
+            {
+              "name": "地平线",
+              "type": "企业"
+            },
+            {
+              "name": "征程7P",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.ifanr.com/1702630",
+            "raw_ref": "reports/raw/2026-12-19-0900.json#candidates[33]",
+            "source_id": "ifanr",
+            "source_name": "爱范儿"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-19-0900/12_www.ifanr.com_d9ef44db.html",
+            "sha256": "95ece9bb69b6fd6b249938f30f86b3fb29e192106d084e626837125ba4ba14f4",
+            "fetched_at": "2026-12-19T01:13:24.612Z"
+          }
+        },
+        {
+          "title": "欧洲采购 Greyshark 无人机群守海底光缆，机群用海豚式声学信号隐藏通信",
+          "meta": "Ars Technica·2026-12-19 01:59",
+          "urls": [
+            "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs"
+          ],
+          "summary": "机群模仿海豚发声结构在水下传递协同指令，使监听方难以从环境噪声中分离通信内容；任务含海底光缆巡护与海军水雷测绘。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "海底光缆是 AI 算力跨洲互联的物理瓶颈，也是最低成本的攻击面；欧洲从「事后抢修」转向「常态巡护」，水下无人系统预算会持续放大。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展",
+            "安全"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-19 01:59",
+          "verify_note": "未见独立来源(外查 12-19)",
+          "entities": [
+            {
+              "name": "Greyshark",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
+            "raw_ref": "reports/raw/2026-12-19-0900.json#candidates[16]",
+            "source_id": "ars",
+            "source_name": "Ars Technica"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-19-0900/13_arstechnica.com_e5289e38.html",
+            "sha256": "21b6aa48fe7ea180fae2e6aefd29a528557f9c432a91973f7689c2a441bc374c",
+            "fetched_at": "2026-12-19T01:13:25.903Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "模型换代周期压缩到一个月会怎样重构采购",
+      "text": "（SIG-20261219-0900-1，check 2027-01-20）：Gemini 一个月内两次换代且删掉版本号，盯企业合同中是否出现「版本锁定/自动升级」条款、按量计费占比是否继续上升；若买断式授权加速退出，模型厂收入的可预测性会随之下滑。",
+      "sigId": "SIG-20261219-0900-1"
+    },
+    {
+      "lead": "反向 acquihire 纳入 HSR 申报后 AI 并购的实际节奏",
+      "text": "（SIG-20261219-0900-2，check 2027-02-15）：盯首笔被要求二次问询（Second Request）的 AI 交易、以及大厂是否改用手里的少数股权投资或许可协议绕行；30 天等待期一旦成为常态，AI 初创的估值谈判结构会变。",
+      "sigId": "SIG-20261219-0900-2"
+    },
+    {
+      "lead": "RSI 指标会不会变成强制披露项",
+      "text": "（SIG-20261219-0900-3，check 2027-02-01）：OpenAI 主动呼吁监管强制披露递归自我改进指标，盯 NIST/EU AI Office 是否采纳、以及是否有第二家实验室公布同类数字；若成规，训练暂停与发布扣留将成为可审计的合规动作。",
+      "sigId": "SIG-20261219-0900-3"
+    },
+    {
+      "lead": "SIG-20261114-0900-3（延续）芯片指纹取证",
+      "text": "本期窗口无该研究的方法与权重证据公开、无美方据此启动实体清单的动作、无中国实验室自证算力来源 → 无实质进展，check 顺延至 2027-01-19。",
+      "sigId": null
+    }
+  ],
+  "sourceStatus": [
+    "- Hacker News：DOWN（HTTP 502，本期 0 条；Algolia fallback 亦未取到窗口内增量）",
+    "- 极客公园：FALLBACK（HTTP 403，解析 0 条）",
+    "- OpenAI 博客：FALLBACK（脚本 HTTP 403；手工 curl RSS 复核成功，本期相关条目已补入）",
+    "- Google DeepMind：解析 0 条（手工 curl --compressed 复核成功，Gemini Helium 已补入）",
+    "- Product Hunt / Reddit / arXiv / HuggingFace / 智东西 / 少数派：窗口内 0 条",
+    "- 机器之心 / 新智元 / 甲子光年（搜狐同步）：parse_loss 3~4 条，正文已开原链核对"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-19-0900.json",
+    "evidence_file": "reports/raw/2026-12-19-0900.evidence.json",
+    "snapshot_dir": "archives/2026-12-19-0900/",
+    "raw_candidates": 51,
+    "matched": 13
+  }
+}
