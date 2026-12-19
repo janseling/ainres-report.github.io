@@ -1,6 +1,32 @@
 {
-  "count": 242,
+  "count": 243,
   "reports": [
+    {
+      "id": "2026-12-19-2100",
+      "date": "2026-12-19",
+      "time": "21:00",
+      "title": "AI 情报 · 12-19 21:00 场",
+      "itemCount": 7,
+      "coverage": "2026-12-19 15:05 → 2026-12-19 21:05（Asia/Shanghai）",
+      "note": "本日 0900/1500 场已报 Gemini Helium、Anthropic 纳指纳入、Seedance 2.6、Meta Muse Glimmer、Pelican-VL3.0、WPS 灵犀 2.0 等，本期一律去重不收",
+      "overview": [
+        "antirez 放出 ds4：DeepSeek V4 Flash/PRO 在消费级显卡上跑，Metal/CUDA/ROCm 三栈原生",
+        "OpenAI 自曝改奖励函数、删多模态数据却不告知用户，透明度争议再起",
+        "Agent 与 Policy 协同进化：机器人从失败里自写检测器与修复程序",
+        "普通内存条在 CPU 侧配出比 HBM 更赚钱的生意，三星 DRAM 四季度涨价 20%",
+        "Linux「二号人物」坦言 AI 翻出几十年的旧账，开源维护未来 18 个月难熬"
+      ],
+      "sectionCounts": {
+        "tech": 3,
+        "policy": 2,
+        "product": 1,
+        "industry": 1
+      },
+      "rawStats": {
+        "candidates": 36,
+        "selected": 7
+      }
+    },
     {
       "id": "2026-12-19-1500",
       "date": "2026-12-19",
