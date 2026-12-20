@@ -1,6 +1,32 @@
 {
-  "count": 244,
+  "count": 245,
   "reports": [
+    {
+      "id": "2026-12-20-1500",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "title": "AI 情报 · 12-20 15:00 场",
+      "itemCount": 9,
+      "coverage": "2026-12-20 09:00 → 2026-12-20 15:05（Asia/Shanghai）",
+      "note": "0900 场已报 Robinhood 智能体交易、Muse Glimmer 1.5、TTT-Drive、Anthropic 预训练封杀反弹等，本期不重收；一手源当日无新发布（OpenAI 403、DeepMind 停在 12-16）",
+      "overview": [
+        "OpenAI 的 BSD 秩猜想证明被 MIT 独立复核：40 项校验全过、226 万行代码。",
+        "开源社区推出 MITNC 许可证，将 Anthropic 与 Claude 全系排除。",
+        "DeepSeek 3FS 升级：单是 KV Cache 就存 100PiB，缓存按「周末没人用」定 72 小时。",
+        "韩文秀定调 2027：把「AI 就业影响监测评估」写进就业政策。",
+        "国家数据局就数据基础设施行动计划征求意见，要建智能体用数框架。"
+      ],
+      "sectionCounts": {
+        "product": 2,
+        "tech": 2,
+        "policy": 3,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": 39,
+        "selected": 9
+      }
+    },
     {
       "id": "2026-12-20-0900",
       "date": "2026-12-20",
