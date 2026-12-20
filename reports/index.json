@@ -1,6 +1,32 @@
 {
-  "count": 245,
+  "count": 246,
   "reports": [
+    {
+      "id": "2026-12-20-2100",
+      "date": "2026-12-20",
+      "time": "21:00",
+      "title": "AI 情报 · 12-20 21:00 场",
+      "itemCount": 11,
+      "coverage": "2026-12-20 15:00 → 2026-12-20 21:05（Asia/Shanghai）",
+      "note": "当日 09:00、15:00 场已报条目已去重，本场为收官场",
+      "overview": [
+        "OpenAI 宣称解决千禧年难题 BSD 秩猜想，预印本已挂 `openai/math` 仓库（12-19）。",
+        "开源社区以「MIT+No Claude」许可证反制 Anthropic，817 个仓库一天内跟进。",
+        "Anthropic 下一代 Opus 将拦截「用 Claude 做预训练研究」的请求。",
+        "美国 BIS 把背面供电 EDA 软件纳入出口管制，国产光子仿真引擎同日开源接位。",
+        "安娜档案馆因执法行动停运，7200 万本书的「影子图书馆」落幕。"
+      ],
+      "sectionCounts": {
+        "product": 3,
+        "tech": 4,
+        "policy": 1,
+        "industry": 3
+      },
+      "rawStats": {
+        "candidates": 26,
+        "selected": 11
+      }
+    },
     {
       "id": "2026-12-20-1500",
       "date": "2026-12-20",
