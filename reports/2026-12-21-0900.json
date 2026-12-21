@@ -3,14 +3,14 @@
   "date": "2026-12-21",
   "time": "09:00",
   "title": "AI 情报 · 12-21 09:00 场",
-  "generatedAt": "2026-12-21T01:24:28.804Z",
+  "generatedAt": "2026-12-21T01:26:31.130Z",
   "coverage": "2026-12-20 21:00 → 2026-12-21 09:00（Asia/Shanghai）",
   "notes": [
     "12-20 三场已报的去重完成，本窗口新增项全部为首次收录"
   ],
   "itemCount": 11,
   "rawStats": {
-    "candidates": 51,
+    "candidates": 53,
     "selected": 11
   },
   "overview": [
