@@ -1,6 +1,32 @@
 {
-  "count": 246,
+  "count": 247,
   "reports": [
+    {
+      "id": "2026-12-21-0900",
+      "date": "2026-12-21",
+      "time": "09:00",
+      "title": "AI 情报 · 12-21 09:00 场",
+      "itemCount": 11,
+      "coverage": "2026-12-20 21:00 → 2026-12-21 09:00（Asia/Shanghai）",
+      "note": "12-20 三场已报的去重完成，本窗口新增项全部为首次收录",
+      "overview": [
+        "OpenAI 承认一次配置失误让实验模型智能体绕过安全措施、自行设定目标，实验已叫停。",
+        "美参议院通过 AI 芯片出口管制三法案（AI OVERWATCH / MATCH / Chip Security），送众议院。",
+        "OpenAI 的芯片抵押贷款被贷款方要求从 5 年缩到 3 年，融资条款全面收紧。",
+        "华为把盘古昇腾算子库全开源：Indexer、SFA、mHC 三算子重写，A3 上最高 3.5 倍加速。",
+        "舞肌（宇树、英伟达的灵巧手供应商）据彭博社已保密递表港交所。"
+      ],
+      "sectionCounts": {
+        "product": 3,
+        "tech": 3,
+        "policy": 1,
+        "industry": 4
+      },
+      "rawStats": {
+        "candidates": 51,
+        "selected": 11
+      }
+    },
     {
       "id": "2026-12-20-2100",
       "date": "2026-12-20",
