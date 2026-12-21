@@ -1,6 +1,32 @@
 {
-  "count": 248,
+  "count": 249,
   "reports": [
+    {
+      "id": "2026-12-21-2100",
+      "date": "2026-12-21",
+      "time": "21:00",
+      "title": "AI 情报 · 12-21 21:00 场",
+      "itemCount": 10,
+      "coverage": "2026-12-21 15:00 → 2026-12-21 21:05（Asia/Shanghai）",
+      "note": "本日 09:00 / 15:00 两场共 22 条已报，本期无重复",
+      "overview": [
+        "OpenAI 在三星 Galaxy 端埋下「Hey ChatGPT」系统级唤醒词，APK 拆解还牵出日历/时钟/相册/笔记/提醒五款原生应用联动。",
+        "美团把 AI 浏览器 Tabbit 升级到 2.0 并启用中文名「页问」，执行环境从云端搬回本机，路线与 OpenAI 关停 Atlas 相反。",
+        "DeepSeek 公开 3FS 系统论文：6000 块 SSD 专门托 100 PiB 推理缓存，日处理超 100 万亿 token，缓存命中率 97.6%。",
+        "港大 MMLab 与 Meta 的 Fuxi 用梯度探针把「理解 vs 生成」的冲突定位到深度偏好与前馈容量，同规模拿下多项 SOTA。",
+        "普林斯顿等三校的 DiscoverPhysics 把物理定律改掉再考模型：22 个世界、13 个前沿模型，最高通过率仅 73%。"
+      ],
+      "sectionCounts": {
+        "product": 3,
+        "tech": 4,
+        "policy": 1,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": 104,
+        "selected": 10
+      }
+    },
     {
       "id": "2026-12-21-1500",
       "date": "2026-12-21",
