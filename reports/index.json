@@ -1,6 +1,32 @@
 {
-  "count": 247,
+  "count": 248,
   "reports": [
+    {
+      "id": "2026-12-21-1500",
+      "date": "2026-12-21",
+      "time": "15:00",
+      "title": "AI 情报 · 12-21 15:00 场",
+      "itemCount": 11,
+      "coverage": "2026-12-21 09:00 → 2026-12-21 15:05（Asia/Shanghai）",
+      "note": "本日 09:00 场已报：按 token 计价、舞肌科技递表、OpenAI 芯片抵押贷、昇腾算子开源、NeurIPS AES、ROAM-Bench、参议院芯片法案、EIM1 叫停、Grok Build、MITNC 采用量、Neel Nanda 辞职（不重复）",
+      "overview": [
+        "华鲲振宇连续两批中标中国移动 AI 超节点集采，合计约 88 亿元，国产算力从卖卡走到卖整机柜。",
+        "ChatGPT 的 Skydive 登陆 Windows，Plus 每周免费 1 小时，语音接管桌面进入补贴换习惯阶段。",
+        "清华等六家单位的 Harness² 让编码智能体自己在仿真里给机器人搭 harness，8 项精细操作全超历史最佳。",
+        "港股券商疑遭网安攻击致客户\"被交易\"，港交所当日回应；金管局同日成立量子金融专家组。",
+        "\"DeClaude\"从改许可证升级到封 IP：屏蔽工具登 HN 榜首，英伟达下场质疑\"为什么要限制科研\"。"
+      ],
+      "sectionCounts": {
+        "product": 2,
+        "tech": 4,
+        "policy": 2,
+        "industry": 3
+      },
+      "rawStats": {
+        "candidates": 60,
+        "selected": 11
+      }
+    },
     {
       "id": "2026-12-21-0900",
       "date": "2026-12-21",
