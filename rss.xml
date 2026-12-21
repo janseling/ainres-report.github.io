@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:25:24 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:27:14 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 12-21 15:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-12-21-1500.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-21-1500.html</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 GMT</pubDate>
+      <description>华鲲振宇连续两批中标中国移动 AI 超节点集采，合计约 88 亿元，国产算力从卖卡走到卖整机柜。</description>
+    </item>
     <item>
       <title>AI 情报 · 12-21 09:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-12-21-0900.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-15-0900.html</guid>
       <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
       <description>Perplexity 以 350 亿美元估值完成新一轮融资，英伟达大额参与</description>
-    </item>
-    <item>
-      <title>AI 情报 · 12-14 21:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-12-14-2100.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-14-2100.html</guid>
-      <pubDate>Mon, 14 Dec 2026 13:00:00 GMT</pubDate>
-      <description>OiiOii 上线「模型竞技场」，给视频模型做分行业榜单</description>
     </item>
   </channel>
 </rss>
