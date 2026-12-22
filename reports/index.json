@@ -1,6 +1,31 @@
 {
-  "count": 251,
+  "count": 252,
   "reports": [
+    {
+      "id": "2026-12-22-2100",
+      "date": "2026-12-22",
+      "time": "21:00",
+      "title": "AI 情报 · 12-22 21:00 场",
+      "itemCount": 12,
+      "coverage": "2026-12-22 15:05 → 2026-12-22 21:05（Asia/Shanghai）",
+      "note": "12-22 09:00 场 11 条、15:00 场 12 条已报，Claude Opus/Sonnet 5.6、GPT-Ada、Muse Network、椰仔、DeepSeek 收费等均已去重不收",
+      "overview": [
+        "AI 机房散热成新造富风口：Karman 靠火箭涡轮技术做出零耗水 HPU，一套货没交就拿到 3.2 亿美元 B 轮、16 亿美元估值",
+        "Kimi 首个 Flash 模型 K3.2 发布：百万上下文、降价近九成，主打国产芯片推理优化",
+        "ProgramBench Pro 揭穿 Coding Agent 自测幻觉：自评通过 97.2%，实考平均只有 46 分",
+        "李飞飞团队 Martel 单图生成可自由探索 3D 世界，同日与 OpenAI 3D 线正面撞车",
+        "Allstate 承认官网与 App 数周宕机源于 AI 驱动攻击，主动下线系统自保"
+      ],
+      "sectionCounts": {
+        "product": 4,
+        "tech": 3,
+        "industry": 5
+      },
+      "rawStats": {
+        "candidates": 111,
+        "selected": 12
+      }
+    },
     {
       "id": "2026-12-22-1500",
       "date": "2026-12-22",
