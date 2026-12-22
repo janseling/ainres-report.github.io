@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:41:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:17:34 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 12-21 21:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-12-21-2100.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-21-2100.html</guid>
+      <pubDate>Mon, 21 Dec 2026 13:00:00 GMT</pubDate>
+      <description>OpenAI 在三星 Galaxy 端埋下「Hey ChatGPT」系统级唤醒词，APK 拆解还牵出日历/时钟/相册/笔记/提醒五款原生应用联动。</description>
+    </item>
     <item>
       <title>AI 情报 · 12-21 15:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-12-21-1500.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-15-1500.html</guid>
       <pubDate>Tue, 15 Dec 2026 07:00:00 GMT</pubDate>
       <description>爱诗 PixVerse V7 单次生成拉到 60 秒，登顶 Artificial Analysis 双榜，1080P 每秒 0.9 元</description>
-    </item>
-    <item>
-      <title>AI 情报 · 12-15 09:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-12-15-0900.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-15-0900.html</guid>
-      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Perplexity 以 350 亿美元估值完成新一轮融资，英伟达大额参与</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,32 @@
 {
-  "count": 249,
+  "count": 250,
   "reports": [
+    {
+      "id": "2026-12-22-0900",
+      "date": "2026-12-22",
+      "time": "09:00",
+      "title": "AI 情报 · 12-22 09:00 场",
+      "itemCount": 11,
+      "coverage": "2026-12-21 21:00 → 2026-12-22 09:05（Asia/Shanghai）",
+      "note": "12-21 三场共 33 条已报，本期无重复",
+      "overview": [
+        "Anthropic 一夜放出 Claude Opus 5.6 / Sonnet 5.6，API 定价不变，Sonnet 5.6 直接成为免费用户默认模型",
+        "OpenAI 同日亮出 GPT-Ada，但不公开卖：只通过 Voyager 计划给 AMD、Shopify、Epic 等少数伙伴用",
+        "OpenAI 发布 GPT-6.2 Cyber，在 ExploitBench Plus 上反超 GPT-6.3 Astra 与 Gemini Titanium，同时放开安全研究护栏",
+        "纳德拉撰文批前沿实验室「既纵火又卖灭火器」，要厂商把力气从找漏洞转向可验证设计",
+        "Meta 推 Muse Network，让个人 AI 智能体在用户之间自动协商，多个独立媒体同日报"
+      ],
+      "sectionCounts": {
+        "product": 5,
+        "tech": 2,
+        "policy": 1,
+        "industry": 3
+      },
+      "rawStats": {
+        "candidates": 99,
+        "selected": 11
+      }
+    },
     {
       "id": "2026-12-21-2100",
       "date": "2026-12-21",
