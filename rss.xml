@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:32:14 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 12-23 15:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-12-23-1500.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-23-1500.html</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 GMT</pubDate>
+      <description>赛豆 AIVA ME7 以 25 万起预售，豆包成了整车定义的第一环，不是外挂语音助手</description>
+    </item>
     <item>
       <title>AI 情报 · 12-23 09:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-12-23-0900.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-17-0900.html</guid>
       <pubDate>Thu, 17 Dec 2026 01:00:00 GMT</pubDate>
       <description>谷歌一天双发：Gemini Live 1/Duplex 1 全双工实时对话落地，Gemini Titanium 成为首个专用前沿网络防御模型。</description>
-    </item>
-    <item>
-      <title>AI 情报 · 12-16 21:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-12-16-2100.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-16-2100.html</guid>
-      <pubDate>Wed, 16 Dec 2026 13:00:00 GMT</pubDate>
-      <description>中兴通讯向长鑫香港发 1.48 亿股新 H 股募 26.44 亿港元，全数投向算力研发。</description>
     </item>
   </channel>
 </rss>
