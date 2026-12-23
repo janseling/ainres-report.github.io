@@ -1,6 +1,32 @@
 {
-  "count": 252,
+  "count": 253,
   "reports": [
+    {
+      "id": "2026-12-23-0900",
+      "date": "2026-12-23",
+      "time": "09:00",
+      "title": "AI 情报 · 12-23 09:00 场",
+      "itemCount": 13,
+      "coverage": "2026-12-22 21:05 → 2026-12-23 09:05（Asia/Shanghai）",
+      "note": "12-22 三场 35 条已报，Opus/Sonnet 5.6、GPT-Ada、Kimi K3.2、Martel 3D、Karman 散热等已去重不收",
+      "overview": [
+        "美国最大区域电网的监管机构公开呼吁暂停数据中心并网，AI 用电瓶颈从地方审批升到电网层面",
+        "Anthropic 一夜公开 222 篇 Claude 产出的研究笔记，含比特币后量子升级方案，比特币单日涨约 6%",
+        "OpenAI 首次公开未发布模型 IM2 的安全论证：三个月模型输出被自动熔断 41 次",
+        "Google 在已删除的 Cloud 博客里承认 AI 搜索让「少得多的人」点进来源网站",
+        "数学家集体要求 OpenAI 与 Anthropic 把千年奖难题的证明「拿出来给人看」"
+      ],
+      "sectionCounts": {
+        "product": 3,
+        "tech": 4,
+        "policy": 2,
+        "industry": 4
+      },
+      "rawStats": {
+        "candidates": 77,
+        "selected": 13
+      }
+    },
     {
       "id": "2026-12-22-2100",
       "date": "2026-12-22",
