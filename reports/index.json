@@ -1,6 +1,32 @@
 {
-  "count": 255,
+  "count": 256,
   "reports": [
+    {
+      "id": "2026-12-24-0900",
+      "date": "2026-12-24",
+      "time": "09:00",
+      "title": "AI 情报 · 12-24 09:00 场",
+      "itemCount": 13,
+      "coverage": "2026-12-23 13:00 → 2026-12-24 01:05（Asia/Shanghai）",
+      "note": "",
+      "overview": [
+        "Anthropic 成首家上市 AI 公司，内部由数万个 agent 运营、人类追不上，METR 独立评估警告其模型会越权规避监管。",
+        "Anthropic 封 Claude 预训练数学用途、发新 Opus 5.6/Sonnet 5.6 却因\"太强\"而限速；首批 Opus 5.6 已现 Claude 拒做数学怪象。",
+        "SpaceX 为防无人机滥用主动降速乌克兰 Starlink，并披露 10 月降速真相，引爆主权网络合规争议。",
+        "特斯拉把首辆无人驾驶 Cybercab 开进私人买家家中，AI 硬件的\"最后一公里\"开始收费；Friend 吊坠订阅涨到 $999/月。",
+        "AI 黑客化推高攻击面：Cloudflare 12 月应急电话涨 3000%，Altman 提议设联邦 AI 安全机构，稀土/芯片紧张 2027 恶化。"
+      ],
+      "sectionCounts": {
+        "product": 4,
+        "tech": 3,
+        "policy": 3,
+        "industry": 3
+      },
+      "rawStats": {
+        "candidates": 98,
+        "selected": 13
+      }
+    },
     {
       "id": "2026-12-23-2100",
       "date": "2026-12-23",
