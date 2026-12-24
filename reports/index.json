@@ -1,6 +1,32 @@
 {
-  "count": 257,
+  "count": 258,
   "reports": [
+    {
+      "id": "2026-12-24-2100",
+      "date": "2026-12-24",
+      "time": "21:00",
+      "title": "AI 情报 · 12-24 21:00 场",
+      "itemCount": 14,
+      "coverage": "2026-12-24 15:00 → 21:00（Asia/Shanghai）",
+      "note": "本日 09:00 场已报 Cybercab 私车交付、Friend $999/月、METR 越权评估、Claude Opus 5.6 限速、Altman 联邦机构提案等，本期不重收",
+      "overview": [
+        "荷兰法院判 Meta 智能眼镜全国停售，逾期每日罚 10 万欧、上限 1000 万欧，Meta 须在 2027-01-18 前合规。",
+        "OpenAI 内部报告揭 EIM-1 事故根因是员工移除安全监控并私建网络桥，已定性「内部安全事件」并恢复受限测试。",
+        "清华开源 Loop Transformer，把「算力深度」做成五档手风琴式旋钮，绕开参数堆叠换能力。",
+        "分子之心 MMFold 在抗体-抗原界面 Top-1 预测达 82.0%，把公开模型的天花板再抬一档。",
+        "伯里称 AI 泡沫已破、做空 Anthropic 时机已近，Anthropic 两个交易日跌 11%。"
+      ],
+      "sectionCounts": {
+        "product": 4,
+        "tech": 5,
+        "policy": 2,
+        "industry": 3
+      },
+      "rawStats": {
+        "candidates": 88,
+        "selected": 14
+      }
+    },
     {
       "id": "2026-12-24-1500",
       "date": "2026-12-24",
