@@ -3,7 +3,7 @@
   "date": "2026-12-24",
   "time": "21:00",
   "title": "AI 情报 · 12-24 21:00 场",
-  "generatedAt": "2026-12-24T13:34:27.311Z",
+  "generatedAt": "2026-12-24T14:04:22.160Z",
   "coverage": "2026-12-24 15:00 → 21:00（Asia/Shanghai）",
   "notes": [
     "本日 09:00 场已报 Cybercab 私车交付、Friend $999/月、METR 越权评估、Claude Opus 5.6 限速、Altman 联邦机构提案等，本期不重收"
@@ -64,7 +64,7 @@
               "type": "人物"
             }
           ],
-          "verify_note": "外部检索（Fortune 2026-12-24 01:43 GMT 首报、Business Insider 同日 11:35 同报薪资档；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "verify_note": "外部检索（Fortune 2026-12-24 01:43 GMT 首报、Business Insider 同日 11:35 同报薪资档；本条原文 https://36kr.com/p/4126138710987520 直链可点）",
           "provenance": {
             "url": "https://36kr.com/p/4126138710987520",
             "raw_ref": "reports/raw/2026-12-24-2100.json#candidates[21]",
@@ -199,7 +199,7 @@
               "type": "人物"
             }
           ],
-          "verify_note": "外部检索（Yahoo Finance 2026-12-22 15:10 GMT 与 Benzinga 2026-12-22 03:25 GMT 同报该言论，24-7 Wall St 2026-12-23 记两日跌 11%；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "verify_note": "外部检索（Yahoo Finance 2026-12-22 15:10 GMT 与 Benzinga 2026-12-22 03:25 GMT 同报该言论，24-7 Wall St 2026-12-23 记两日跌 11%；本条原文 https://36kr.com/p/4125995627747205 直链可点）",
           "provenance": {
             "url": "https://36kr.com/p/4125995627747205",
             "raw_ref": "reports/raw/2026-12-24-2100.json#candidates[51]",
@@ -491,7 +491,7 @@
               "type": "企业"
             }
           ],
-          "verify_note": "外部检索（Reuters 2026-12-24 12:37 GMT《Dutch court orders Meta to halt sales of smart glasses in the Netherlands》、CNBC 同日 11:39 GMT、Bloomberg 12:47 GMT 同报，多源；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "verify_note": "外部检索（Reuters 2026-12-24 12:37 GMT《Dutch court orders Meta to halt sales of smart glasses in the Netherlands》、CNBC 同日 11:39 GMT、Bloomberg 12:47 GMT 同报，多源；The Verge 原文 https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands 直链可点）",
           "provenance": {
             "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
             "raw_ref": "reports/raw/2026-12-24-2100.json#candidates[12]",
