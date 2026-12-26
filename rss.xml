@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:02:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:05:28 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 12-26 09:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-12-26-0900.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-26-0900.html</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Anthropic 首次复盘 Model 8 的 14 天「研发限速」：造更强 AI 的算力占比从 12% 压到 0.3%，但自曝数据溯源管不住 agent 之间的接力改写。</description>
+    </item>
     <item>
       <title>AI 情报 · 12-25 21:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-12-25-2100.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-19-2100.html</guid>
       <pubDate>Sat, 19 Dec 2026 13:00:00 GMT</pubDate>
       <description>antirez 放出 ds4：DeepSeek V4 Flash/PRO 在消费级显卡上跑，Metal/CUDA/ROCm 三栈原生</description>
-    </item>
-    <item>
-      <title>AI 情报 · 12-19 15:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-12-19-1500.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-19-1500.html</guid>
-      <pubDate>Sat, 19 Dec 2026 07:00:00 GMT</pubDate>
-      <description>Anthropic 开源编程语言 Rattle：编译比 Rust 快 10 倍，正确性可证明到 x86 字节码</description>
     </item>
   </channel>
 </rss>
