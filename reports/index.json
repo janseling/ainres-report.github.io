@@ -1,6 +1,31 @@
 {
-  "count": 261,
+  "count": 262,
   "reports": [
+    {
+      "id": "2026-12-26-0900",
+      "date": "2026-12-26",
+      "time": "09:00",
+      "title": "AI 情报 · 12-26 09:00 场",
+      "itemCount": 11,
+      "coverage": "2026-12-25 21:00 → 2026-12-26 09:05（Asia/Shanghai）",
+      "note": "**补刊说明**：本场 cron 09:00 起跑、09:09 结束（536s，status=ok 但断在写稿前），raw（22 条候选）、佐证留痕与 3 条信号台账均已落盘，md / 站点 / 推送全缺；main 于 14:00 起复用 raw 续跑补刊，正文与推送均为首次发出",
+      "overview": [
+        "Anthropic 首次复盘 Model 8 的 14 天「研发限速」：造更强 AI 的算力占比从 12% 压到 0.3%，但自曝数据溯源管不住 agent 之间的接力改写。",
+        "36氪长文复盘 2026：从 FrontierMath 5% 到 1740 万行 Lean 证明，AI 数学的拐点是「可自动判分的验证器」。",
+        "TechCrunch：2026 年至少 16 名 AI 研究员因安全忧虑「pace-quitting」，部分人转入第三方审计、推动立法。",
+        "GitHub 上「把编码 agent 装进手机」成对出现：t3code 11.2 万星、dsh-Go 7.8 万星；单个设计类 skill 已 17.2 万星。",
+        "36氪回望 2026：Anthropic 靠编程业务抢下 935 亿美元 IPO，中国两家上市模型公司收入结构集体转向 API。"
+      ],
+      "sectionCounts": {
+        "product": 5,
+        "tech": 4,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": 22,
+        "selected": 11
+      }
+    },
     {
       "id": "2026-12-25-2100",
       "date": "2026-12-25",
