@@ -1,6 +1,31 @@
 {
-  "count": 264,
+  "count": 265,
   "reports": [
+    {
+      "id": "2026-12-27-2100",
+      "date": "2026-12-27",
+      "time": "21:00",
+      "title": "AI 情报 · 12-27 21:00 场",
+      "itemCount": 11,
+      "coverage": "2026-12-27 09:00 → 21:05（Asia/Shanghai）",
+      "note": "本日 09:00 场已报 10 条（已去重）；15:00 档未成刊，其窗口并入本期",
+      "overview": [
+        "Anthropic 的 270 条 Claude 生物学猜想里，肾病方向与中国药企既有管线几乎逐条重合（量子位）",
+        "清华×流形空间 Phycoder 以约十分之一算力把机器人操作成功率做到 81.35%，越过 GPT-6 Astra",
+        "赛索德 Sai RSI Agent 主打「仿真里试错、端侧部署不调云 API」，零样本跑 RoboTwin 与 NAVSIM",
+        "港科大与 Noiz 的 AuraWorld 让 Agent 审查自己的视频、反哺训练每个世界专属的渲染器",
+        "首尔大学教授称未公开科研构想与 Anthropic 员工邮件重合，宣布停用 Claude（当事人承认无法证明因果）"
+      ],
+      "sectionCounts": {
+        "product": 3,
+        "tech": 5,
+        "industry": 3
+      },
+      "rawStats": {
+        "candidates": 59,
+        "selected": 11
+      }
+    },
     {
       "id": "2026-12-27-0900",
       "date": "2026-12-27",
