@@ -1,6 +1,31 @@
 {
-  "count": 268,
+  "count": 269,
   "reports": [
+    {
+      "id": "2026-12-28-1500",
+      "date": "2026-12-28",
+      "time": "15:00",
+      "title": "AI 情报 · 12-28 15:00 场",
+      "itemCount": 10,
+      "coverage": "2026-12-28 09:05 → 2026-12-28 15:05（Asia/Shanghai）",
+      "note": "**补刊说明**：本场 cron 于 15:07 结束（8min，写稿前中断，raw/selected/evidence 已落盘、md 未写），main 复用 raw 续跑补刊",
+      "overview": [
+        "UT Austin 与牛津提出 CoCoder：让 Agent 先写架构与依赖图再分工，通过率比 Claude Code 的 Agent Teams 高 9.8 个百分点。",
+        "剑桥助理教授用 154 字节做出 95% 准确率的手写数字分类器，三行 Python 代码；网友几小时内卷到 130 字节。",
+        "物原科技发布 TensorAxiom：从八类「物理公理」预训练，12 个领域 30 项仿真任务，速度最高达传统求解器 1000 倍。",
+        "原方智能 Rehearsal、上交大 M-WAM：物理智能的两条新路线，一个在世界模型里预演，一个让机器人预报三维轨迹。",
+        "筷子科技发布 ViCoBench：7 款视频模型、14 万+ 评分单元的商用标准；Opus 5.6 靠 1.7 万行代码在浏览器里「捏活」一个 3D 数字人。"
+      ],
+      "sectionCounts": {
+        "product": 4,
+        "tech": 4,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": 15,
+        "selected": 10
+      }
+    },
     {
       "id": "2026-12-28-0900",
       "date": "2026-12-28",
