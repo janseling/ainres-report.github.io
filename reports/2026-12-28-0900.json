@@ -1,0 +1,642 @@
+{
+  "id": "2026-12-28-0900",
+  "date": "2026-12-28",
+  "time": "09:00",
+  "title": "AI 情报 · 12-28 09:00 场",
+  "generatedAt": "2026-12-28T01:23:54.132Z",
+  "coverage": "2026-12-27 21:00 → 2026-12-28 09:05（Asia/Shanghai）",
+  "notes": [
+    "去重：12-27 21:00 场 11 条已排除；上日 15:00 档未成刊，其窗口已并入 12-27 21:00 场"
+  ],
+  "itemCount": 11,
+  "rawStats": {
+    "candidates": 56,
+    "selected": 11
+  },
+  "overview": [
+    "OpenAI 再挂 8 篇预印本，宣称给出 BSD 猜想强形式证明并把结果推广到数域上的阿贝尔簇（36氪）",
+    "不用数据、不训练：MBZUAI 让 Claude 写代码直接算出 19,936 个参数，9 类推理题全拿满分（新智元）",
+    "谷歌给 Gemini 加密码分析护栏，连「缩小计算复杂性类别差距」这类基础数学研究也纳入限制（DeepMind 官方）",
+    "财新：50 多家第三方支付机构银企直连端口被 AI 工具攻破，一家企业被盗划数百万元（和讯）",
+    "摩根大通测算六大巨头 2026–2028 自由现金流缺口约 9300 亿美元，2029 年转正几乎全靠 SpaceX"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "MiniMax 公开 AI 管家 Bunny 底层架构：一条主对话统筹 20 项并行任务",
+          "meta": "36氪·2026-12-28 08:54",
+          "urls": [
+            "https://36kr.com/p/4131158187681538"
+          ],
+          "summary": "官方要点是「一条主对话 + 多路并行子任务」：消息进出拆成收件与发件两端，工作管家常驻运转而非按单次请求临时拉起，同一窗口可并排推进 20 项任务。第三方技术分析将其归入多 Agent 生产级架构样本；智源社区 12-25 提及 Bunny 的 harness 将开源。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "常驻 + 收发分离的价值不在并发数，而在「断线不丢任务、上下文不被单轮请求重置」；做垂直 Agent 的团队可以照抄这一层，省掉自研调度。"
+            },
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "管家形态一旦把 inbox/outbox 变成标准件，卖点就从模型分数转到调度与成本核算——这也是国产厂商互拼订阅盈亏的落点。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+网易技术分析",
+          "publish_time": "2026-12-28 08:54",
+          "verify_note": "外部检索（网易「固件更新中」2026-12-26 拆解其采用 Inbox/Outbox 异步常驻架构; https://www.163.com/dy/article/LF2FVNFI05561FZX.html）",
+          "entities": [
+            {
+              "name": "MiniMax",
+              "type": "企业"
+            },
+            {
+              "name": "Bunny",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131158187681538",
+            "raw_ref": "reports/raw/2026-12-28-0900.json#candidates[2]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-0900/01_36kr.com_5b057b0a.html",
+            "sha256": "cfe86a7650cf9f7e9b3b62747cf899b00166c1a4bff2fe76401e623278a28dd6",
+            "fetched_at": "2026-12-28T01:24:01.779Z"
+          }
+        },
+        {
+          "title": "深演智能与 BytePlus 联合推出面向 TikTok 的海外社媒 AI 营销方案",
+          "meta": "36氪·2026-12-28 08:16",
+          "urls": [
+            "https://36kr.com/p/4131133310674692"
+          ],
+          "summary": "深演智能（02723.HK）公告与 BytePlus 达成深度合作，方案面向 TikTok 海外达人营销，把素材投放、达人匹配与效果复盘打包成海外投放工具。多方转载同源，未见独立验证客户规模或投放效果。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "出海营销的工具层正在被「平台方模型能力 + 本地代理商数据」的组合锁定；小团队的可切入口不在全案，而在某一环节的素材生成与多语种审核。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "商业合作"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·港股公告",
+          "publish_time": "2026-12-28 08:16",
+          "verify_note": "外部检索（证券之星、AASTOCKS、智通财经同报同一份港股公告；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "深演智能",
+              "type": "企业"
+            },
+            {
+              "name": "BytePlus",
+              "type": "企业"
+            },
+            {
+              "name": "TikTok",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131133310674692",
+            "raw_ref": "reports/raw/2026-12-28-0900.json#candidates[14]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-0900/02_36kr.com_219a26ff.html",
+            "sha256": "ca772d0028557a10e8df8916bdf721058302fec72c491619525877287f0d63bb",
+            "fetched_at": "2026-12-28T01:24:02.142Z"
+          }
+        },
+        {
+          "title": "摩根大通测算六大 AI 巨头三年自由现金流缺口约 9300 亿美元，2029 年转正几乎全靠 SpaceX",
+          "meta": "36氪·2026-12-28 08:13",
+          "urls": [
+            "https://36kr.com/p/4131105544889862"
+          ],
+          "summary": "报告覆盖 Alphabet、亚马逊、Meta、SpaceX、微软、甲骨文六家：2026–2028 年合计自由现金流缺口约 9300 亿美元，其中 2027 年缺口最大 4750 亿；六年资本开支四年累计约 4.65 万亿美元。2029 年整体转为 1310 亿美元盈余，但 SpaceX 一家贡献 2770 亿，剔除后其余五家仍缺约 1450 亿。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "报告假设的支点是「算力出租收入高速增长 + 2029 年资本开支显著回落」，而算力租赁价格已在下行；这份缺口表本质是给 AI 基建的融资可持续性定价。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+华尔街见闻",
+          "publish_time": "2026-12-28 08:13",
+          "verify_note": "外部检索（华尔街见闻 2026-12-27 14:09 同报完整口径; https://m.sohu.com/a/1120467583_130887）",
+          "entities": [
+            {
+              "name": "摩根大通",
+              "type": "机构"
+            },
+            {
+              "name": "Alphabet",
+              "type": "企业"
+            },
+            {
+              "name": "Amazon",
+              "type": "企业"
+            },
+            {
+              "name": "Meta",
+              "type": "企业"
+            },
+            {
+              "name": "Microsoft",
+              "type": "企业"
+            },
+            {
+              "name": "SpaceX",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131105544889862",
+            "raw_ref": "reports/raw/2026-12-28-0900.json#candidates[18]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-0900/03_36kr.com_6b229e9b.html",
+            "sha256": "018e45b92ab63abed7072d60448199b16a0647ca645758d4e0d29c0873890a18",
+            "fetched_at": "2026-12-28T01:24:02.312Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "OpenAI 再挂 8 篇预印本，宣称给出 BSD 猜想强形式证明并推广到数域上的阿贝尔簇",
+          "meta": "36氪·2026-12-28 08:51",
+          "urls": [
+            "https://36kr.com/p/4131157877647112"
+          ],
+          "summary": "12-27 更新的公开数学仓库新增 8 篇标注 12-25 的预印本，称内部未发布模型给出 BSD 猜想强形式证明：除已有秩形式外，还给出 L 函数在 1 处展开后第一个非零项的系数公式，并把结果推广到数域上的阿贝尔簇。作者把这批手稿定位为「原始研究数据」，各篇验证进度不一。📌 跟踪回访 SIG-20261220-2100-2：仍未见同行评议或 Clay/算术几何社区的公开确认或反驳，宣称速度继续快于核验吞吐（部分进展，check 顺延 2027-01-11）。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "与 6 天前的弱形式、与 12-19 的秩形式相比，这次卖点在「结构性推广」而非单点结论——但数学界至今没有给出逐篇复核结论。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+凤凰网/爱范儿",
+          "publish_time": "2026-12-28 08:51",
+          "event_time": "2026-12-25",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（爱范儿早报 2026-12-28 08:00 同报 8 篇预印本; https://www.ifanr.com/1704750）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "克雷数学研究所",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131157877647112",
+            "raw_ref": "reports/raw/2026-12-28-0900.json#candidates[5]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-0900/04_36kr.com_d4d1792d.html",
+            "sha256": "a8533bc42b1d96ac99c5ae61850115dfae14fbde79eed6a0796a6ac94e2e7751",
+            "fetched_at": "2026-12-28T01:24:02.641Z"
+          }
+        },
+        {
+          "title": "不用数据不训练：MBZUAI 让 Claude 直接算出 19,936 个参数，9 类推理题全拿满分",
+          "meta": "36氪·2026-12-28 08:12",
+          "urls": [
+            "https://36kr.com/p/4131049299863297"
+          ],
+          "summary": "团队只给任务规则和模型空骨架，让 Claude 写 Python 用数学公式把 19,936 个参数直接算好填入，约 39 分钟一个模型；结构只有一层、循环复用。对照鲜明：Claude 自己解题准确率 26%、GPT-6.2 为 94%，而它造出的徒弟 1000 道迷宫全对；用数据从头训同结构模型，规模扩 16 倍仍是 0 分。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "把「现场造一个小工具并当场调到满分」变成可复用能力，比模型分数更接近 Agent 商业化——评测集之外的长尾任务里，这种自造工具的能力有明确付费场景。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "迷宫模型 API 成本约 19 美元、9 类任务全部 100%，说明该路线吃的是「可验证闭环」的任务，泛化边界仍待第三方评测。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+新智元",
+          "publish_time": "2026-12-28 08:12",
+          "verify_note": "外部检索（新智元 2026-12-27 16:53 详报论文细节; https://www.163.com/dy/article/LF5VLF140511ABV6.html）",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            },
+            {
+              "name": "MBZUAI",
+              "type": "机构"
+            },
+            {
+              "name": "Ahmed Heakl",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131049299863297",
+            "raw_ref": "reports/raw/2026-12-28-0900.json#candidates[22]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-0900/05_36kr.com_b2c272c7.html",
+            "sha256": "5f45a3956d27b8fb92f4f6baa15afc0477018f487d2a9693f835f9a4051ec216",
+            "fetched_at": "2026-12-28T01:24:02.962Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "icon": "🏛️",
+      "title": "政策监管",
+      "items": [
+        {
+          "title": "Google DeepMind 给 Gemini 加密码分析专项护栏，限制范围延伸到部分基础数学研究",
+          "meta": "Google DeepMind·2026-12-27 22:50",
+          "urls": [
+            "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+          ],
+          "summary": "官方称已开始在 Carbon 与 Neon 两款 Gemini 模型上推送新措施，并与美国政府沟通后更新《生成式 AI 禁止使用政策》，明确禁止用自家模型削弱广泛使用密码体系的安全性。三类行为被点名：攻破密码方案、削弱密码学所依赖的计算困难性假设、以影响安全的方式缩小计算复杂性类别之间的差距。官方同时承认新措施「偶尔可能误拒正常请求」，开发者仍可用 Gemini 做安全审计与后量子迁移。📌 跟踪回访 SIG-20261214-1500-3：与 GUI Agent 的生态授权是同一类「能力侧自限」，但走的是厂商政策而非接口协议，说明生态协同仍缺标准（check 顺延 2027-01-11）。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这是把「模型能力自限」写成产品策略的第一批案例，触发因素是 NSA/CISA 本月 2 日的后量子迁移建议——安全叙事正从卖防护转向砍能力。"
+            }
+          ],
+          "source_tier": "A",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "A源·官方原文",
+          "publish_time": "2026-12-27 22:50",
+          "entities": [
+            {
+              "name": "Google DeepMind",
+              "type": "企业"
+            },
+            {
+              "name": "Gemini",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+            "raw_ref": "reports/raw/2026-12-28-0900.json#candidates[39]",
+            "source_id": "deepmind",
+            "source_name": "Google DeepMind"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-0900/06_deepmind.google_626a9cf1.html",
+            "sha256": "ae7f7b142952ca492993493e3be1ca962fdb86b9cbe1f7e6031bd2cc0a0be8fb",
+            "fetched_at": "2026-12-28T01:24:05.797Z"
+          }
+        },
+        {
+          "title": "特朗普警告共和党人：新芯片出口管制法案会「让台海冲突不可避免」",
+          "meta": "TechCrunch·2026-12-28 06:15",
+          "urls": [
+            "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
+          ],
+          "summary": "据 Axios，这条代表总统发出的信息在假期期间送达国会共和党人，措辞称新管制「可能真的导致第三次世界大战」；与他周四「读完法案就会签署」的表态明显不同。此前中国已表态将采取「坚决反制措施」。📌 跟踪回访 SIG-20261221-0900-3：参议院打包三法案送众议院后的关键变量出现——总统本人开始反向施压，众院表决时间表与本轮条款粒度仍待落地（进展，check 顺延 2027-01-15）。",
+          "angles": [],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·TechCrunch 引 Axios",
+          "publish_time": "2026-12-28 06:15",
+          "verify_note": "未见独立来源(外查 12-28)",
+          "entities": [
+            {
+              "name": "Donald Trump",
+              "type": "人物"
+            },
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+            "raw_ref": "reports/raw/2026-12-28-0900.json#candidates[35]",
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-0900/07_techcrunch.com_7f526381.html",
+            "sha256": "4db3fac864dfd0ae3e594008bb19cb7ed18556a3df56eeaae0c0f844345b77b0",
+            "fetched_at": "2026-12-28T01:24:06.225Z"
+          }
+        },
+        {
+          "title": "纳德拉：应把模型与智能体视为内部风险，配「紧急制动」并限制其系统访问权限",
+          "meta": "36氪·2026-12-28 07:59",
+          "urls": [
+            "https://36kr.com/p/4131116851701248"
+          ],
+          "summary": "这是他新一篇长文（另一标题口径为「属于活着的人的黄金时代」）的安全主张：模型与智能体应被列入内部风险清单，需要人类可控的紧急制动装置，并由经批准的人掌握；智能体对系统与数据的访问权限应当分级收紧。此前 12-22 场报道过他对前沿实验室「既纵火又卖灭火器」的批评，本次落点从行业批评转向企业内控。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "当 CEO 级别开始要「按人授权的智能体权限 + 一键急停」，企业侧的 agent 权限网关、操作审计与回滚快照就有了采购理由。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管",
+            "安全"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-28 07:59",
+          "verify_note": "外部检索（富途牛牛 2026-12-27 15:58 转述同一篇文章；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Satya Nadella",
+              "type": "人物"
+            },
+            {
+              "name": "Microsoft",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131116851701248",
+            "raw_ref": "reports/raw/2026-12-28-0900.json#candidates[28]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-0900/08_36kr.com_8b2700fc.html",
+            "sha256": "5f45a3956d27b8fb92f4f6baa15afc0477018f487d2a9693f835f9a4051ec216",
+            "fetched_at": "2026-12-28T01:24:06.387Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "50 多家第三方支付机构银企直连端口遭 AI 工具攻击，一家企业被盗划数百万元",
+          "meta": "36氪·2026-12-28 08:13",
+          "urls": [
+            "https://36kr.com/p/4131093897570053"
+          ],
+          "summary": "多位支付行业人士称，银企直连业务端口涉及的结算账户被黑客借助 AI 工具入侵；银联人士确认有第四方机构接口被攻破，一家企业的银企直连接口由上海某支付机构代理商提供，损失达数百万元。银企直连与 ERP 等企业系统相连，处于内网与银行账户之间。目前公开报道未披露具体 AI 工具、各环节作用与总损失。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "攻击链一旦从「钓鱼人」变成「自动化探测接口 + 伪造指令」，企业侧预算会从员工安全意识培训转向接口层的异常行为检测。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "真正的缺口在银企直连这种「老旧但高权限」的专有接口——能做协议测绘、调用基线与转账金额异常拦截的小团队，客户名单是现成的。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "安全"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 财新+和讯/新浪财经",
+          "publish_time": "2026-12-28 08:13",
+          "event_time": "2026-12-24",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（和讯 2026-12-27 10:02 详报财新原报道; https://www.163.com/dy/article/LF5840UL0519D4UH.html）",
+          "entities": [
+            {
+              "name": "银联",
+              "type": "企业"
+            },
+            {
+              "name": "财新",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131093897570053",
+            "raw_ref": "reports/raw/2026-12-28-0900.json#candidates[17]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-0900/09_36kr.com_f201f05b.html",
+            "sha256": "5f45a3956d27b8fb92f4f6baa15afc0477018f487d2a9693f835f9a4051ec216",
+            "fetched_at": "2026-12-28T01:24:06.530Z"
+          }
+        },
+        {
+          "title": "多家中国企业反制 Anthropic：声湃按 UA 封禁爬虫，蚂蚁 inclusionAI 给模型加「NO CLAUDE」许可",
+          "meta": "爱范儿·2026-12-28 00:00",
+          "urls": [
+            "https://www.ifanr.com/1704750"
+          ],
+          "summary": "声湃 12-22 公告按 User-Agent 定向限制 ClaudeBot 与 Claude-SearchBot：过去一年记录 11,857 次音频抓取、涉 207 档播客 7,567 期，而同期用户端请求仅 96 次；蚂蚁 inclusionAI 对表格模型 RefineICL-2 采用「MIT + NO CLAUDE」许可，覆盖代码、两套权重、技术报告与文档；原点星辉同步出手。导火索是 Anthropic 限制外部用 Opus 做预训练相关研究。📌 跟踪回访 SIG-20261220-2100-1：反制已从个人仓库扩散到企业级（三家机构同步），但 OSI/SPDX 采纳与 SBOM 层面的组织迁移仍未见（部分兑现，check 顺延 2027-01-11）。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "许可证里写「禁止某厂商使用」，实际是把技术摩擦变成法务摩擦——采购方审计依赖树时会多一道人工判断。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 爱范儿+IT之家",
+          "publish_time": "2026-12-28 00:00",
+          "event_time": "2026-12-22",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（IT之家 2026-12-26 17:15 详报三家动作; https://m.163.com/dy/article/LF3EGTFF0511B8LM.html）",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "蚂蚁集团",
+              "type": "企业"
+            },
+            {
+              "name": "声湃",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.ifanr.com/1704750",
+            "raw_ref": "reports/raw/2026-12-28-0900.json#candidates[27]",
+            "source_id": "ifanr",
+            "source_name": "爱范儿"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-0900/10_www.ifanr.com_613c195d.html",
+            "sha256": "482779ea977f05c149c43e492885b2472d46eb8e4c55c48da4345fe011565071",
+            "fetched_at": "2026-12-28T01:24:06.728Z"
+          }
+        },
+        {
+          "title": "第一批 AI 视频独角兽「进厂拧螺丝」：Runway 开源机器人模型，视频公司集体转向具身智能",
+          "meta": "36氪·2026-12-28 08:59",
+          "urls": [
+            "https://36kr.com/p/4131088802096643"
+          ],
+          "summary": "Runway 官网新增 Robotics 页面，明码标价卖机器人控制、仿真测试与训练数据增强，并开源 270 亿参数 MoE 模型 Praxis-1：先「脑补」一小段未来视频，再由动作模块翻译成关节指令，已用于人形、六轴机械臂与仓储双臂机器人。同批起家的 Luma AI 亦在寻找具身智能方向，导火索是 Veo、Seedance、可灵在视频生成上的算力与流量碾压。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "视频生成的现金流被巨头拉平后，这批公司的唯一筹码是「世界模型 + 动作」，但机器人客户买单的是可靠性与部署，不是演示片。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "动作数据合成、仿真场景与失败样本标注是这条转型链上的确定性需求，比做本体更适合小团队。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+AppSo/虎嗅",
+          "publish_time": "2026-12-28 08:59",
+          "verify_note": "外部检索（AppSo 2026-12-26 原文经网易转载，详述 Praxis-1; https://www.163.com/dy/article/LF3GVQHN0511CSAO.html）",
+          "entities": [
+            {
+              "name": "Runway",
+              "type": "企业"
+            },
+            {
+              "name": "Luma AI",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131088802096643",
+            "raw_ref": "reports/raw/2026-12-28-0900.json#candidates[0]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-0900/11_36kr.com_41add33b.html",
+            "sha256": "5f45a3956d27b8fb92f4f6baa15afc0477018f487d2a9693f835f9a4051ec216",
+            "fetched_at": "2026-12-28T01:24:06.859Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "AI 代理攻击进入企业资金链后，银企直连类接口的合规与采购条款怎么变",
+      "text": "（SIG-20261228-0900-1，check 2027-01-11）：是否有央行或支付清算协会正式通报；银行是否强制换发接口凭证、加限额；是否有安全厂商公布「AI 攻击检测」订单",
+      "sigId": "SIG-20261228-0900-1"
+    },
+    {
+      "lead": "「不训练、直接算权重」的模型生成路线能否复现并产品化",
+      "text": "（SIG-20261228-0900-3，check 2027-01-11）：第三方复现与开源实现；是否被集成进主流 agent 工具链作为「现场造工具」技能；独立评测能否给出泛化边界",
+      "sigId": "SIG-20261228-0900-3"
+    },
+    {
+      "lead": "「许可证政治」能否变成可执行采购条款",
+      "text": "反制已从个人仓库扩到企业级（声湃、蚂蚁 inclusionAI、原点星辉），MITNC 之外的「NO CLAUDE」许可也被正式使用；OSI/SPDX 与 SBOM 迁移仍无进展",
+      "sigId": "SIG-20261220-2100-1"
+    },
+    {
+      "lead": "芯片出口管制三法案在众议院能否通过",
+      "text": "参议院打包送众院后，总统本人反向施压称会「导致台海冲突不可避免」，众院表决时间表与条款粒度待落地",
+      "sigId": "SIG-20261221-0900-3"
+    }
+  ],
+  "sourceStatus": [
+    "- 中国信通院：DOWN（HTTP 412），连续 8 轮",
+    "- Reddit：DOWN（全部 sub 抓取失败），连续 5 轮",
+    "- Moonshot（Kimi 研究博客）：DOWN（parse 0 条），连续 10 轮",
+    "- 另：openai（403）、geekpark（403）、hn（SSL exit 35）失败；Anthropic、GitHub Trending 连续 3 轮 OK 但需关注"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-28-0900.json",
+    "evidence_file": "reports/raw/2026-12-28-0900.evidence.json",
+    "snapshot_dir": "archives/2026-12-28-0900/",
+    "raw_candidates": 56,
+    "matched": 11
+  }
+}
