@@ -1,0 +1,537 @@
+{
+  "id": "2026-12-27-1500",
+  "date": "2026-12-27",
+  "time": "15:00",
+  "title": "AI 情报 · 12-27 15:00 场",
+  "generatedAt": "2026-12-28T01:02:23.964Z",
+  "coverage": "2026-12-27 09:05 → 2026-12-27 15:05（Asia/Shanghai）",
+  "notes": [
+    "**补刊说明**：本场 cron 于 15:13 采集完成（raw 36 条候选落盘）后写稿中断，md 未落盘，main 复用 raw 续跑补刊；本日 0900 场与 2100 场条目已去重"
+  ],
+  "itemCount": 11,
+  "rawStats": {
+    "candidates": 36,
+    "selected": 11
+  },
+  "overview": [
+    "腾讯签下 AI 影视协议：买的是「一部电影的制作经验能继续参与下一部」的产能，不是模型。",
+    "苹果与伯克希尔成了 AI 交易的对冲标的——市场开始把 AI 当作需要做空对冲的单一风险源。",
+    "MIT 校长论文被疑造假，36氪称「大复核时代」来临：AI 正在查全球癌症论文。",
+    "全球 IPO 资金正向 AI 企业集中；特斯拉与 SpaceX 合并谈判重启的传闻再起，分析师预期新年前后有消息。",
+    "沐曦股份披露全年参与 31 项标准、开源活动覆盖 500 所高校；鸿蒙迎来第一个 1 亿。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "腾讯这份 AI 影视协议到底买什么：买的是「制作经验能进入下一部电影」",
+          "meta": "36氪·2026-12-27 14:23",
+          "urls": [
+            "https://36kr.com/p/4130054134686464"
+          ],
+          "summary": "36氪的解读是：AI 影视竞争的关键在于让一部电影的制作经验继续参与下一部电影的生产，而不是单点生成能力。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "影视工业的核心资产是「可复用的经验」——谁把它变成数据与工具，谁就掌握了续集的成本曲线。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "商业合作"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-27 14:23",
+          "verify_note": "未见独立来源（外查 12-27；本条原文 https://36kr.com/p/4130054134686464 ）",
+          "entities": [
+            {
+              "name": "腾讯",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4130054134686464",
+            "raw_ref": "reports/raw/2026-12-27-1500.json#candidates[4]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-27-1500/01_36kr.com_6c6663eb.html",
+            "sha256": "c2ab6ba543b4fe28f751804f19aaa968dec53b6ab13f5d3e5340919d310a67dd",
+            "fetched_at": "2026-12-28T01:02:43.162Z"
+          }
+        },
+        {
+          "title": "全球 IPO 资金向 AI 企业集中",
+          "meta": "36氪·2026-12-27 11:52",
+          "urls": [
+            "https://36kr.com/p/4129870514595590"
+          ],
+          "summary": "全球 IPO 募资正向 AI 相关企业集中。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "一级市场资金集中到单一赛道，意味着非 AI 企业的融资窗口正在关闭——这是估值分化的直接体现。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-27 11:52",
+          "verify_note": "未见独立来源（外查 12-27；本条原文 https://36kr.com/p/4129870514595590 ）",
+          "entities": [
+            {
+              "name": "AI 企业",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4129870514595590",
+            "raw_ref": "reports/raw/2026-12-27-1500.json#candidates[20]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-27-1500/02_36kr.com_12eb935c.html",
+            "sha256": "064ded671dd2f1d56ac1fe5f69dbc760b475d7066746503fecfef583c7ba429e",
+            "fetched_at": "2026-12-28T01:02:43.423Z"
+          }
+        },
+        {
+          "title": "沐曦股份 MACA 开源年会：全年参与 31 项标准，开源活动覆盖 500 所高校",
+          "meta": "36氪·2026-12-27 10:18",
+          "urls": [
+            "https://36kr.com/p/4129847657637385"
+          ],
+          "summary": "国产 GPU 厂商披露全年参与编制或跟踪 31 项标准，开源活动覆盖 500 所高校。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "国产算力走「标准 + 高校生态」的路线，比单纯卖卡更能形成长期壁垒——一旦高校课程以你的指令集为准，人才与采购都会被锁定。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-27 10:18",
+          "verify_note": "未见独立来源（外查 12-27；本条原文 https://36kr.com/p/4129847657637385 ）",
+          "entities": [
+            {
+              "name": "沐曦股份",
+              "type": "企业"
+            },
+            {
+              "name": "MACA",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4129847657637385",
+            "raw_ref": "reports/raw/2026-12-27-1500.json#candidates[32]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-27-1500/03_36kr.com_86e2f266.html",
+            "sha256": "1c800bd1985856836f4615a8f6c269e8415e4244cbeedb8ae844fdc3a1f340c0",
+            "fetched_at": "2026-12-28T01:02:44.631Z"
+          }
+        },
+        {
+          "title": "鸿蒙的第一个 1 亿，属于谁",
+          "meta": "爱范儿·2026-12-27 11:00",
+          "urls": [
+            "https://www.ifanr.com/1704626"
+          ],
+          "summary": "文章讨论鸿蒙生态第一个 1 亿量级的归属：一个操作系统的生长靠千千万万人的接力。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "生态起量之后，最先受益的是跟着系统迁移的第三方开发者——这类窗口通常只有一两年。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-27 11:00",
+          "verify_note": "未见独立来源（外查 12-27；本条原文 https://www.ifanr.com/1704626 ）",
+          "entities": [
+            {
+              "name": "华为",
+              "type": "企业"
+            },
+            {
+              "name": "鸿蒙",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.ifanr.com/1704626",
+            "raw_ref": "reports/raw/2026-12-27-1500.json#candidates[27]",
+            "source_id": "ifanr",
+            "source_name": "爱范儿"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-27-1500/04_www.ifanr.com_4f98396d.html",
+            "sha256": "d60784a295479766e0bca8e4d2f46d75f6c1f5bf3a8dbfdff741de377c57afc0",
+            "fetched_at": "2026-12-28T01:02:44.783Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "原来 OpenAI 找到了数学猜想的「万能钥匙」",
+          "meta": "36氪·2026-12-27 11:15",
+          "urls": [
+            "https://36kr.com/p/4129845269276421"
+          ],
+          "summary": "文章标题称 OpenAI 找到了数学猜想的某种「万能钥匙」，正文提到张量的欧几里得几何这一工具视角。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "如果 AI 真的把「猜想 → 证明」做成通用流程，数学界的评审与发表制度会被迫改造——验证能力会成为新的瓶颈。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-27 11:15",
+          "verify_note": "未见独立来源（外查 12-27；本条原文 https://36kr.com/p/4129845269276421 ）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4129845269276421",
+            "raw_ref": "reports/raw/2026-12-27-1500.json#candidates[24]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-27-1500/05_36kr.com_6e220a4b.html",
+            "sha256": "9e419fa34ee5b6855cb9f70c7d65c339e9a0ede4f4a5c67dd9494d7bad61c918",
+            "fetched_at": "2026-12-28T01:02:45.133Z"
+          }
+        },
+        {
+          "title": "MIT 校长论文被疑造假，AI 要查遍全球癌症论文？",
+          "meta": "36氪·2026-12-27 12:10",
+          "urls": [
+            "https://36kr.com/p/4129948290066185"
+          ],
+          "summary": "36氪报道 MIT 校长一篇论文被疑造假，并称「大复核时代」来临——AI 有能力对全球癌症论文做批量核查。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "AI 批量审稿把「学术打假」从个案变成系统性扫描，期刊与基金的诚信核查流程会被重构。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "安全"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-27 12:10",
+          "verify_note": "未见独立来源（外查 12-27；本条原文 https://36kr.com/p/4129948290066185 ）",
+          "entities": [
+            {
+              "name": "MIT",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4129948290066185",
+            "raw_ref": "reports/raw/2026-12-27-1500.json#candidates[17]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-27-1500/06_36kr.com_58ed4639.html",
+            "sha256": "a54ba355fab7c00375796cbf078e095c5d29ea3dc75c4029e7b06620f2002de6",
+            "fetched_at": "2026-12-28T01:02:45.404Z"
+          }
+        },
+        {
+          "title": "玩了这个「千禧年模型」，治愈了我的 AI 焦虑",
+          "meta": "36氪·2026-12-27 11:15",
+          "urls": [
+            "https://36kr.com/p/4129893676803589"
+          ],
+          "summary": "一篇关于「千禧年模型」的体验稿，作者自述用它治愈了对 AI 的焦虑。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "情绪价值型 AI 产品的付费意愿往往高于效率工具——「治愈焦虑」本身就是可定价的卖点。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "低",
+          "confidence_note": "B单源·观点稿",
+          "publish_time": "2026-12-27 11:15",
+          "verify_note": "未见独立来源（外查 12-27；本条原文 https://36kr.com/p/4129893676803589 ）",
+          "entities": [
+            {
+              "name": "千禧年模型",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4129893676803589",
+            "raw_ref": "reports/raw/2026-12-27-1500.json#candidates[25]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-27-1500/07_36kr.com_2c3128c4.html",
+            "sha256": "e93df25fe5bfe9f47ef7bab3e689ae89a8c25a3b2d5f03438936152f9ce120e3",
+            "fetched_at": "2026-12-28T01:02:45.603Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "AI 巨头们的大串门理论",
+          "meta": "36氪·2026-12-27 14:54",
+          "urls": [
+            "https://36kr.com/p/4130052509361666"
+          ],
+          "summary": "36氪以「流水席的账」为喻，讨论 AI 巨头之间互相拜访、互相投资的关系网。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "巨头互投意味着竞争与合作边界模糊——这种结构下，小厂商最容易被「谁都能做」的叙事挤压。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-27 14:54",
+          "verify_note": "未见独立来源（外查 12-27；本条原文 https://36kr.com/p/4130052509361666 ）",
+          "entities": [
+            {
+              "name": "AI 巨头",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4130052509361666",
+            "raw_ref": "reports/raw/2026-12-27-1500.json#candidates[0]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-27-1500/08_36kr.com_8a03fcc3.html",
+            "sha256": "f997ff581b51f200e3cd4ee3f130ae25287ea5bc9025f9bfc8d1e25276974de6",
+            "fetched_at": "2026-12-28T01:02:45.814Z"
+          }
+        },
+        {
+          "title": "苹果、伯克希尔成为 AI 交易的对冲标的",
+          "meta": "36氪·2026-12-27 13:15",
+          "urls": [
+            "https://36kr.com/p/4129913871050240"
+          ],
+          "summary": "报道指出苹果与伯克希尔被当作 AI 交易的对冲标的。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "市场把 AI 当成需要做空对冲的单一风险源——这本身就是「AI 泡沫论」进入主流配置的信号。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-27 13:15",
+          "verify_note": "未见独立来源（外查 12-27；本条原文 https://36kr.com/p/4129913871050240 ）",
+          "entities": [
+            {
+              "name": "Apple",
+              "type": "企业"
+            },
+            {
+              "name": "Berkshire Hathaway",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4129913871050240",
+            "raw_ref": "reports/raw/2026-12-27-1500.json#candidates[12]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-27-1500/09_36kr.com_52d1d99a.html",
+            "sha256": "48fa1bb9602fc3155349067719bb2583b4b60c3ca6bef103eb25fdefa479dd2d",
+            "fetched_at": "2026-12-28T01:02:46.018Z"
+          }
+        },
+        {
+          "title": "Coinbase 圣诞日遭攻击：加密盗窃破百亿美元，网络安全支出再被推高",
+          "meta": "36氪·2026-12-27 11:40",
+          "urls": [
+            "https://36kr.com/p/4129865064670729"
+          ],
+          "summary": "Coinbase 在圣诞日遭到攻击，加密领域盗窃规模突破百亿美元。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "每一起大规模攻击都会推高下一年的安全预算——攻防双方都在用 AI，安全支出会成为 AI 时代最确定的增长项之一。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "安全"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-27 11:40",
+          "verify_note": "未见独立来源（外查 12-27；本条原文 https://36kr.com/p/4129865064670729 ）",
+          "entities": [
+            {
+              "name": "Coinbase",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4129865064670729",
+            "raw_ref": "reports/raw/2026-12-27-1500.json#candidates[21]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-27-1500/10_36kr.com_4aa360c6.html",
+            "sha256": "4db713f582393ca1d6179fe004973cdb2685fc2ada6fe611340a6d41a4813c52",
+            "fetched_at": "2026-12-28T01:02:46.212Z"
+          }
+        },
+        {
+          "title": "特斯拉-SpaceX 合并谈判重启有望？分析师预期新年前后或有消息",
+          "meta": "36氪·2026-12-27 12:30",
+          "urls": [
+            "https://36kr.com/p/4129871386699524"
+          ],
+          "summary": "分析师称两家合并谈判可能重启，新年前后或许有消息。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "若合并，马斯克旗下算力、储能与航天的资源可以打通——AI 基建的「自持电力」路线会再添一个样板。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "低",
+          "confidence_note": "B单源·分析师预期",
+          "publish_time": "2026-12-27 12:30",
+          "verify_note": "未见独立来源（外查 12-27；本条原文 https://36kr.com/p/4129871386699524 ）",
+          "entities": [
+            {
+              "name": "Tesla",
+              "type": "企业"
+            },
+            {
+              "name": "SpaceX",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4129871386699524",
+            "raw_ref": "reports/raw/2026-12-27-1500.json#candidates[14]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-27-1500/11_36kr.com_9bd102e4.html",
+            "sha256": "9d230254bb7928f67b3d8fa5b4c3d3a14f75097aba62ff6960bc719ac90a2ed1",
+            "fetched_at": "2026-12-28T01:02:46.400Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "AI 批量审稿会不会改变学术出版",
+      "text": "（SIG-20261227-1500-1，check 2027-02-15）：盯是否出现面向期刊的「AI 全量复核」服务、是否有第二起由 AI 发现的论文造假、资助方是否把 AI 核查写进验收条款。",
+      "sigId": "SIG-20261227-1500-1"
+    },
+    {
+      "lead": "影视工业的经验资产化",
+      "text": "（SIG-20261227-1500-2，check 2027-02-10）：盯腾讯 AI 影视协议是否披露具体标的、是否有第二家平台签同类协议、制作经验是否变成可交易的授权品。",
+      "sigId": "SIG-20261227-1500-2"
+    }
+  ],
+  "sourceStatus": [
+    "- 中国信通院：DOWN（HTTP 412）",
+    "- Reddit：DOWN（全部 sub 抓取失败）",
+    "- Moonshot(Kimi 研究博客)：DOWN（parse 0 条）"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-27-1500.json",
+    "evidence_file": null,
+    "snapshot_dir": "archives/2026-12-27-1500/",
+    "raw_candidates": 36,
+    "matched": 11
+  }
+}
