@@ -1,5 +1,5 @@
 {
-  "count": 265,
+  "count": 266,
   "reports": [
     {
       "id": "2026-12-27-2100",
@@ -49,6 +49,31 @@
       "rawStats": {
         "candidates": 29,
         "selected": 10
+      }
+    },
+    {
+      "id": "2026-12-26-2100",
+      "date": "2026-12-26",
+      "time": "21:00",
+      "title": "AI 情报 · 12-26 21:00 场",
+      "itemCount": 11,
+      "coverage": "2026-12-26 15:05 → 2026-12-26 21:05（Asia/Shanghai）",
+      "note": "**补刊说明**：本场 cron 于 20:5x 采集完成（raw 32 条候选已落盘）但写稿中断，main 复用 raw 续跑补刊；12-27 场已覆盖本场时段后的窗口",
+      "overview": [
+        "OpenAI 让 GPT-Ada 直接「造世界」：写代码调 3D 工具搭场景，不走 Sora 那条逐帧生成的老路。",
+        "字节 Seed 与清华提出 VTA：约 20 小时机器人数据，就能泛化到未见任务与细粒度指令跟随。",
+        "AI Agent 有了自己的操作系统：T3Code 让用户从一台机器给另一台机器上的 Agent 分派任务。",
+        "中国日均词元（token）调用量超 1200 万亿；2026 年人形机器人出货量占全球九成以上。",
+        "华为云通过国家首批智算云服务安全评估试点。"
+      ],
+      "sectionCounts": {
+        "product": 3,
+        "tech": 5,
+        "industry": 3
+      },
+      "rawStats": {
+        "candidates": 32,
+        "selected": 11
       }
     },
     {
