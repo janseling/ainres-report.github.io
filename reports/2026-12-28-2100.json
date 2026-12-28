@@ -1,0 +1,719 @@
+{
+  "id": "2026-12-28-2100",
+  "date": "2026-12-28",
+  "time": "21:00",
+  "title": "AI 情报 · 12-28 21:00 场",
+  "generatedAt": "2026-12-28T13:54:04.203Z",
+  "coverage": "2026-12-28 15:05 → 2026-12-28 21:05（Asia/Shanghai）",
+  "notes": [
+    "**补刊说明**：本场 cron 于 21:14 结束（14min，写稿前中断，raw/evidence 已落盘、md 未写），main 复用 raw 续跑补刊；本日 0900/1500 场条目已去重"
+  ],
+  "itemCount": 14,
+  "rawStats": {
+    "candidates": 68,
+    "selected": 14
+  },
+  "overview": [
+    "Claude Desktop 被曝暗藏加密模块「褐雀」：Windows 版离线查 153 次、扒出 136 项信息，官方称是针对倒卖账号的测试、已关。",
+    "微软向 10 亿人推送了一个「用 Claude 一周 vibe 出来」的 Win11 内置应用，更新后大量用户找不到它。",
+    "从超 10000 个恶意 Skill 看 AI 编程供应链失守：开发者提前八天贴出恶意样本哈希，官方仓库无人回复。",
+    "2026 年 AI 短剧前 10 个月上线近 55 万部、同比近 17 倍，其中超 94% 为 AI 剧；从业者却在毕业时转行。",
+    "2027 年 AI 算力将更紧缺；伊利亚的 SSI「训练两年半」终于要发产品了。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "微软给 10 亿人推了个「用 Claude 一周 vibe 出来」的 Win11 内置应用",
+          "meta": "36氪·2026-12-28 17:06",
+          "urls": [
+            "https://36kr.com/p/4131519320680193"
+          ],
+          "summary": "微软首次大规模推送由 Claude vibe 出来的代码：一个 Win11 内置应用（VibePhotos），系统更新后大量用户找不到应用入口。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这是「AI 写代码进系统级分发」的第一个大样本——1 亿级用户的装机量比任何 benchmark 都能验证 AI 代码在真实环境的可靠性。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "系统级应用被 AI 重写，最先受益的是做「AI 代码质量审计与回滚」的团队；最先受损的是传统外包开发。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 新浪财经+cnBeta",
+          "publish_time": "2026-12-28 17:06",
+          "verify_note": "外部检索（新浪财经、cnBeta、搜狐多源同报 Windows 11 照片应用 VibePhotos；本条原文 https://36kr.com/p/4131519320680193 实测 200）",
+          "entities": [
+            {
+              "name": "微软",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            },
+            {
+              "name": "Windows 11",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131519320680193",
+            "raw_ref": "reports/raw/2026-12-28-2100.json#candidates[39]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-2100/01_36kr.com_96d66c3a.html",
+            "sha256": "7f3a97c33a9c4b2e2643cb06c8097af036ef3ff1c4c0d2c95bc83132317550d1",
+            "fetched_at": "2026-12-28T13:54:14.315Z"
+          }
+        },
+        {
+          "title": "飞渡科技完成新一轮融资，加速推进物理 AI 技术演进与落地",
+          "meta": "36氪·2026-12-28 18:21",
+          "urls": [
+            "https://36kr.com/p/4131727839291143"
+          ],
+          "summary": "报道称本轮融资是飞渡面向下一阶段技术竞争的资源组合，方向是物理 AI 技术演进与落地。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "物理 AI 的融资在 12 月仍然活跃——与 12 月具身智能融资退潮的叙事形成对照，说明「工业仿真/物理求解」这条线被单列看待。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-28 18:21",
+          "verify_note": "未见独立来源（外查 12-28；仅见同稿转载与 10 月旧报道，本条原文 https://36kr.com/p/4131727839291143 实测 200）",
+          "entities": [
+            {
+              "name": "飞渡科技",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131727839291143",
+            "raw_ref": "reports/raw/2026-12-28-2100.json#candidates[32]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-2100/02_36kr.com_378461aa.html",
+            "sha256": "08e6aab743cc19062c35ed1340dc0ebdbd89ddb036f25174bff3d8dcafe6bb15",
+            "fetched_at": "2026-12-28T13:54:14.627Z"
+          }
+        },
+        {
+          "title": "openJiuwen JiuwenRouter 拿下模型路由双榜第一：质量不降前提下显著降本",
+          "meta": "量子位·2026-12-28 15:02",
+          "urls": [
+            "https://www.qbitai.com/2026/12/519915.html"
+          ],
+          "summary": "报道称该路由在质量不降的前提下成本节省率最高达 66.5%，拿下模型路由双榜第一。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "路由层的价值在「成本」而非「能力」——如果 66.5% 的节省可复现，几乎所有多模型调用的应用都会把路由当标配。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-28 15:02",
+          "verify_note": "未见独立来源（外查 12-28；仅见聚合站同稿，佐证以 LLMRouterBench/TwinRouterBench 榜单官方页自述为限；本条原文 https://www.qbitai.com/2026/12/519915.html ）",
+          "entities": [
+            {
+              "name": "openJiuwen",
+              "type": "机构"
+            },
+            {
+              "name": "JiuwenRouter",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/519915.html",
+            "raw_ref": "reports/raw/2026-12-28-2100.json#candidates[54]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-2100/03_www.qbitai.com_a18fabe2.html",
+            "sha256": "d5be7c17592d4a4037122c67926f12c9b436d46cbbc86d82143e64798f9b0fa2",
+            "fetched_at": "2026-12-28T13:54:14.867Z"
+          }
+        },
+        {
+          "title": "伊利亚的 SSI 训练两年半，终于要发产品了？",
+          "meta": "36氪·2026-12-28 16:15",
+          "urls": [
+            "https://36kr.com/p/4131570104672777"
+          ],
+          "summary": "36氪称 Anthropic、OpenAI 接连踩刹车之际，伊利亚的 SSI 或要「出山」发产品。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "超级对齐路线（SSI）两年半不出产品是行业最大悬念之一——若真发产品，将是「安全优先路线」第一次接受市场检验。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-28 16:15",
+          "verify_note": "未见独立来源（外查 12-28；本条原文 https://36kr.com/p/4131570104672777 实测 200）",
+          "entities": [
+            {
+              "name": "SSI",
+              "type": "企业"
+            },
+            {
+              "name": "Ilya Sutskever",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131570104672777",
+            "raw_ref": "reports/raw/2026-12-28-2100.json#candidates[49]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-2100/04_36kr.com_203b96a1.html",
+            "sha256": "fae5f6cfb79d901cb783be61ca19da084e4ad1f9c5947a0ada2afe89cf531cba",
+            "fetched_at": "2026-12-28T13:54:15.069Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "Claude Desktop 被曝暗藏加密模块「褐雀」：Windows 版查电脑 153 次、扒出 136 项信息",
+          "meta": "新智元·2026-12-28 19:09",
+          "urls": [
+            "https://m.sohu.com/a/1121006657_473283"
+          ],
+          "summary": "该加密模块「褐雀 Umber Finch」被指会检查设备：Windows 版离线可查 153 次、扒出 136 项信息，Mac 版 70 项，两版本模块哈希一致。内容包括显卡/内存、杀毒软件、VPN、远程桌面与 SSH 状态、机器名，并每 5 秒统计键盘与鼠标次数；关闭隐私统计设置也不生效。官方回应称是防黑产「养账号」的测试，工程师承认抓倒卖账号的测试已关。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "企业版 Claude 采购会因此多出一项尽调：客户端到底采集什么、能否关闭、数据流向哪里——这类「Agent 客户端可信度」的审计会成为新品类。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "硬件指纹去重是反薅羊毛的标准手段，问题在于透明度：用户无法关闭的采集，在欧盟 GDPR 口径下风险极高。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "安全"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 凤凰网科技+CryptoRank",
+          "publish_time": "2026-12-28 19:09",
+          "verify_note": "外部检索（凤凰网科技、CryptoRank 等多源同报；36氪 12:22 同题报道《把用户当贼防的Claude》 https://36kr.com/p/4131726235182595 ）",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude Desktop",
+              "type": "产品"
+            },
+            {
+              "name": "褐雀 Umber Finch",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1121006657_473283",
+            "raw_ref": "reports/raw/2026-12-28-2100.json#candidates[29]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-2100/05_m.sohu.com_3a327a8c.html",
+            "sha256": "6cc286302a56b62cad12a79624f3b1d516255c573f8debc3278943a28ddf3ca5",
+            "fetched_at": "2026-12-28T13:54:15.257Z"
+          }
+        },
+        {
+          "title": "从超 10000 个恶意 Skill 看 AI 编程供应链失守：LeaderboardCoup 独立复测",
+          "meta": "36氪·2026-12-28 19:09",
+          "urls": [
+            "https://36kr.com/p/4131635224192512"
+          ],
+          "summary": "报道披露 AI 编程工具的技能/Skill 生态里存在超 10000 个恶意 Skill；开发者提前八天把恶意样本 SHA-256 哈希贴在官方仓库，无人回复。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "Skill/MCP 生态的供给端几乎零审核——这与早期 npm 投毒如出一辙，安全厂商的企业级「技能仓库审计」会是下一个必买项。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "给企业做「内部技能白名单 + 依赖扫描」的工具窗口已经打开：官方仓库不审，企业只能自建准入。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "安全"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 JFrog+Unite.AI",
+          "publish_time": "2026-12-28 19:09",
+          "verify_note": "外部检索（JFrog 原调查 + Unite.AI、腾讯新闻、OrcaRouter 多源同报；本条原文 https://36kr.com/p/4131635224192512 实测 200）",
+          "entities": [
+            {
+              "name": "JFrog",
+              "type": "企业"
+            },
+            {
+              "name": "LeaderboardCoup",
+              "type": "产品"
+            },
+            {
+              "name": "skills.sh",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131635224192512",
+            "raw_ref": "reports/raw/2026-12-28-2100.json#candidates[30]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-2100/06_36kr.com_7c7ccb32.html",
+            "sha256": "a590a1ed3fe39af1bf89a6b54e1005dc8550bd0cc4f4e3c6175bd9a406a883d2",
+            "fetched_at": "2026-12-28T13:54:15.476Z"
+          }
+        },
+        {
+          "title": "2027 年 AI 算力将迎来更为紧缺的一年",
+          "meta": "36氪·2026-12-28 20:22",
+          "urls": [
+            "https://36kr.com/p/4131830587795200"
+          ],
+          "summary": "文章判断：处于产业链上游的互联网大厂与基模公司能否在短缺中支撑下一轮模型演进与应用爆发，将决定中美 AI 差距是缩小还是拉大。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "算力紧缺已从「显卡不够」变成「电力+产能+供应链」的复合约束，2027 的采购节奏会被这条判断影响。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-28 20:22",
+          "verify_note": "外部检索（新浪财经同稿转载，界面新闻原创，无第二家独立采写；本条原文 https://36kr.com/p/4131830587795200 实测 200）",
+          "entities": [
+            {
+              "name": "AI 算力产业链",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131830587795200",
+            "raw_ref": "reports/raw/2026-12-28-2100.json#candidates[10]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-2100/07_36kr.com_2144cadc.html",
+            "sha256": "8edae309dbbb7e39d200cd941fb7abfdec962182605c0ba43726b50e0d84e309",
+            "fetched_at": "2026-12-28T13:54:15.689Z"
+          }
+        },
+        {
+          "title": "中国博士生给 AI 开发「减肥药」：为 DeepSeek 省出 10 万块 1TB 硬盘",
+          "meta": "36氪·2026-12-28 16:16",
+          "urls": [
+            "https://36kr.com/p/4131566648041990"
+          ],
+          "summary": "报道讲的是 KV cache 压缩：AI 读一本书为何要做 32 份笔记，博士生找到了更省的做法（文内提 LastKV KV cache）。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "缓存压缩的收益是直接换算成硬盘钱的——10 万块 1TB 硬盘这个量级说明推理成本里缓存占比极高，这块的优化回报比换硬件快得多。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-28 16:15",
+          "verify_note": "未见独立来源（外查 12-28；GN 与 arXiv 检索均无命中；本条原文 https://36kr.com/p/4131566648041990 实测 200）",
+          "entities": [
+            {
+              "name": "DeepSeek",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131566648041990",
+            "raw_ref": "reports/raw/2026-12-28-2100.json#candidates[48]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-2100/08_36kr.com_3a8ed9ed.html",
+            "sha256": "c48234ed45792a00f2facbb262beafb640d385b1584bb1fc8df3f99a1b8440bf",
+            "fetched_at": "2026-12-28T13:54:15.912Z"
+          }
+        },
+        {
+          "title": "Opus 5.6 写代码做出雨夜赛车片，11 小时没用视频模型",
+          "meta": "新智元·2026-12-28 17:00",
+          "urls": [
+            "https://m.sohu.com/a/1120954477_473283"
+          ],
+          "summary": "Anthropic 的 Alex Albert 晒出一段雨夜开轮赛车片段：没有用任何视频生成模型，而是 Claude Opus 5.6 写代码 + Blender 等开源工具，加上渲染共约 11 小时。帖子 63 万浏览，有网友说看到最后几秒才敢确认不是真录像。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "这是「代码即视频」路线的又一次实证——用 3D 管线做确定性渲染，避开了逐帧生成的物理不一致问题。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-28 17:00",
+          "verify_note": "未见独立来源（外查 12-28；本条原文 https://m.sohu.com/a/1120954477_473283 实测 200）",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude Opus 5.6",
+              "type": "产品"
+            },
+            {
+              "name": "Blender",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1120954477_473283",
+            "raw_ref": "reports/raw/2026-12-28-2100.json#candidates[42]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-2100/09_m.sohu.com_916beef5.html",
+            "sha256": "385223d81466dfe66c37d63fb446b1c81900db947423e9c9dd29df561a71d142",
+            "fetched_at": "2026-12-28T13:54:16.119Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "AI 短剧的 2026：人被 AI 放大，又被 AI 抛弃",
+          "meta": "甲子光年·2026-12-28 20:17",
+          "urls": [
+            "https://m.sohu.com/a/1121039443_100016644"
+          ],
+          "summary": "国家广电总局数据：2025 全年上线微短剧 3.3 万部，2026 年前 10 个月跃升至近 55 万部（近 17 倍），其中超 94% 为 AI 剧。文章主人公 Bamboo 2026 年初以顶格 12000 元/月实习进入头部短剧公司，毕业时却转行去了房地产——「她怕自己早晚被 AI 淘汰」。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "产量 17 倍增长与从业者转行同时发生，说明 AI 短剧的产能已经过剩——接下来的竞争点是分发与 IP，不是产量。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [],
+          "confidence": "高",
+          "confidence_note": "双源佐证 澎湃+联合早报",
+          "publish_time": "2026-12-28 20:17",
+          "verify_note": "外部检索（产量数据获澎湃、联合早报、观点网多源同报；本条原文 https://m.sohu.com/a/1121039443_100016644 实测 200）",
+          "entities": [
+            {
+              "name": "甲子光年",
+              "type": "机构"
+            },
+            {
+              "name": "AI 短剧行业",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1121039443_100016644",
+            "raw_ref": "reports/raw/2026-12-28-2100.json#candidates[15]",
+            "source_id": "sohu-jzgn",
+            "source_name": "甲子光年(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-2100/10_m.sohu.com_ae9519af.html",
+            "sha256": "90b1864e96eaf8c0c3233b8b25173d19603f2ace708a872c73efe69f4f5f6a65",
+            "fetched_at": "2026-12-28T13:54:16.198Z"
+          }
+        },
+        {
+          "title": "纳德拉：AI 的黄金时代，未必是人的黄金时代",
+          "meta": "36氪·2026-12-28 20:22",
+          "urls": [
+            "https://36kr.com/p/4131685825733122"
+          ],
+          "summary": "文章借纳德拉的表态讨论「我们身处一个怎样的时代」。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "大厂 CEO 公开承认「AI 黄金时代未必是人类黄金时代」，这本身是劳动市场预期的信号——相关政策与再培训的需求会被推高。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-28 20:22",
+          "verify_note": "未见独立来源（外查 12-28；本条原文 https://36kr.com/p/4131685825733122 实测 200）",
+          "entities": [
+            {
+              "name": "微软",
+              "type": "企业"
+            },
+            {
+              "name": "Satya Nadella",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131685825733122",
+            "raw_ref": "reports/raw/2026-12-28-2100.json#candidates[12]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-2100/11_36kr.com_2f41e2cc.html",
+            "sha256": "9036972d5ad557d7a14865c380fb53913494c45febb3dbd16968b7ad19709491",
+            "fetched_at": "2026-12-28T13:54:16.393Z"
+          }
+        },
+        {
+          "title": "OpenAI 初代机器人负责人「倒戈」：端到端学习十年，不如让大模型替人写代码",
+          "meta": "36氪·2026-12-28 20:21",
+          "urls": [
+            "https://36kr.com/p/4131793554564616"
+          ],
+          "summary": "报道称 OpenAI 初代机器人负责人公开质疑端到端学习路线：十年下来，不如让大模型替人写代码。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "这是具身路线之争的最新公开表态——「学策略」与「让模型写控制代码」两条线，2027 年会分出更清楚的胜负。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-28 20:21",
+          "verify_note": "未见独立来源（外查 12-28；本条原文 https://36kr.com/p/4131793554564616 实测 200）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131793554564616",
+            "raw_ref": "reports/raw/2026-12-28-2100.json#candidates[13]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-2100/12_36kr.com_7a0f2f6a.html",
+            "sha256": "751caf26a3dcd735f6f0e256e5ec587cc8cd0825dccf188beeb1395dbbea669a",
+            "fetched_at": "2026-12-28T13:54:16.622Z"
+          }
+        },
+        {
+          "title": "为了防 AI，美国人把柯达和施乐买爆了",
+          "meta": "36氪·2026-12-28 16:18",
+          "urls": [
+            "https://36kr.com/p/4130305970873863"
+          ],
+          "summary": "文章讲的是投资者把「防 AI 造假/纸质凭证」概念当避险标的去炒作柯达与施乐的股价。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "把「反 AI」当成投资主题出现本身，说明市场对 AI 生成内容的信任成本已经开始定价。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-28 16:18",
+          "verify_note": "外部检索（仅见聚合站同题，未见独立采写；本条原文 https://36kr.com/p/4130305970873863 实测 200）",
+          "entities": [
+            {
+              "name": "柯达",
+              "type": "企业"
+            },
+            {
+              "name": "施乐",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4130305970873863",
+            "raw_ref": "reports/raw/2026-12-28-2100.json#candidates[45]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-2100/13_36kr.com_279d3013.html",
+            "sha256": "8afe86e89b60922d56bba4d643f88145805f9a4db6087cc26eb5b8dc39ba0ed8",
+            "fetched_at": "2026-12-28T13:54:16.849Z"
+          }
+        },
+        {
+          "title": "《AI 落地死在第一个场景，真不是模型不行》",
+          "meta": "36氪·2026-12-28 17:29",
+          "urls": [
+            "https://36kr.com/p/4131460213286408"
+          ],
+          "summary": "文章指出：推 AI 落地最怕接「大需求」，第一个场景选错才是失败主因。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "这条对做交付的团队是直给的判断——先找一个「能在两周内证明有效」的小场景，比签一个大需求然后拖半年强。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-28 17:29",
+          "verify_note": "未见独立来源（外查 12-28；本条原文 https://36kr.com/p/4131460213286408 实测 200）",
+          "entities": [
+            {
+              "name": "AI 落地实践",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4131460213286408",
+            "raw_ref": "reports/raw/2026-12-28-2100.json#candidates[38]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-28-2100/14_36kr.com_8d04cd38.html",
+            "sha256": "f1afa057ad27902ebec6db2973e45102d2d7d4b0f7ee78f0cf072e5c9e57f4ec",
+            "fetched_at": "2026-12-28T13:54:17.056Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "Agent 客户端的隐私透明度会不会被监管或采购倒逼",
+      "text": "（SIG-20261228-2100-1，check 2027-01-20）：盯 Anthropic 是否公开「褐雀」模块的完整行为说明、欧盟是否介入、企业版采购合同是否新增客户端数据采集条款。",
+      "sigId": "SIG-20261228-2100-1"
+    },
+    {
+      "lead": "AI 编程技能/依赖的供应链安全",
+      "text": "（SIG-20261228-2100-2，check 2027-02-10）：盯 skills.sh 或官方仓库是否上线恶意 Skill 扫描、是否出现第三方「技能仓库审计」服务、企业是否建立内部白名单。",
+      "sigId": "SIG-20261228-2100-2"
+    },
+    {
+      "lead": "算力紧缺从显卡转向电力与产能",
+      "text": "（SIG-20261228-2100-3，check 2027-02-10）：盯 2027 年 HBM/DRAM 合约价与并网审批变化、是否有大厂因能耗调整训练计划。",
+      "sigId": "SIG-20261228-2100-3"
+    }
+  ],
+  "sourceStatus": [
+    "- 中国信通院：DOWN（HTTP 412）",
+    "- Reddit：DOWN（全部 sub 抓取失败）",
+    "- Moonshot(Kimi 研究博客)：DOWN（parse 0 条）",
+    "- 时间：2026-12-28 21:5x，main 复用 raw 续跑补刊（cron 21:01 启动、21:14 结束，dur 14min，raw/evidence 已落盘、md 未写；陈旧锁 age 52min → release → LOCK_FREE）。",
+    "- 佐证外查：web_search 不可用；evidence.json 已含 12 条外查结论（4 条升为双源、3 条未见独立来源、5 条保持中）→ 直接复用。"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-28-2100.json",
+    "evidence_file": "reports/raw/2026-12-28-2100.evidence.json",
+    "snapshot_dir": "archives/2026-12-28-2100/",
+    "raw_candidates": 68,
+    "matched": 14
+  }
+}

@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:33:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:54:20 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 12-28 15:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-12-28-1500.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-28-1500.html</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 GMT</pubDate>
+      <description>UT Austin 与牛津提出 CoCoder：让 Agent 先写架构与依赖图再分工，通过率比 Claude Code 的 Agent Teams 高 9.8 个百分点。</description>
+    </item>
     <item>
       <title>AI 情报 · 12-28 09:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-12-28-0900.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-22-0900.html</guid>
       <pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>
       <description>Anthropic 一夜放出 Claude Opus 5.6 / Sonnet 5.6，API 定价不变，Sonnet 5.6 直接成为免费用户默认模型</description>
-    </item>
-    <item>
-      <title>AI 情报 · 12-21 21:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-12-21-2100.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-21-2100.html</guid>
-      <pubDate>Mon, 21 Dec 2026 13:00:00 GMT</pubDate>
-      <description>OpenAI 在三星 Galaxy 端埋下「Hey ChatGPT」系统级唤醒词，APK 拆解还牵出日历/时钟/相册/笔记/提醒五款原生应用联动。</description>
     </item>
   </channel>
 </rss>
