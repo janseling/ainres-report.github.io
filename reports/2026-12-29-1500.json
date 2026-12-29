@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "time": "15:00",
   "title": "AI 情报 · 12-29 15:00 场",
-  "generatedAt": "2026-12-29T07:53:21.450Z",
+  "generatedAt": "2026-12-29T07:57:06.081Z",
   "coverage": "2026-12-29 09:05 → 2026-12-29 15:05（Asia/Shanghai）",
   "notes": [
     "**补刊说明**：本场 cron 于 15:11 正常结束（11min，写稿前中断，raw/selected/evidence 已落盘、md 未写），main 复用 raw 续跑补刊；锁 id=1500 age=52min 超 TTL 已 release；12-29 0900 场条目已去重"
@@ -574,7 +574,8 @@
     "- Reddit：DOWN（全部 sub 抓取失败）",
     "- Moonshot(Kimi 研究博客)：DOWN（parse 0 条，连续 14 次）",
     "- 时间：2026-12-29 15:5x，main 复用 raw 续跑补刊（cron 15:11 结束，dur 11min，raw/selected/evidence 已落盘、md 未写；锁 id=1500 age=52min 超 TTL → `release 1500` → LOCK_FREE → 重新 acquire）。",
-    "- 佐证外查：web_search 不可用；evidence.json 已含 11 条外查结论，直接复用（4 个一手链接均实测可达）。"
+    "- 佐证外查：web_search 不可用；evidence.json 已含 11 条外查结论，直接复用（4 个一手链接均实测可达）。",
+    "- 推送 messageId（2026-12-29 15:5x，main 补推，5 段）：13314（标题+速览）、13315（产品）、13316（技术）、13317（行业）、13318（信号+信源+收尾）；推送前核 15:04 后群内仅 mkt 1110 与 13312（cron 半截话 announce），无本场正文 → 判未推过。"
   ],
   "provenance_meta": {
     "raw_file": "reports/raw/2026-12-29-1500.json",
