@@ -1,6 +1,32 @@
 {
-  "count": 270,
+  "count": 271,
   "reports": [
+    {
+      "id": "2026-12-29-0900",
+      "date": "2026-12-29",
+      "time": "09:00",
+      "title": "AI 情报 · 12-29 09:00 场",
+      "itemCount": 11,
+      "coverage": "2026-12-28 21:05 → 2026-12-29 09:05（Asia/Shanghai）",
+      "note": "**补刊说明**：本场 cron 于 09:09 结束（10min，写稿前中断，raw/selected/evidence 已落盘、md 未写），main 复用 raw 续跑补刊；12-28 三场条目已去重",
+      "overview": [
+        "OpenAI 把 Codex Cloud 搬进手机：iPhone 上聊几句就能搓出 iOS 原型，苹果的封闭防线被正面试探。",
+        "OpenAI 又甩 2478 页手稿宣称拿下另一道千禧年难题，还自创了一套数学。",
+        "Claude 暗藏扫描器的风波继续发酵：开源作者贡献代码却换来封号，AlphaFold2 共同作者宣布实验室弃用。",
+        "英国监管机构警告：切勿把银行账户信息告诉 AI 智能体；国内首曝 AI 盗款案，企业一夜被划走数百万。",
+        "中文团队开源 5B 具身模型 DM1-Flash，引入「具身思维链」迎战 GPT-Ada；美国国防部把长鑫存储移出名单。"
+      ],
+      "sectionCounts": {
+        "product": 3,
+        "tech": 2,
+        "policy": 2,
+        "industry": 4
+      },
+      "rawStats": {
+        "candidates": 58,
+        "selected": 11
+      }
+    },
     {
       "id": "2026-12-28-2100",
       "date": "2026-12-28",

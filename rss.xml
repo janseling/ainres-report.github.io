@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:54:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:23:25 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 12-28 21:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-12-28-2100.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-28-2100.html</guid>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Claude Desktop 被曝暗藏加密模块「褐雀」：Windows 版离线查 153 次、扒出 136 项信息，官方称是针对倒卖账号的测试、已关。</description>
+    </item>
     <item>
       <title>AI 情报 · 12-28 15:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-12-28-1500.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-22-1500.html</guid>
       <pubDate>Tue, 22 Dec 2026 07:00:00 GMT</pubDate>
       <description>DeepSeek 拟对普通用户收费：只按量计费、不包月、保留免费额度，与昨夜 Anthropic 升级免费档方向相反</description>
-    </item>
-    <item>
-      <title>AI 情报 · 12-22 09:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-12-22-0900.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-22-0900.html</guid>
-      <pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Anthropic 一夜放出 Claude Opus 5.6 / Sonnet 5.6，API 定价不变，Sonnet 5.6 直接成为免费用户默认模型</description>
     </item>
   </channel>
 </rss>
