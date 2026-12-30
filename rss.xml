@@ -5,7 +5,14 @@
     <link>https://ainews.im-max.com/</link>
     <description>为创业者与决策者提供可溯源的 AI 情报流——每天 09:00 / 15:00 / 21:00 三场 · 多源同报 · 每条可回原文</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:06:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:06:40 GMT</lastBuildDate>
+    <item>
+      <title>AI 情报 · 12-30 09:00 场</title>
+      <link>https://ainews.im-max.com/reports/2026-12-30-0900.html</link>
+      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-30-0900.html</guid>
+      <pubDate>Wed, 30 Dec 2026 01:00:00 GMT</pubDate>
+      <description>谷歌承认 Gemini 4 Carbon 与 Gemini 4 Hydrogen 代码在圣诞夜被拷走，SEC 8-K 列为重大网络安全事件、FBI 介入。</description>
+    </item>
     <item>
       <title>AI 情报 · 12-29 21:00 场</title>
       <link>https://ainews.im-max.com/reports/2026-12-29-2100.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-23-2100.html</guid>
       <pubDate>Wed, 23 Dec 2026 13:00:00 GMT</pubDate>
       <description>海马云开源 RH-H3 Infinite，8 张消费级 RTX 5090 跑通 330 亿参数音画模型的 10 分钟实时生成，实时互动视频的硬件门槛塌到消费级</description>
-    </item>
-    <item>
-      <title>AI 情报 · 12-23 15:00 场</title>
-      <link>https://ainews.im-max.com/reports/2026-12-23-1500.html</link>
-      <guid isPermaLink="true">https://ainews.im-max.com/reports/2026-12-23-1500.html</guid>
-      <pubDate>Wed, 23 Dec 2026 07:00:00 GMT</pubDate>
-      <description>赛豆 AIVA ME7 以 25 万起预售，豆包成了整车定义的第一环，不是外挂语音助手</description>
     </item>
   </channel>
 </rss>
