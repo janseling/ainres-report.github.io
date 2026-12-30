@@ -1,0 +1,722 @@
+{
+  "id": "2026-12-30-2100",
+  "date": "2026-12-30",
+  "time": "21:00",
+  "title": "AI 情报 · 12-30 21:00 场",
+  "generatedAt": "2026-12-30T13:08:24.240Z",
+  "coverage": "2026-12-30 09:00 → 2026-12-30 21:05（Asia/Shanghai）",
+  "notes": [
+    "12-30 0900 已报 10 条已去重；本日 1500 档未成稿，窗口并入本期"
+  ],
+  "itemCount": 12,
+  "rawStats": {
+    "candidates": 526,
+    "selected": 12
+  },
+  "overview": [
+    "小米发布 Xiaomi-Robotics-2 通用机器人基座模型，200+ 开放任务零样本泛化，汽车工厂两台机器人连续 20 小时折叠 3294 个料箱。",
+    "阿里 Qwen-Audio-4 三款语音模型齐发，TTS 拿下 Artificial Analysis 语音合成与声音复刻双榜第一。",
+    "高德 ABot-Sim 0 用约 1000 条纯仿真数据把真机补货/拣货成功率推到 91.67%，并开放 3500+ 可交互 3D 资产。",
+    "元点机器人 M1 累计 5000 台量产交付，消费级人形机器人首次跨过这一规模门槛。",
+    "银企直联支付账户遭 AI 攻击：攻击者用假指令拿到真签名，公安部刑侦局发文提示。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "小米发布 Xiaomi-Robotics-2：国内首个「真实场景开箱即用」的通用机器人基座模型",
+          "meta": "量子位·2026-12-30 15:52",
+          "urls": [
+            "https://www.qbitai.com/2026/12/520099.html"
+          ],
+          "summary": "模型在训练中未见过的环境里凭自然语言完成 200+ 开放任务；RoboCasa365 基准 Non-agentic 组平均任务成功率 69.2% 排第一，较上一代大幅提升；20% 数据微调即超同等数据最优基线 2 倍。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "雷军同日宣布计划近期全面开源该模型（同花顺），把机器人底座变成开发者生态入口——小米在硬件之外抢的是任务数据与开发者。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "200+ 任务零样本 + 20% 微调就能起量，场景集成商的成本从真机采数据转到改流程；柔性物体操作、铰链开合、工具使用是最先能卖的工位。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "数据侧混入 20 多种机器人本体与人类第一视角/UMI 无本体数据，模型侧 VLM + 动作解码头，工程侧用产线数字孪生建仿真数据飞轮。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 量子位+央广网",
+          "publish_time": "2026-12-30 15:52",
+          "event_time": "2026-12-30",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（央广网 2026-12-30 同题报道：多任务成功率较上一代明显提升; https://tech.cnr.cn/techgd/20261230/t20261230_527920850.shtml）",
+          "entities": [
+            {
+              "name": "小米",
+              "type": "企业"
+            },
+            {
+              "name": "Xiaomi-Robotics-2",
+              "type": "产品"
+            },
+            {
+              "name": "雷军",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/520099.html",
+            "raw_ref": "reports/raw/2026-12-30-2100.json#candidates[58]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-30-2100/01_www.qbitai.com_a07c4fc7.html",
+            "sha256": "006154081dcf1dbc5f646c529b2a9d0906ee0a7fb638289b11bf5df1ed5f0571",
+            "fetched_at": "2026-12-30T13:08:42.041Z"
+          }
+        },
+        {
+          "title": "阿里发布 Qwen-Audio-4 系列：Live / TTS / ASR 三款，TTS 登顶 Artificial Analysis 双榜",
+          "meta": "量子位·2026-12-30 14:06",
+          "urls": [
+            "https://www.qbitai.com/2026/12/520085.html"
+          ],
+          "summary": "Live 为原生全双工实时语音模型，可边聊边办并在六项 FDB 评测中五项第一；TTS 在 Artificial Analysis 语音合成、声音复刻双榜登顶，覆盖 138 种语言与 24 种方言；ASR 语种扩至 153 种并支持原生分角色识别。三款均已上 API，Live 低至 0.18 元/分钟。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "0.18 元/分钟把实时语音成本压到能被客服、陪伴、直播与短视频规模化使用的水平，语音应用进入拼调用量阶段。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "影视配音、有声书、声音 IP 复刻都有现成 API；韵律与相似度独立控制意味着可做情绪化配音这类差异化产品。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 量子位+新浪财经",
+          "publish_time": "2026-12-30 14:06",
+          "event_time": "2026-12-30",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（新浪财经 2026-12-30 报道：阿里发布新一代语音模型 Qwen-Audio-4 系列; https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-30/doc-inkfwyuh5182704.shtml）",
+          "entities": [
+            {
+              "name": "阿里巴巴",
+              "type": "企业"
+            },
+            {
+              "name": "Qwen-Audio-4",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/520085.html",
+            "raw_ref": "reports/raw/2026-12-30-2100.json#candidates[70]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-30-2100/02_www.qbitai.com_6b86a4fc.html",
+            "sha256": "d428df9ae52b049f3c20031acdc60fc4c5dc4f9d85ab998515550a28de94669b",
+            "fetched_at": "2026-12-30T13:08:42.276Z"
+          }
+        },
+        {
+          "title": "高德发布具身仿真平台 ABot-Sim 0，纯仿真数据微调后真机补拣货成功率 91.67%",
+          "meta": "量子位·2026-12-30 16:09",
+          "urls": [
+            "https://www.qbitai.com/2026/12/520106.html"
+          ],
+          "summary": "单图、多视角或 3DGS 数据即可还原室内场景，VR 遥控或智能体生成轨迹；约 1000 条纯仿真数据微调 OpenWAM-α 后，商超补货与拣货真机成功率双双 91.67%；同步在 Hugging Face 与魔搭开放 3500+ 可交互 3D 资产。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "具身数据的成本结构从真机示教的现金支出变成仿真生成的算力支出，小团队第一次买得起可用的训练数据。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "3500+ 开源资产是最直接的上手入口，货架补货、拣货、插笔这类标准化工位可以拿来即调。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "插笔任务加入约 1000 条仿真示范后成功率从 28.33% 升到 73.33%，提升 45 个百分点——仿真数据对灵巧手同样有效。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 量子位+网易",
+          "publish_time": "2026-12-30 16:09",
+          "event_time": "2026-12-30",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（网易 2026-12-30 报道：高德发布具身仿真平台 ABot-Sim 0; https://www.163.com/tech/article/LFDL0TFP00098IEO.html）",
+          "entities": [
+            {
+              "name": "高德",
+              "type": "企业"
+            },
+            {
+              "name": "阿里巴巴",
+              "type": "企业"
+            },
+            {
+              "name": "ABot-Sim 0",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/520106.html",
+            "raw_ref": "reports/raw/2026-12-30-2100.json#candidates[56]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-30-2100/03_www.qbitai.com_8e48c494.html",
+            "sha256": "54050ef0c4ab743ed03c21163953230d3c13df0170800f63ebb0ad807aef4884",
+            "fetched_at": "2026-12-30T13:08:42.515Z"
+          }
+        },
+        {
+          "title": "元点机器人 M1 累计 5000 台量产交付：全球首个达到该规模的消费级人形机器人",
+          "meta": "量子位·2026-12-30 18:13",
+          "urls": [
+            "https://www.qbitai.com/2026/12/520116.html"
+          ],
+          "summary": "12-29 在苏州举行 M1 人形机器人 5000 台量产下线交付仪式；M1 于 2026 年初发布、10 月开启批量交付，已进入幼儿园、康养机构与家庭；现场 150 台同步演示。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "消费级人形机器人第一次有 5000 台的真实交付量级，但重资产产线与售后体系才是护城河；同期报道提到工厂仍需大量人工，规模化盈利未验证。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "幼教、康养、家庭陪伴三个场景已铺开，硬件出货后的内容与运营服务是下一层可收费的生意。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 量子位+东方财富",
+          "publish_time": "2026-12-30 18:13",
+          "event_time": "2026-12-29",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（东方财富 2026-12-30 报道：元点机器人 5000 台消费级人形机器人量产交付; https://finance.eastmoney.com/a/202612303967953827.html）",
+          "entities": [
+            {
+              "name": "乐享科技",
+              "type": "企业"
+            },
+            {
+              "name": "元点机器人",
+              "type": "企业"
+            },
+            {
+              "name": "元点M1",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.qbitai.com/2026/12/520116.html",
+            "raw_ref": "reports/raw/2026-12-30-2100.json#candidates[42]",
+            "source_id": "qbitai",
+            "source_name": "量子位"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-30-2100/04_www.qbitai.com_aaaac809.html",
+            "sha256": "e2e0b590941e5f4aee6207e72fd14437c526eb3c7ed1b88faaaaf35917468eff",
+            "fetched_at": "2026-12-30T13:08:42.770Z"
+          }
+        },
+        {
+          "title": "龙蜥首发 Agentic OS 生态全景图，累计支撑超 10 亿次 Agent 运行",
+          "meta": "机器之心Pro·2026-12-30 19:15",
+          "urls": [
+            "https://m.sohu.com/a/1121980227_129720"
+          ],
+          "summary": "2026 龙蜥操作系统大会发布 Agentic OS 生态全景图，从操作系统支撑 Agent 运行、Agent 重塑人机交互、Agent 参与操作系统研发三个维度规划；社区同步发起生态合作计划。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "10 亿次 Agent 运行是国产 OS 层第一次给出 agent runtime 的规模数据；云与 OS 厂商的入口争夺正从模型下移到调度层。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "对做 agent 基础设施与应用分发的团队，这是国产 OS 标准接口的窗口期。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 机器之心+光明网",
+          "publish_time": "2026-12-30 19:15",
+          "event_time": "2026-12-30",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（光明网 2026-12-30 报道：龙蜥操作系统已累计支撑超 10 亿次智能体运行; https://tech.gmw.cn/2026-12/30/content_39182181.htm）",
+          "entities": [
+            {
+              "name": "龙蜥社区",
+              "type": "机构"
+            },
+            {
+              "name": "龙蜥操作系统",
+              "type": "产品"
+            },
+            {
+              "name": "Agentic OS",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1121980227_129720",
+            "raw_ref": "reports/raw/2026-12-30-2100.json#candidates[28]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-30-2100/05_m.sohu.com_bcb2476b.html",
+            "sha256": "a977eeb0fc1ac2d7a24e9452bc35fef00e3e211c96629b4df3dbacf77bc67ab0",
+            "fetched_at": "2026-12-30T13:08:42.956Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "Sand.ai 开源 MAGI-2：4800 亿参数视频模型，权重与推理代码全部开放",
+          "meta": "机器之心Pro·2026-12-30 12:12",
+          "urls": [
+            "https://m.sohu.com/a/1121786555_129720"
+          ],
+          "summary": "12-29 开放 4800 亿参数基础模型权重与推理代码，单次推理激活约 270 亿参数，BF16 主权重约 965GB，支持多模态参考与音画同步生成。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "前沿视频模型权重免费拿，模型能力不再稀缺，稀缺的是场景、数据与分发；Sand.ai 自身的商业化仍待解。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "做视频生成的团队可直接在权重上做垂直微调或蒸馏，省掉预训练的数千万美元。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 机器之心+极客公园",
+          "publish_time": "2026-12-30 12:12",
+          "event_time": "2026-12-29",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（极客公园 2026-12-29 报道：Sand.ai 正式开源 MAGI-2; https://www.geekpark.net/news/376086）",
+          "entities": [
+            {
+              "name": "Sand.ai",
+              "type": "企业"
+            },
+            {
+              "name": "MAGI-2",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1121786555_129720",
+            "raw_ref": "reports/raw/2026-12-30-2100.json#candidates[197]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-30-2100/06_m.sohu.com_967a2f6d.html",
+            "sha256": "46e83c286e7e4eddb7f35fdd94755819ce6defbe37c116e94ed86923227d888f",
+            "fetched_at": "2026-12-30T13:08:43.150Z"
+          }
+        },
+        {
+          "title": "清华开源 NeuroPlato：一个模型跨模态、跨物种解码大脑，8 项图像检索全胜 Meta UBM",
+          "meta": "机器之心Pro·2026-12-30 10:01",
+          "urls": [
+            "https://m.sohu.com/a/1121708037_129720"
+          ],
+          "summary": "清华贾晓轩、王立元团队 12-15 提出并开源跨模态、跨物种通用大脑基础模型，统一图像与七种脑信号；在 8 项图像检索测试全胜 Meta UBM，平均准确率 63.2%→79.6%。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "脑机接口的数据基座从单人单设备训练走向跨物种共享表征，设备厂商的软件复用成本大幅下降。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 机器之心+DoNews",
+          "publish_time": "2026-12-30 10:01",
+          "event_time": "2026-12-15",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（DoNews 2026-12-30 报道：清华发布 NeuroPlato; https://www.donews.com/news/detail/1/6854673.html）",
+          "entities": [
+            {
+              "name": "清华大学",
+              "type": "机构"
+            },
+            {
+              "name": "NeuroPlato",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1121708037_129720",
+            "raw_ref": "reports/raw/2026-12-30-2100.json#candidates[207]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-30-2100/07_m.sohu.com_3e594ab8.html",
+            "sha256": "d09c4084810e7d16543f3951f6e239c1b748663d5f33030b162ff6dcb7843286",
+            "fetched_at": "2026-12-30T13:08:43.426Z"
+          }
+        },
+        {
+          "title": "浙大、ETH、微软 TriSplat：0.57 秒从稀疏照片直出可仿真三角网格，提速 249 倍",
+          "meta": "机器之心Pro·2026-12-30 12:13",
+          "urls": [
+            "https://m.sohu.com/a/1121782119_129720"
+          ],
+          "summary": "ICLR 2027 论文跳过高斯转网格后处理，直接从稀疏无位姿照片单次前向输出带纹理三角网格，0.57 秒可直接载入 Unity 与 NVIDIA Isaac Sim。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "去掉 3DGS 转网格的数十秒后处理，机器人仿真、游戏与数字孪生的资产生成成本再降一层。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "具身仿真团队可以把手机拍的场景直接变成可碰撞网格，数据来源从专业扫描变成随手拍。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 机器之心+网易",
+          "publish_time": "2026-12-30 12:13",
+          "verify_note": "外部检索（网易 2026-12-30 报道：3DGS 后处理时代终结; https://www.163.com/dy/article/LFD5643P0511AQHO.html）",
+          "entities": [
+            {
+              "name": "浙江大学",
+              "type": "机构"
+            },
+            {
+              "name": "Microsoft",
+              "type": "企业"
+            },
+            {
+              "name": "TriSplat",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1121782119_129720",
+            "raw_ref": "reports/raw/2026-12-30-2100.json#candidates[195]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-30-2100/08_m.sohu.com_010e5e05.html",
+            "sha256": "0eb02bd68dba355d5884aab6bfb652f84aa0d33848cdf2e9640131f83086b5c2",
+            "fetched_at": "2026-12-30T13:08:44.903Z"
+          }
+        },
+        {
+          "title": "英伟达 PhySpark：16B 世界模型固体力学预测追平 64B，机器人策略成功率 81.6%→89.9%",
+          "meta": "新智元·2026-12-30 14:19",
+          "urls": [
+            "https://m.sohu.com/a/1121849194_473283"
+          ],
+          "summary": "用碰撞、滑动、下落等受控仿真对视频世界模型做后训练，同时预测视频与三维运动；16B 的 Cosmos 3 Nano 在 Physics-IQ 固体力学子集追平 640 亿参数的 Cosmos 3 Super。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "物理一致性补上后，视频模型替代物理引擎在工业仿真与机器人训练里才有生意可谈。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 新智元+网易",
+          "publish_time": "2026-12-30 14:19",
+          "verify_note": "外部检索（网易 2026-12-30 报道：英伟达给世界模型补物理课; https://www.163.com/dy/article/LFDE72140511ABV6.html）",
+          "entities": [
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            },
+            {
+              "name": "PhySpark",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1121849194_473283",
+            "raw_ref": "reports/raw/2026-12-30-2100.json#candidates[68]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-30-2100/09_m.sohu.com_05e75456.html",
+            "sha256": "4bc116f81bd3fa6639bf5ffbb6424037b600c70285bf61d4f71c75e65ea3c52e",
+            "fetched_at": "2026-12-30T13:08:45.096Z"
+          }
+        },
+        {
+          "title": "面壁智能开源 MiniCPM-o 5.5：全球首个原生全双工全模态智能体模型，35B 参数可在 iPad 本地跑",
+          "meta": "爱范儿·2026-12-30 17:41",
+          "urls": [
+            "https://www.ifanr.com/1705424"
+          ],
+          "summary": "总参数 35B、激活 3B，在边看边听边说上加入边想边干，可在 iPad 上本地全双工实时交互，并能观察环境变化后主动介入。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "端侧实时全模态把视频通话式 AI 的门槛降到消费级硬件，陪伴设备、车载、眼镜、机器人本体都有了本地部署选项。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 爱范儿+第一财经",
+          "publish_time": "2026-12-30 17:41",
+          "event_time": "2026-12-30",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（第一财经 2026-12-30 报道：面壁智能正式开源 MiniCPM-o 5.5; https://www.yicai.com/news/103513706.html）",
+          "entities": [
+            {
+              "name": "面壁智能",
+              "type": "企业"
+            },
+            {
+              "name": "MiniCPM-o 5.5",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.ifanr.com/1705424",
+            "raw_ref": "reports/raw/2026-12-30-2100.json#candidates[44]",
+            "source_id": "ifanr",
+            "source_name": "爱范儿"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-30-2100/10_www.ifanr.com_b719ca87.html",
+            "sha256": "8b4033bd1b6cd5663f22d233026a37572e421b936a095f392643df8f481d426d",
+            "fetched_at": "2026-12-30T13:08:45.378Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "银企直联支付账户遭 AI 攻击：攻击者用假指令拿到真签名，公安部刑侦局发文提示",
+          "meta": "36氪·2026-12-30 15:08",
+          "urls": [
+            "https://36kr.com/p/4134355464726024"
+          ],
+          "summary": "攻击者未攻破银行核心系统，而是入侵企业内网、篡改 ERP/OA 付款信息，诱导签名模块对伪造支付指令签名，经银企直联出款；已有企业资金被盗。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "攻击门槛从高价渗透降到几百元、几小时批量发起，企业侧的 agent 审计、签名链路校验会成为新的采购项。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "风控与安全厂商的机会在意图与业务真实性校验，而不是再加一道密码。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "安全"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 36氪+界面新闻",
+          "publish_time": "2026-12-30 15:08",
+          "event_time": "2026-12-28",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（界面新闻 2026-12-30 同题报道：解读银企直联支付账户遭 AI 攻击; https://www.jiemian.com/article/15502502.html）",
+          "entities": [
+            {
+              "name": "银企直联",
+              "type": "产品"
+            },
+            {
+              "name": "公安部刑侦局",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4134355464726024",
+            "raw_ref": "reports/raw/2026-12-30-2100.json#candidates[61]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-30-2100/11_36kr.com_a6dade9c.html",
+            "sha256": "11c6831f6f14031bed74d0dc0a2c3bbdf852266e3a72af7e40e259543bfe0aeb",
+            "fetched_at": "2026-12-30T13:08:45.593Z"
+          }
+        },
+        {
+          "title": "元象《Oathvara》亮相：AI 科技公司下场做二次元射击，用去脚本化角色做陪伴",
+          "meta": "甲子光年·2026-12-30 19:02",
+          "urls": [
+            "https://m.sohu.com/a/1121975252_100016644"
+          ],
+          "summary": "前腾讯副总裁姚星创立的元象 XVERSE 上线 3D 二次元掩体射击新作《Oathvara》，角色加入自研模型的自主行为与长期记忆，采用 SFT + DPO 训练并设双层约束机制。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "游戏成为 AI 陪伴能力的付费试验场——角色记忆与情绪系统直接影响留存和付费。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 甲子光年+极客公园",
+          "publish_time": "2026-12-30 19:02",
+          "verify_note": "外部检索（极客公园 2026-12-29 报道：元象推出二次元射击新作《Oathvara》; https://www.geekpark.net/news/376095）",
+          "entities": [
+            {
+              "name": "元象XVERSE",
+              "type": "企业"
+            },
+            {
+              "name": "Oathvara",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1121975252_100016644",
+            "raw_ref": "reports/raw/2026-12-30-2100.json#candidates[34]",
+            "source_id": "sohu-jzgn",
+            "source_name": "甲子光年(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-30-2100/12_m.sohu.com_181f3c5b.html",
+            "sha256": "7fda8777894946946a6c1ffc7f664782eef0bb5059e3504e97a60fb875174934",
+            "fetched_at": "2026-12-30T13:08:45.762Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "小米 Xiaomi-Robotics-2 开源后的第三方复现",
+      "text": "（SIG-20261230-2100-1，check 2027-02-15）：雷军称近期全面开源；盯权重与训练代码是否如诺放出、RoboCasa365 69.2% 能否被第三方复现、是否出现基于该模型的开源微调项目。",
+      "sigId": "SIG-20261230-2100-1"
+    },
+    {
+      "lead": "具身仿真数据能否规模化替代真机示教",
+      "text": "（SIG-20261230-2100-2，check 2027-01-20）：高德 ABot-Sim 0 与 TriSplat 同一天把仿真数据与资产生成的成本打下来；盯是否有第二家厂商给出纯仿真微调优于真机的可复现结果、开源 3500 资产的下载与使用数据。",
+      "sigId": "SIG-20261230-2100-2"
+    },
+    {
+      "lead": "实时语音模型的价格战",
+      "text": "（SIG-20261230-2100-3，check 2027-01-25）：Qwen-Audio-4 Live 定价 0.18 元/分钟、MiniCPM-o 5.5 端侧免费；盯对手是否跟降、实时语音调用量是否公开、端侧部署的商业报价出现。",
+      "sigId": "SIG-20261230-2100-3"
+    },
+    {
+      "lead": "AI 攻击从单点入侵走向业务真、意图假",
+      "text": "（SIG-20261230-2100-4，check 2027-01-15）：银企直联事件后公安部刑侦局发文；盯监管是否出实操细则、银行是否增设 agent 操作校验、是否有第二起同类事件被披露。",
+      "sigId": "SIG-20261230-2100-4"
+    }
+  ],
+  "sourceStatus": [
+    "- 中国信通院：DOWN（HTTP 412，连续 5 期）",
+    "- Reddit：DOWN（全部 sub 抓取失败，连续 12 期）",
+    "- Anthropic：DOWN（连续 1 期）",
+    "- MiniMax：DOWN（连续 1 期）",
+    "- Moonshot(Kimi 研究博客)：DOWN（连续 17 期）",
+    "- GitHub Trending：DOWN（连续 1 期）",
+    "- geekpark：部分超时（curl exit 28）"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-30-2100.json",
+    "evidence_file": "reports/raw/2026-12-30-2100.evidence.json",
+    "snapshot_dir": "archives/2026-12-30-2100/",
+    "raw_candidates": 227,
+    "matched": 12
+  }
+}
