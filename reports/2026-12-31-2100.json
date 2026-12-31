@@ -1,0 +1,771 @@
+{
+  "id": "2026-12-31-2100",
+  "date": "2026-12-31",
+  "time": "21:00",
+  "title": "AI 情报 · 12-31 21:00 场",
+  "generatedAt": "2026-12-31T13:04:56.923Z",
+  "coverage": "2026-12-31 15:00 → 2026-12-31 21:05（Asia/Shanghai）",
+  "notes": [
+    "本日 1500 场已报条目不重收"
+  ],
+  "itemCount": 13,
+  "rawStats": {
+    "candidates": 105,
+    "selected": 13
+  },
+  "overview": [
+    "摩尔线程发布 MTT S6000、C256 超节点与夸娥 3.0 十万卡集群，称「庐山」工程已打通全链条国产化。",
+    "流形空间获超 3 亿元 A1 轮融资；Oura 提交空白招股书重启 21 亿美元 IPO；RSI 两个月吸金 170 亿元。",
+    "MatterBench 材料评测基准发布，最强模型通过率仅 37.5%；Meta RoLT 称 VLA 可被标准 VLM 取代。",
+    "人工智能法草案首次提请人大常委会审议；荷兰法院禁售 Meta AI 眼镜，拒不执行每日罚 10 万欧元。",
+    "纽约时报曝 Grok 秘密蒸馏 Claude；大厂明星智能体产品集体下线；OpenAI 翁家翌公开向具身圈下战书。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "摩尔线程发布 MTT S6000 与 C256 超节点，称「庐山」工程打通全链条国产化",
+          "meta": "甲子光年·2026-12-31 17:09",
+          "urls": [
+            "https://m.sohu.com/a/1122422997_100016644"
+          ],
+          "summary": "12-29 MUSA 开发者大会上，摩尔线程发布旗舰 GPU MTT S6000（算力与显存带宽为上代 S5000 的 3 倍与 2.7 倍）、256 颗互联的 C256 超节点（37TB 统一编址显存）与夸娥 3.0 十万卡集群方案，另发推理 GPU T1000、显卡 S180 与 MUSA 6 软件栈。官方称「庐山」工程已贯通设计到集群的全链条国产化。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "国产 GPU 的叙事从「单卡能不能造」切到「十万卡能不能组网」，采购口径从卡转向系统与集群。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "MUSA 开发者过百万，国产 GPU 的模型迁移、算子调优与推理部署是随国产化变大的服务市场。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 驱动之家+东方财富",
+          "publish_time": "2026-12-31 17:09",
+          "event_time": "2026-12-29",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（东方财富 2026-12-29 报道：摩尔线程拟发布 MTTS6000 等多款 AI 新产品；驱动之家同题；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "摩尔线程",
+              "type": "企业"
+            },
+            {
+              "name": "MTT S6000",
+              "type": "产品"
+            },
+            {
+              "name": "夸娥",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1122422997_100016644",
+            "raw_ref": "reports/raw/2026-12-31-2100.json#candidates[52]",
+            "source_id": "sohu-jzgn",
+            "source_name": "甲子光年(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-31-2100/01_m.sohu.com_960d29d6.html",
+            "sha256": "5104b15693d5fd462bb39ba449aa7ccbc08d188939fea81f36eeb5bd6b98770e",
+            "fetched_at": "2026-12-31T13:04:46.569Z"
+          }
+        },
+        {
+          "title": "Manifold AI 流形空间获超 3 亿元 A1 轮融资，累计融资超 10 亿元",
+          "meta": "甲子光年·2026-12-31 15:19",
+          "urls": [
+            "https://m.sohu.com/a/1122379507_100016644"
+          ],
+          "summary": "流形空间完成超 3 亿元 A1 轮融资，中关村科学城基金、北京市信息产业基金等新股东入局，老股东超额追加；累计融资超 10 亿元、估值超 10 亿美元。资金用于物理智能模型 Scaling，计划 2027 年 Q1 发布超 100B 的 PhyCoder 2.0。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "世界模型 + 可学习模拟环境成了具身融资的新估值锚，基座定位比本体出货更有溢价。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "数十万段真实视频重建为可编辑三维场景、扩展成数百万个模拟环境，仿真资产可单独卖。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 极客公园+智东西",
+          "publish_time": "2026-12-31 15:19",
+          "verify_note": "外部检索（智东西 2026-12-31 报道：前商汤高管带队，北京世界模型独角兽再融超 3 亿；极客公园同题；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Manifold AI",
+              "type": "企业"
+            },
+            {
+              "name": "WorldScape",
+              "type": "产品"
+            },
+            {
+              "name": "PhyCoder",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1122379507_100016644",
+            "raw_ref": "reports/raw/2026-12-31-2100.json#candidates[67]",
+            "source_id": "sohu-jzgn",
+            "source_name": "甲子光年(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-31-2100/02_m.sohu.com_1e005ce8.html",
+            "sha256": "3b96fbbabfc7ca2ab030d5b7e860001df7acc6dae34f79cc0add6fa1a48bc06e",
+            "fetched_at": "2026-12-31T13:04:46.760Z"
+          }
+        },
+        {
+          "title": "Oura 提交空白招股书，21 亿美元 IPO 重启在即",
+          "meta": "36氪·2026-12-31 19:54",
+          "urls": [
+            "https://36kr.com/p/4136076099462659"
+          ],
+          "summary": "智能戒指制造商 Oura 提交空白招股书，21 亿美元 IPO 重启在即；SEC 备案显示其截至 2026-09-30 的季度总营收为 5.326 亿美元。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "硬件 + 会员订阅的报表被资本市场重新接受，可穿戴估值锚从出货量回到订阅 ARR。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "戒指跑通后，健康数据订阅、睡眠报告等服务的定价空间会被打开。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 AASTOCKS+Moomoo引SEC备案",
+          "publish_time": "2026-12-31 19:54",
+          "verify_note": "外部检索（AASTOCKS 2026-12-31 同题报道：Oura 提交空白招股书，21 亿美元 IPO 重启在即；Moomoo 引 SEC 备案：截至 2026-09-30 的季度总营收 5.326 亿美元；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Oura",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4136076099462659",
+            "raw_ref": "reports/raw/2026-12-31-2100.json#candidates[18]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-31-2100/03_36kr.com_a99666a5.html",
+            "sha256": "a833657167d1073a7e94b7fe76415a41193c338bde0cf27f76bc9cefb58e45d3",
+            "fetched_at": "2026-12-31T13:04:46.975Z"
+          }
+        },
+        {
+          "title": "AI 新风口 RSI 两个月吸金 170 亿元，中国 10 家新锐进场",
+          "meta": "36氪·2026-12-31 15:49",
+          "urls": [
+            "https://36kr.com/p/4135674602710789"
+          ],
+          "summary": "36氪报道称，递归自我改进（RSI）成年末最热赛道，两个月吸金 170 亿元，清北教授带队的 10 家中国新锐集中进场。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "资金押注「让模型自己变强」的闭环而非参数规模，落地多在具身与 AI for Science。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "赛道刚起步，数据闭环、自动评测与安全护栏是先行可卖的工具位。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-31 15:49",
+          "verify_note": "未见独立来源（外查 12-31）",
+          "entities": [
+            {
+              "name": "RSI(其他)",
+              "type": null
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4135674602710789",
+            "raw_ref": "reports/raw/2026-12-31-2100.json#candidates[62]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-31-2100/04_36kr.com_dd0c361f.html",
+            "sha256": "18cce8c81e932240a770ff27f6f251b9aec46a1934dede96628b9d4d91060a2e",
+            "fetched_at": "2026-12-31T13:04:47.231Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "清华、上海 AI 实验室发布材料科研评测基准 MatterBench，最强模型单次通过率仅 37.5%",
+          "meta": "机器之心Pro·2026-12-31 19:31",
+          "urls": [
+            "https://m.sohu.com/a/1122473027_129720"
+          ],
+          "summary": "清华电子系、清华 AIMATRY 中心 Omar Yaghi 团队与上海 AI 实验室联合发布材料科研智能体评测基准 MatterBench，含 120 个开放式问题，覆盖 10 类材料与 8 个研发阶段。11 款前沿模型参评，GPT-6.3-Astra 单次通过率最高仅 37.50%，DeepSeek-V4.1-Flash 与 Kimi K3.1 Pro 为 12.22% 与 10.00%。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "AI4S 要有可验证评测，基准之外的材料数据管理与实验自动化是配套生意。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-31 19:31",
+          "verify_note": "未见独立来源（外查 12-31）",
+          "entities": [
+            {
+              "name": "清华大学",
+              "type": "机构"
+            },
+            {
+              "name": "上海人工智能实验室",
+              "type": "机构"
+            },
+            {
+              "name": "MatterBench",
+              "type": "产品"
+            },
+            {
+              "name": "GPT-6.3 Astra",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1122473027_129720",
+            "raw_ref": "reports/raw/2026-12-31-2100.json#candidates[24]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-31-2100/05_m.sohu.com_4b665bb6.html",
+            "sha256": "087b01bb28d5a9d6024bcd45411a38465fca90c20e0d9f5f5a468f6646b48403",
+            "fetched_at": "2026-12-31T13:04:47.441Z"
+          }
+        },
+        {
+          "title": "CMU 提出「潜空间编程」LSP：冻结权重也能把 MiniMax-H3 的物理评测从 39.8% 推到 64.9%",
+          "meta": "机器之心Pro·2026-12-31 19:34",
+          "urls": [
+            "https://m.sohu.com/a/1122472956_129720"
+          ],
+          "summary": "CMU 提出潜空间编程（LSP）：不碰权重、不做微调，让 LLM 在生成模型推理时写代码干预其内部中间状态。Physics-IQ Verified 评测中，权重冻结的 MiniMax-H3 从 39.8% 升到 64.9% 夺 SOTA，思路还通用于机器人与蛋白质折叠。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "开源模型可外挂代码补能力，微调预算被绕开，做模型增强工具出现窗口。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 BlockBeats",
+          "publish_time": "2026-12-31 19:34",
+          "verify_note": "外部检索（BlockBeats 2026-12-31 报道：CMU 让 GPT-6.3 Astra 写代码操控 MiniMax-H3，物理评测反超英伟达 Cosmos3；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "卡内基梅隆大学",
+              "type": "机构"
+            },
+            {
+              "name": "MiniMax-H3",
+              "type": "产品"
+            },
+            {
+              "name": "GPT-6.3 Astra",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1122472956_129720",
+            "raw_ref": "reports/raw/2026-12-31-2100.json#candidates[23]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-31-2100/06_m.sohu.com_0500db8c.html",
+            "sha256": "b36c29cad2e50faa1290bfede29e5c04aed90bff703409b94ccb0229b29884bd",
+            "fetched_at": "2026-12-31T13:04:47.809Z"
+          }
+        },
+        {
+          "title": "Meta 发布 RoLT：通用 VLM + 文本输出即为机器人学习范式，VLA 不必再单独设计",
+          "meta": "机器之心Pro·2026-12-31 16:43",
+          "urls": [
+            "https://m.sohu.com/a/1122410304_129720"
+          ],
+          "summary": "Meta 发布 RoLT（Robot Learning with Text），只保留稀疏动作表示与多历史帧，让标准 VLM 以文本输出控制机器人；在 LIBERO、RoboTwin2.0、RoboCasa-GR1 成功率 99.1%、88.9%、61.0%，超过用更多数据训练的 SOTA VLA。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "不需要 action tokenizer、额外 loss 与数据增强，靠减法反超 VLA，专用架构护城河被削平。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源，yeeyi 转载",
+          "publish_time": "2026-12-31 16:43",
+          "verify_note": "外部检索（yeeyi 2026-12-28 报道：VLA 一直在绕弯路，具身学习新范式 RoLT；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Meta",
+              "type": "企业"
+            },
+            {
+              "name": "RoLT",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1122410304_129720",
+            "raw_ref": "reports/raw/2026-12-31-2100.json#candidates[55]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-31-2100/07_m.sohu.com_89f0ccd4.html",
+            "sha256": "1d6bff2c9c9fa71acd40af995c77e8244dd37e36b933ab22742e3799e0a9c2b3",
+            "fetched_at": "2026-12-31T13:04:48.727Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "icon": "🏛️",
+      "title": "政策监管",
+      "items": [
+        {
+          "title": "人工智能法草案首次提请人大常委会审议，构建全生命周期安全体系",
+          "meta": "36氪·2026-12-31 17:43",
+          "urls": [
+            "https://36kr.com/p/4135813416264451"
+          ],
+          "summary": "人工智能法草案首次提请全国人大常委会审议。报道称草案构建覆盖研发、训练、部署、应用的全生命周期安全体系。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "合规成本行业化，大厂可自建法务与评测体系，中小模型与套壳应用准入被抬高。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "备案辅导、安全评估与合规工具会先于法案落地形成需求。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 联合早报+新京报",
+          "publish_time": "2026-12-31 17:43",
+          "verify_note": "外部检索（联合早报 2026-12-28 报道：中国 AI 法草案提请人大常委会初审，构建全生命周期安全体系；新京报 2026-12-30 专家解读草案初次审议；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "全国人大常委会",
+              "type": "机构"
+            },
+            {
+              "name": "人工智能法(其他)",
+              "type": null
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4135813416264451",
+            "raw_ref": "reports/raw/2026-12-31-2100.json#candidates[44]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-31-2100/08_36kr.com_3b42dfb6.html",
+            "sha256": "3ce96eec0e76921b247030f931784ee3d0275598b8834348abc31fffe7c4432e",
+            "fetched_at": "2026-12-31T13:04:48.960Z"
+          }
+        },
+        {
+          "title": "荷兰法院裁定 Meta 停售 AI 眼镜，拒不执行每日罚 10 万欧元",
+          "meta": "爱范儿·2026-12-31 19:10",
+          "urls": [
+            "https://www.ifanr.com/1706014"
+          ],
+          "summary": "12-24 阿姆斯特丹地方法院临时裁决，责令 Meta 立即停止在荷兰销售多款智能眼镜，并禁止在缺乏合法依据时处理可识别居民身份的音视频数据（含用于训练 AI）；拒不执行自 2027-01-18 起按日罚 10 万欧元。Meta 称将上诉。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "AI 眼镜的欧洲合规风险从隐私条款落到停售与按日罚款，销售窗口收窄。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "端侧处理与不留存从卖点变成准入条件，隐私合规与本地推理溢价上升。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 虎嗅+新浪",
+          "publish_time": "2026-12-31 19:10",
+          "event_time": "2026-12-24",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（虎嗅 2026-12-29 报道：荷兰法院裁定 Meta 须停止在荷兰销售多款 AI 眼镜并限制音视频数据用于训练；新浪 2026-12-24 报道全球首例智能眼镜诉讼；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "Meta",
+              "type": "企业"
+            },
+            {
+              "name": "Ray-Ban Meta",
+              "type": "产品"
+            },
+            {
+              "name": "阿姆斯特丹地方法院",
+              "type": "机构"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.ifanr.com/1706014",
+            "raw_ref": "reports/raw/2026-12-31-2100.json#candidates[31]",
+            "source_id": "ifanr",
+            "source_name": "爱范儿"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-31-2100/09_www.ifanr.com_f9d47fe2.html",
+            "sha256": "c38553243fb2fc78510ef048b4657c24fddce6681d1ebaa53696ddd621cc7ad5",
+            "fetched_at": "2026-12-31T13:04:49.076Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "纽约时报曝 Grok 秘密蒸馏 Claude 超一年，马斯克炮轰该报",
+          "meta": "机器之心Pro·2026-12-31 19:34",
+          "urls": [
+            "https://m.sohu.com/a/1122408957_129720"
+          ],
+          "summary": "《纽约时报》12-30 报道称，过去一年多 SpaceX 工程师与标注人员比较 Grok 与 Claude 的回答，有时直接拿 Claude 输出训练 Grok，还计划收集 100 万条 Claude 编程样本（约 5000 亿 Token）；Anthropic 交涉后，SpaceX 与特斯拉 11 月停用 Claude。马斯克未明确否认。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "编程能力是最稀缺的蒸馏目标，API 供应商的检测、限流与条款追责成护城河。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "调用外部模型的执行记录（任务拆解、代码、工具调用）本身就是训练燃料，Agent 条款要写清。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "安全"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 cnBeta+凤凰网科技+极客公园",
+          "publish_time": "2026-12-31 19:34",
+          "event_time": "2026-12-30",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（凤凰网科技 2026-12-30 报道：纽约时报曝 Grok 秘密蒸馏 Claude 超一年，马斯克怒斥该报；cnBeta 同题；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "SpaceX",
+              "type": "企业"
+            },
+            {
+              "name": "Grok",
+              "type": "产品"
+            },
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            },
+            {
+              "name": "Elon Musk",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1122408957_129720",
+            "raw_ref": "reports/raw/2026-12-31-2100.json#candidates[22]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-31-2100/10_m.sohu.com_7a78126b.html",
+            "sha256": "c5b3995ec22b8e2d68d5d4c64a93ef337c2e18d21200ca873dafb287ae1df9ac",
+            "fetched_at": "2026-12-31T13:04:49.387Z"
+          }
+        },
+        {
+          "title": "大厂明星智能体产品「集体阵亡」，Agent 平台转向收编",
+          "meta": "36氪·2026-12-31 20:38",
+          "urls": [
+            "https://36kr.com/p/4136016843056647"
+          ],
+          "summary": "报道称 2026 年多家大厂的明星智能体产品相继关停或下线，Agent 开发平台结束分散赛马，AI 应用入口被重新整合收编。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "平台期红利结束，分发被少数入口收走，独立 Agent 靠流量起量的窗口关闭。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 界面+新京报+证券之星",
+          "publish_time": "2026-12-31 20:38",
+          "verify_note": "外部检索（界面 2026-12-24 报道：大厂集体关停 Agent，AI 智能体开始淘汰赛；新京报 2026-12-24 报道：阿里、腾讯、百度集体调整，AI 应用入口被重新收编；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "字节跳动",
+              "type": "企业"
+            },
+            {
+              "name": "阿里巴巴",
+              "type": "企业"
+            },
+            {
+              "name": "百度",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4136016843056647",
+            "raw_ref": "reports/raw/2026-12-31-2100.json#candidates[5]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-31-2100/11_36kr.com_a3c4e491.html",
+            "sha256": "2f27dac1bfd9fd892d0befa719a5f208de0be03c26a06011fb501e53dab0d00f",
+            "fetched_at": "2026-12-31T13:04:49.745Z"
+          }
+        },
+        {
+          "title": "OpenAI 翁家翌 365 字节跑通灵巧手转笔，向具身圈下战书",
+          "meta": "36氪·2026-12-31 19:12",
+          "urls": [
+            "https://36kr.com/p/4135940410763014"
+          ],
+          "summary": "OpenAI 研究员翁家翌用 365 字节 Python 代码在仿真中完成宇树灵巧手转笔，并发起挑战：不用神经网络、改用启发式学习在真机完成运动任务；他称训练具身网络的公司是「骗钱公司」。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "争论指向具身赛道的资本效率——堆数据与算力训练的策略，回报是否配得上投入。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "若低成本启发式控制能真机复现，轻量机器人应用不必先烧数据。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 PANews+虎嗅+BlockBeats",
+          "publish_time": "2026-12-31 19:12",
+          "verify_note": "外部检索（PANews 2026-12-31 报道：365 字节跑通宇树转笔，翁家翌直言训具身神经网络的公司都在骗钱；虎嗅 2026-12-30 同题；直链未寻得，Google News 聚合跳转无法解析原文）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "翁家翌",
+              "type": "人物"
+            },
+            {
+              "name": "宇树科技",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4135940410763014",
+            "raw_ref": "reports/raw/2026-12-31-2100.json#candidates[30]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-31-2100/12_36kr.com_de47c138.html",
+            "sha256": "2021d37c9ef82d52e8036e1e529c143892d672bd438365239c2a29f2048412bb",
+            "fetched_at": "2026-12-31T13:04:50.157Z"
+          }
+        },
+        {
+          "title": "The Verge 年度报道：Meta 数据中心用电达新奥尔良峰值四倍，配套燃气电厂 3 座增至 10 座",
+          "meta": "The Verge·2026-12-31 20:00",
+          "urls": [
+            "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+          ],
+          "summary": "The Verge 年度报道称，Meta 在路易斯安那的 AI 数据中心项目从 270 亿扩至 500 亿美元，年用电量达新奥尔良峰值的四倍，当地公用事业 Entergy 的配套燃气电厂计划由 3 座增至 10 座。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "电力与并网审批成为 AI 产能瓶颈，燃气轮机、变压器与并网设备直接受益。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "选址与电力交易正成为模型公司的核心资产，第三方并网咨询有稳定生意。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "数据行情"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2026-12-31 20:00",
+          "verify_note": "未见独立来源（外查 12-31）",
+          "entities": [
+            {
+              "name": "Meta",
+              "type": "企业"
+            },
+            {
+              "name": "Entergy",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+            "raw_ref": "reports/raw/2026-12-31-2100.json#candidates[14]",
+            "source_id": "theverge",
+            "source_name": "The Verge"
+          },
+          "snapshot": {
+            "file": "archives/2026-12-31-2100/13_www.theverge.com_f1ae40b8.html",
+            "sha256": "1ce6120fddac53cff5ae674d09c2dfbbb387543572f2b906ea01fa1ac2354be0",
+            "fetched_at": "2026-12-31T13:04:51.259Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "国产 GPU 从单卡竞赛转入集群与全链条国产化",
+      "text": "（SIG-20261231-2100-1，check 2027-02-15）：盯 MTT S6000/C256 的第三方实测、客户订单公告与「庐山」工程良率披露。",
+      "sigId": "SIG-20261231-2100-1"
+    },
+    {
+      "lead": "具身范式之争：VLA 专用栈 vs 通用 VLM+文本动作",
+      "text": "（SIG-20261231-2100-2，check 2027-01-30）：盯 RoLT 是否被第三方复现、厂商是否改架构、VLA 团队融资与人员变动。",
+      "sigId": "SIG-20261231-2100-2"
+    },
+    {
+      "lead": "人工智能综合性立法进程",
+      "text": "（SIG-20261231-2100-3，check 2027-02-28）：盯草案二审与公开征求意见、配套细则与备案/评估要求，是否对训练数据与模型责任设硬约束。",
+      "sigId": "SIG-20261231-2100-3"
+    },
+    {
+      "lead": "AI 眼镜的司法与全球监管外溢",
+      "text": "（SIG-20261231-2100-4，check 2027-01-25）：盯 Meta 上诉进展、2027-01-18 罚款是否生效，挪威及其他国家是否跟进禁售。",
+      "sigId": "SIG-20261231-2100-4"
+    }
+  ],
+  "sourceStatus": [
+    "- caict DOWN（HTTP 412，信通院 WAF 间歇性，单期不影响）",
+    "- reddit DOWN（全部 sub 抓取失败，arctic-shift 接口不可用）",
+    "- moonshot DOWN（Kimi 博客解析 0 条）",
+    "- openai FALLBACK（HTTP 403，parse 0 条）",
+    "- hn FALLBACK（HTTP 502，network_err）",
+    "- sohu-xzy 解析缺失 4 条、sohu-jqzx 4 条、sohu-jzgn 3 条（搜狐镜像 parse_loss）"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2026-12-31-2100.json",
+    "evidence_file": "reports/raw/2026-12-31-2100.evidence.json",
+    "snapshot_dir": "archives/2026-12-31-2100/",
+    "raw_candidates": 81,
+    "matched": 13
+  }
+}
