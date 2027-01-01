@@ -1,6 +1,31 @@
 {
-  "count": 278,
+  "count": 279,
   "reports": [
+    {
+      "id": "2027-01-01-1500",
+      "date": "2027-01-01",
+      "time": "15:00",
+      "title": "AI 情报 · 01-01 15:00 场",
+      "itemCount": 8,
+      "coverage": "2027-01-01 09:00 → 2027-01-01 15:05（Asia/Shanghai）",
+      "note": "**补刊说明**：本场 cron 15:00 启动（锁 id=slot，15:05 落 evidence 后停滞），md 未写即锁超 TTL，main 复用 raw+evidence 续跑；本日 0900 场已报条目已去重（Grok 5、MiniCPM-o 5.5 不重收）",
+      "overview": [
+        "特斯拉 Optimus Gen 3 首秀：两台机器人踢 1v1 足球，全自主零遥控，还能合力搬沙发。",
+        "OpenAI 一夜甩出 55 篇论文：称在纯真空中构造「裸奇点」，还写了 1.9 万页朗兰兹纲领手稿。",
+        "「人类最后的程序员」Psyho 收官测评：GPT-6.3 Astra 平均 4 分 20 秒扫完 4 场，人类冠军掉到第 9。",
+        "HBM 与 NAND/DRAM 走出分化：TrendForce 预计 2027 年 HBM 综合均价可能接近翻倍。",
+        "百度文心智能体平台已于 12-31 停服，能力并进「百度一镜」——曾经的 100 万开发者平台退场。"
+      ],
+      "sectionCounts": {
+        "product": 1,
+        "tech": 2,
+        "industry": 5
+      },
+      "rawStats": {
+        "candidates": 43,
+        "selected": 8
+      }
+    },
     {
       "id": "2027-01-01-0900",
       "date": "2027-01-01",
