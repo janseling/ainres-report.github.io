@@ -3,7 +3,7 @@
   "date": "2027-01-01",
   "time": "15:00",
   "title": "AI 情报 · 01-01 15:00 场",
-  "generatedAt": "2027-01-01T08:10:12.252Z",
+  "generatedAt": "2027-01-01T08:12:56.528Z",
   "coverage": "2027-01-01 09:00 → 2027-01-01 15:05（Asia/Shanghai）",
   "notes": [
     "**补刊说明**：本场 cron 15:00 启动（锁 id=slot，15:05 落 evidence 后停滞），md 未写即锁超 TTL，main 复用 raw+evidence 续跑；本日 0900 场已报条目已去重（Grok 5、MiniCPM-o 5.5 不重收）"
@@ -523,7 +523,8 @@
     "- OpenAI 官方博客：network_err（HTTP 403，parse 0）",
     "- 时间：2027-01-01 16:xx，main 复用 raw+evidence 续跑补刊（cron 15:00 起跑，15:05 落 evidence，md 未写，锁 age 超 TTL → `release slot` → LOCK_FREE）。",
     "- 佐证外查：web_search 仍不可用（no provider），evidence.json 9 条外查结论直接复用；另补查「假肢公司」「Anthropic CTO」两条（Google News RSS 经代理），前者按未见独立来源收口，后者无返回已不收录。",
-    "- 去重：Grok 5（01-01 0900 已报）、MiniCPM-o 5.5（12-30 2100 已报）本场不重复收录。"
+    "- 去重：Grok 5（01-01 0900 已报）、MiniCPM-o 5.5（12-30 2100 已报）本场不重复收录。",
+    "- 推送 messageId（2027-01-01 16:5x，main 补推，7 段）：13372（标题+速览）、13373（产品）、13374（技术）、13375（行业1）、13376（行业2）、13377（行业3）、13378（信号+信源+归档行）；推送前核群内 15:00 后仅 13371（cron 半截话 announce）与 mkt 1133/1134，无本场正文 → 判未推过。"
   ],
   "provenance_meta": {
     "raw_file": "reports/raw/2027-01-01-1500.json",
