@@ -1,6 +1,31 @@
 {
-  "count": 277,
+  "count": 278,
   "reports": [
+    {
+      "id": "2027-01-01-0900",
+      "date": "2027-01-01",
+      "time": "09:00",
+      "title": "AI 情报 · 01-01 09:00 场",
+      "itemCount": 10,
+      "coverage": "2026-12-31 21:00 → 2027-01-01 09:05（Asia/Shanghai）",
+      "note": "前场 12-31 2100 已报条目不重收",
+      "overview": [
+        "SpaceX 超级智能开放 Grok 5 测试版：1.8 万亿参数循环 Transformer，22 万张 GPU 训 11 天，Artificial Analysis 智能指数 60。",
+        "前 xAI 联创的 River 同日开源 2.66T 权重模型 River-1-Base，4 人团队 60 天在 GB300 上训成。",
+        "19 家机构合写 662 页《空间智能手册》全文免费；《纽约时报》称数学家也看不懂 AI 造出的数学。",
+        "腾讯总办新年全员信要求所有核心业务「站上 AI 前线、开启新一轮创业」；微软苏莱曼预测 2027 年出现重大 AI 失控事件、人形机器人出货破 10 万台。",
+        "美股收官日集体收跌、Anthropic 跌超 5%；GitHub Trending 上 AI 渗透测试 agent shannon 5.6 万星、字节 deer-flow 8.8 万星。"
+      ],
+      "sectionCounts": {
+        "product": 3,
+        "tech": 2,
+        "industry": 5
+      },
+      "rawStats": {
+        "candidates": 25,
+        "selected": 10
+      }
+    },
     {
       "id": "2026-12-31-2100",
       "date": "2026-12-31",
