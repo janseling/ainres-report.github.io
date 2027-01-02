@@ -1,6 +1,32 @@
 {
-  "count": 279,
+  "count": 280,
   "reports": [
+    {
+      "id": "2027-01-02-0900",
+      "date": "2027-01-02",
+      "time": "09:00",
+      "title": "AI 情报 · 01-02 09:00 场",
+      "itemCount": 9,
+      "coverage": "2027-01-01 15:00 → 2027-01-02 09:05（Asia/Shanghai）",
+      "note": "01-01 0900/1500 场已报条目（Grok 5 首发、OpenAI 55 篇论文等）不重收；Grok 5 能力细节作「后续」单列",
+      "overview": [
+        "Anthropic 起对加州、科罗拉多、纽约州新用户强制年龄验证：邮箱预判、人脸自拍、护照三关，失败即锁号。",
+        "OpenAI Codex 关了数据分析仍把本地代码 diff 发回服务器（含 .env.local 密钥）；Anthropic 的 Sift 追踪同期遭集体诉讼。",
+        "微软等提出 SMAT 自管理智能体团队：Agent 自主招人，3 小时写出 12.5 万行 SMT 求解器，横扫五赛道冠军。",
+        "蚂蚁灵波完成 60 亿元 A 轮，产业方与地方国资同席，估值按资源分三档（100/150/200 亿元）。",
+        "GitHub Trending 上 NVIDIA 开源 SkillEvaluator（5.9k 星），给 Agent 技能做质量门禁与安全检查。"
+      ],
+      "sectionCounts": {
+        "product": 3,
+        "tech": 3,
+        "policy": 1,
+        "industry": 2
+      },
+      "rawStats": {
+        "candidates": 37,
+        "selected": 9
+      }
+    },
     {
       "id": "2027-01-01-1500",
       "date": "2027-01-01",

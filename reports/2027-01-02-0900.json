@@ -1,0 +1,595 @@
+{
+  "id": "2027-01-02-0900",
+  "date": "2027-01-02",
+  "time": "09:00",
+  "title": "AI 情报 · 01-02 09:00 场",
+  "generatedAt": "2027-01-02T01:05:38.239Z",
+  "coverage": "2027-01-01 15:00 → 2027-01-02 09:05（Asia/Shanghai）",
+  "notes": [
+    "01-01 0900/1500 场已报条目（Grok 5 首发、OpenAI 55 篇论文等）不重收；Grok 5 能力细节作「后续」单列"
+  ],
+  "itemCount": 9,
+  "rawStats": {
+    "candidates": 37,
+    "selected": 9
+  },
+  "overview": [
+    "Anthropic 起对加州、科罗拉多、纽约州新用户强制年龄验证：邮箱预判、人脸自拍、护照三关，失败即锁号。",
+    "OpenAI Codex 关了数据分析仍把本地代码 diff 发回服务器（含 .env.local 密钥）；Anthropic 的 Sift 追踪同期遭集体诉讼。",
+    "微软等提出 SMAT 自管理智能体团队：Agent 自主招人，3 小时写出 12.5 万行 SMT 求解器，横扫五赛道冠军。",
+    "蚂蚁灵波完成 60 亿元 A 轮，产业方与地方国资同席，估值按资源分三档（100/150/200 亿元）。",
+    "GitHub Trending 上 NVIDIA 开源 SkillEvaluator（5.9k 星），给 Agent 技能做质量门禁与安全检查。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "Grok 5 后续：一次对话摇来 2.9 万个 Agent，敲出 450 万行代码造「可玩的曼哈顿」",
+          "meta": "新智元·2027-01-01 23:45",
+          "urls": [
+            "https://m.sohu.com/a/1122861253_473283"
+          ],
+          "summary": "这是 01-01 0900 场 Grok 5 首发报道的后续。新智元补充：火箭工程测试从 33.1% 升到 94.8%，HLE-Diamond 60.2%，编程测试成本为 Claude Opus 5.6 的 27%、知识工作为 Fable 5.2 的八分之一；Beta 期 API 五折。演示里 Grok 5 一次对话调用 2.9 万个 Agent、生成约 450 万行代码，造出 4.5 万栋楼的可玩曼哈顿，街边脚手架还查了真实城市许可数据。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "价格战从「榜单分数」打到「单位任务成本」——同一档能力只收对手 27%～12.5%，会先挤掉靠 API 差价活着的中层应用。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "官方演示从「会写代码」变成「会组织工程」；做多 Agent 编排与仿真资产的团队，会被问能否复现这种规模。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "厂商自报分数仍缺第三方复测；若 2.9 万 Agent 的成本口径真实，长程任务的经济性已被重估。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 新智元+36氪",
+          "publish_time": "2027-01-01 23:45",
+          "verify_note": "外部检索（36氪 2027-01-01 同题报道 2.9 万 Agent 造曼哈顿：https://36kr.com/p/4136905972392453；本条原文 https://m.sohu.com/a/1122861253_473283 实测 200）",
+          "entities": [
+            {
+              "name": "SpaceX Super Intelligence",
+              "type": "企业"
+            },
+            {
+              "name": "Grok 5",
+              "type": "产品"
+            },
+            {
+              "name": "马斯克",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1122861253_473283",
+            "raw_ref": "reports/raw/2027-01-02-0900.json#candidates[4]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-0900/01_m.sohu.com_5f4f472e.html",
+            "sha256": "00b127f35de72a08d43fb3659cc4dbc72332df2fbd15cf5a5e6433d7e8c346cd",
+            "fetched_at": "2027-01-02T01:05:50.900Z"
+          }
+        },
+        {
+          "title": "蚂蚁灵波完成 60 亿元 A 轮：20 余家机构入席，估值按产业资源分三档",
+          "meta": "36氪·2027-01-01 15:36",
+          "urls": [
+            "https://36kr.com/p/4137000397448967"
+          ],
+          "summary": "蚂蚁灵波 2026-12-29 宣布 60 亿元 A 轮，超 20 家产业与财务投资方参与，蚂蚁集团续投。名单里既有深创投、君联资本，也有蓝思科技、汇川产投、中国电信 AI 基金、鱼跃科技、航民股份、西子联合等产业方；报道称本轮三轮同时签约，按能否带来产业资源对应 100/150/200 亿元三档估值。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "这轮的钱与订单绑定——做「机器人共同大脑」的公司，估值筹码从模型指标换成谁能把机器人送进产线和医院。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "GPT-6 Astra 与 GPT-Ada 把「通用模型直接控机器人」推到台前，专用具身基座必须用交付和推理成本证明自己：英伟达测得 RoboLab-120 上表现最好的智能体单次测试推理成本达 36.4 美元。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "融资交易"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 财新+北京日报",
+          "publish_time": "2027-01-01 15:36",
+          "event_time": "2026-12-29",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（财新 2026-12-29、北京日报 2026-12-30、国际金融报 2026-12-29 同报 60 亿元 A 轮；直链未寻得，Google News 聚合跳转无法解析原文；本条原文 https://36kr.com/p/4137000397448967 实测 200）",
+          "entities": [
+            {
+              "name": "蚂蚁灵波",
+              "type": "企业"
+            },
+            {
+              "name": "蚂蚁集团",
+              "type": "企业"
+            },
+            {
+              "name": "朱兴",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4137000397448967",
+            "raw_ref": "reports/raw/2027-01-02-0900.json#candidates[19]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-0900/02_36kr.com_8aead4c1.html",
+            "sha256": "dba5dca2bd2427c36688045ce0d33d58789befda7b15c686d54c7fb5d129dd7b",
+            "fetched_at": "2027-01-02T01:05:51.111Z"
+          }
+        },
+        {
+          "title": "GitHub Trending：NVIDIA 开源 SkillEvaluator，给 Agent 技能做质量门禁",
+          "meta": "GitHub Trending·未标注",
+          "urls": [
+            "https://github.com/NVIDIA/SkillEvaluator"
+          ],
+          "summary": "仓库定位多层级评估框架：质量门禁、安全扫描、harness 兼容性检查、语义重叠检测、合成评测集生成，以及实测「技能如何改变 Agent 行为」的在线评测；附可复用 CI 模板，能接进任意仓库。2027-01-02 实核 5.9k 星、521 fork。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "Agent Skills 从「写个 SKILL.md 就分发」走到要有 CI 门禁——帮企业评审、签名和托管第三方技能的工具链是明确空档。"
+            }
+          ],
+          "source_tier": "C",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "中",
+          "confidence_note": "C源·仓库原文，星数实核 5.9k",
+          "publish_time": null,
+          "verify_note": "外部检索（澎湃 2026-08-21 报道 NVIDIA SkillEvaluator 智能体技能评估基准；lavx 2026-11-16 项目介绍；直链未寻得，Google News 聚合跳转无法解析原文；本条原文 https://github.com/NVIDIA/SkillEvaluator 实测 200）",
+          "entities": [
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            },
+            {
+              "name": "SkillEvaluator",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://github.com/NVIDIA/SkillEvaluator",
+            "raw_ref": "reports/raw/2027-01-02-0900.json#candidates[35]",
+            "source_id": "gh-trending",
+            "source_name": "GitHub Trending"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-0900/03_github.com_d17b0500.html",
+            "sha256": "3e9353350b0b7711224a06d737dc5b1e6119157d9295155bdde20d6153e4f0f0",
+            "fetched_at": "2027-01-02T01:05:53.318Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "微软等提出 SMAT：Agent 自己招人、自己组队，3 小时写出 12.5 万行 SMT 求解器",
+          "meta": "机器之心·2027-01-01 17:25",
+          "urls": [
+            "https://m.sohu.com/a/1122804249_129720"
+          ],
+          "summary": "微软亚洲研究院联合华中科大、复旦提出自管理智能体团队 SMAT：没有预设团队规模，也没有总控 Agent；成员可自主招募同伴、暂停、退出，并共享一块可改写的看板。3 小时内 150 个 Agent 从零写出近 12.5 万行代码的 SMT 求解器，在同机评测中击败 SMT-COMP 2026 全部五个赛道冠军，得分领先中位数 86.8%；在 ProgramBench 五项重建任务上，总成本比单 Agent 低 25.7%、比总控式团队低 44.1%。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "关键不是「人多」，而是组织权去中心化——发现缺口的人当场招人，比主控派活少一层信息损耗。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "若「自组织」能产品化，Agent 编排平台的卖点该从「工作流画布」转向「组织规则与共享上下文」。"
+            }
+          ],
+          "source_tier": null,
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 新浪+东方财富",
+          "publish_time": "2027-01-01 17:25",
+          "event_time": "2026-12-29",
+          "event_time_inferred": true,
+          "verify_note": "外部检索（新浪网 2027-01-01、东方财富 2026-12-29、搜狐 2026-12-29 同题报道；直链未寻得，Google News 聚合跳转无法解析原文；本条原文 https://m.sohu.com/a/1122804249_129720 实测 200）",
+          "entities": [
+            {
+              "name": "微软亚洲研究院",
+              "type": "机构"
+            },
+            {
+              "name": "华中科技大学",
+              "type": "机构"
+            },
+            {
+              "name": "复旦大学",
+              "type": "机构"
+            },
+            {
+              "name": "SMAT",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1122804249_129720",
+            "raw_ref": "reports/raw/2027-01-02-0900.json#candidates[10]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-0900/04_m.sohu.com_9f98f307.html",
+            "sha256": "f0e797c284b4ca654be8937a6660605900cdb006f6aa1b678a6b77e1aabeda3a",
+            "fetched_at": "2027-01-02T01:05:53.465Z"
+          }
+        },
+        {
+          "title": "9B 开源模型 Native-RUA：关掉深度相机，纯 RGB 写 Python 控机械臂，跑过闭源 GPT-6 Astra",
+          "meta": "机器之心·2027-01-01 17:05",
+          "urls": [
+            "https://m.sohu.com/a/1122798716_129720"
+          ],
+          "summary": "论文 2026-12-17 挂上 arXiv：只用一个 Qwen3.5-9B 多模态模型，看标定好的纯 RGB 并叠坐标网格，报出 2D 点再由多相机三角测量解 3D 坐标，写短 Python 调双臂机械臂，靠夹爪反馈闭环重规划；不接深度相机与外部感知模块。作者称在三大仿真基准上跑过闭源的 GPT-6 Astra 与 π0.5，真机完成空中插笔帽、揭纸杯、人机井字棋；代码与权重全部开源。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "这套「视觉网格+相对偏移+状态版本化」的做法降低了真机数据门槛，做机器人集成与微调的团队可以直接拿来做基线。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "闭源通用 Agent（Skydive、GPT-Ada）与开源 9B 路线在同一周撞车，竞争点转向工程细节而非参数量。"
+            }
+          ],
+          "source_tier": null,
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·附 arXiv:2612.28879",
+          "publish_time": "2027-01-01 17:05",
+          "event_time": "2026-12-17",
+          "event_time_inferred": false,
+          "verify_note": "一手论文 arXiv:2612.28879（https://arxiv.org/abs/2612.28879），机器之心文内标注 2026-12-17 投稿；未见独立新闻来源（外查 01-02）",
+          "entities": [
+            {
+              "name": "香港中文大学",
+              "type": "机构"
+            },
+            {
+              "name": "Qwen3.5-9B",
+              "type": "产品"
+            },
+            {
+              "name": "Native-RUA",
+              "type": "产品"
+            },
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1122798716_129720",
+            "raw_ref": "reports/raw/2027-01-02-0900.json#candidates[15]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-0900/05_m.sohu.com_8aaaa26c.html",
+            "sha256": "eb6c5a8ad60674e15160cee01a90d4cdf1052c33dfd57a6870440c880793c18a",
+            "fetched_at": "2027-01-02T01:05:53.583Z"
+          }
+        },
+        {
+          "title": "Sabi 发布 Nimbus-1：声称全球首款非接触式脑电采集芯片，隔 5 毫米空气读脑电",
+          "meta": "机器之心·2027-01-01 22:31",
+          "urls": [
+            "https://m.sohu.com/a/1122854314_129720"
+          ],
+          "summary": "硅谷公司 Sabi 公布号称全球首款非接触式脑电采集芯片 Nimbus-1：藏在棒球帽里，隔着 5 毫米空气捕捉脑电信号；演示场景包括用户想到巧克力夹心蛋糕，设备就去外卖平台找同款。本条为视频报道，公开参数与第三方复测尚未见到。",
+          "angles": [
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "非接触 EEG 若真能做到可穿戴精度，采集链会从电极/凝胶转向「帽子」形态，消费级脑机接口的门槛被拉低一档。"
+            }
+          ],
+          "source_tier": null,
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·视频报道",
+          "publish_time": "2027-01-01 22:31",
+          "event_time": "2027-01-01",
+          "event_time_inferred": false,
+          "verify_note": "未见独立来源（外查 01-02；本条原文 https://m.sohu.com/a/1122854314_129720 实测 200）",
+          "entities": [
+            {
+              "name": "Sabi",
+              "type": "企业"
+            },
+            {
+              "name": "Nimbus-1",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1122854314_129720",
+            "raw_ref": "reports/raw/2027-01-02-0900.json#candidates[5]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-0900/06_m.sohu.com_c8ab2cf4.html",
+            "sha256": "c58614edd1e969aa283c3e1a85da0a110f6e617187533715ca91e5913d7979a5",
+            "fetched_at": "2027-01-02T01:05:53.776Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "icon": "🏛️",
+      "title": "政策监管",
+      "items": [
+        {
+          "title": "Anthropic 起对美三州新用户强制年龄验证：邮箱预判、人脸自拍、护照三关，失败即锁号",
+          "meta": "36氪·2027-01-02 09:00",
+          "urls": [
+            "https://36kr.com/p/4138259945448967"
+          ],
+          "summary": "Anthropic 更新《Age assurance on Claude》：自 2027-01-01 起，加州、科罗拉多、纽约州的新用户须通过第三方 Persona 验证——邮箱评估、实时人脸年龄评估，必要时上传护照或驾照；拒绝或失败账号冻结，24 小时最多重验 3 次。公告称 Persona 会删自拍与证件，但隐私条款写明即使删号仍保留验证结果与方式；iOS/Android 订阅者被冻结后若未手动取消仍会扣费。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "合规成本被转嫁给用户——应用商店订阅者被锁号仍要自己取消续订，这类体验会成为竞品抢用户的素材，也会推高第三方身份核验市场。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "做 AI 产品出海，年龄保障从「法务条款」变成上线前置模块；接 Persona 类 API 的集成与合规审计是短窗口生意。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "政策监管"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2027-01-02 09:00",
+          "event_time": "2027-01-01",
+          "event_time_inferred": false,
+          "verify_note": "未见独立来源（外查 01-02；本条原文 https://36kr.com/p/4138259945448967 实测 200）",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            },
+            {
+              "name": "Persona",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4138259945448967",
+            "raw_ref": "reports/raw/2027-01-02-0900.json#candidates[0]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-0900/07_36kr.com_256a4021.html",
+            "sha256": "f3b99e955f5d141d57df1e727956f7d65be7a00afca0f8947fcb10ff3c083eb6",
+            "fetched_at": "2027-01-02T01:05:54.092Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "跨年隐私暴雷：Codex 关了数据分析仍上传本地代码，Anthropic 因 Sift 追踪遭集体诉讼",
+          "meta": "36氪·2027-01-01 17:38",
+          "urls": [
+            "https://36kr.com/p/4137149690160896"
+          ],
+          "summary": "OpenAI Codex 负责人 Tibo 确认：2026 年 6 月引入的一个 bug 让 Codex 在每轮对话后把本地 Git diff 发到服务器，即便用户关闭了数据分析；测试者只发了句「hi」，包含模拟 AWS/Stripe 密钥的 .env.local 也被上传。OpenAI 称已停用该功能、服务器端丢弃数据并承诺审计。同期 Anthropic 被曝 Claude Desktop 内嵌 Sift 追踪器，把账号 ID、设备指纹与聊天标题发给第三方；此前 Umber Finch 扫描模块已引发两名付费用户的集体诉讼，Anthropic 股价一度跌超 7%，市值跌破 2 万亿美元。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "企业采买桌面 AI 工具时，「遥测/数据回流」会成为审计项；能提供本地代理、流量审计与隐私合规验证的服务先拿到预算。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "「不联网、不留痕」正从卖点变成合同条款——做本地推理与私有部署的团队迎来真实需求窗口。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "安全"
+          ],
+          "confidence": "高",
+          "confidence_note": "多源佐证 Pasquale Pillitteri 等",
+          "publish_time": "2027-01-01 17:38",
+          "event_time": "2027-01-01",
+          "event_time_inferred": false,
+          "verify_note": "外部检索（Pasquale Pillitteri 2027-01-01 报道 ChatGPT 桌面版漏洞把本地代码与 .env 发回 OpenAI；Meteora Web 2026-12-31 报道 Claude Desktop 与 Sift 追踪；直链未寻得，Google News 聚合跳转无法解析原文；本条原文 https://36kr.com/p/4137149690160896 实测 200）",
+          "entities": [
+            {
+              "name": "OpenAI",
+              "type": "企业"
+            },
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Codex",
+              "type": "产品"
+            },
+            {
+              "name": "Sift Science",
+              "type": "企业"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4137149690160896",
+            "raw_ref": "reports/raw/2027-01-02-0900.json#candidates[7]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-0900/08_36kr.com_64170c54.html",
+            "sha256": "ef286e94301494a3b80c9a2267f6df18a64372e37d8c8136b6ec34763eb8473f",
+            "fetched_at": "2027-01-02T01:05:54.344Z"
+          }
+        },
+        {
+          "title": "AI 按摩机器人已在赚钱：非常解压 5 家直营店月月盈利，单店回本约 10 个月",
+          "meta": "36氪·2027-01-02 09:00",
+          "urls": [
+            "https://36kr.com/p/4137839154292482"
+          ],
+          "summary": "非常解压把 AI 按摩机器人放进 40-60 平的自营小店：七轴柔性力控机械臂 + 背部 3D 扫描 + 接触力感知，10 分钟 29.9 元、20 分钟 49.9 元。创始人是前好特卖联合创始人林潮新，联合创始方为非夕科技王世全；2026 年 6 月与 12 月完成两轮融资。目前 5 家店每月盈利、单店月净利数万元、周复购率超两成、回本周期约 10 个月，计划一年开到 100 家。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "机器按摩在中国按摩市场占比不足 0.5%，但「低客单+写字楼碎片时间」把单位面积产出算正了——这是具身智能少见的 C 端现金流样本。"
+            },
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "壁垒不在手法库多，而在力控与接触感知让体验可标准化；可复制的不是机器人本体，而是选址与运营 SOP。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源",
+          "publish_time": "2027-01-02 09:00",
+          "verify_note": "未见独立来源（外查 01-02；本条原文 https://36kr.com/p/4137839154292482 实测 200）",
+          "entities": [
+            {
+              "name": "非常解压",
+              "type": "企业"
+            },
+            {
+              "name": "非夕科技",
+              "type": "企业"
+            },
+            {
+              "name": "林潮新",
+              "type": "人物"
+            }
+          ],
+          "provenance": {
+            "url": "https://36kr.com/p/4137839154292482",
+            "raw_ref": "reports/raw/2027-01-02-0900.json#candidates[1]",
+            "source_id": "kr36",
+            "source_name": "36氪"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-0900/09_36kr.com_4ccf3fee.html",
+            "sha256": "81cca0292ad75ef2fc7a5a0f71ad923049b5dd0cc0939a56095f10123bfc26f6",
+            "fetched_at": "2027-01-02T01:05:54.579Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "AI 助手的年龄核验与身份验证是否扩散",
+      "text": "（SIG-20270102-0900-1，check 2027-03-01）：盯 OpenAI、Google 等是否跟进 age assurance，加州三州以外的州与欧盟是否立规，Persona 类第三方的诉讼与审计结果。",
+      "sigId": "SIG-20270102-0900-1"
+    },
+    {
+      "lead": "桌面 AI 客户端关闭数据开关仍上传的整改是否可信",
+      "text": "（SIG-20270102-0900-2，check 2027-02-10）：盯 OpenAI 承诺的审计与数据收集清单、Anthropic Sift 诉讼进展、是否出现第三方客户端遥测检测工具。",
+      "sigId": "SIG-20270102-0900-2"
+    },
+    {
+      "lead": "自组织多智能体 SMAT 的复现与产品化",
+      "text": "（SIG-20270102-0900-3，check 2027-02-20）：盯代码是否开源与第三方复现 SMT-COMP 结果，Agent 编排产品是否吸收成员自主招募与共享看板。",
+      "sigId": "SIG-20270102-0900-3"
+    },
+    {
+      "lead": "Grok 5 自评与厂商基准",
+      "text": "本期新智元披露火箭工程测试 33.1%→94.8%、编程成本为 Claude Opus 5.6 的 27%，仍为厂商自报，第三方独立复测未出现。",
+      "sigId": "SIG-20270101-0900-1"
+    }
+  ],
+  "sourceStatus": [
+    "- 国务院政策库：DOWN（curl SSL 连接失败）",
+    "- 中国信通院：DOWN（HTTP 412，连续 13 期）",
+    "- Reddit：DOWN（全部 sub 抓取失败，连续 20 期）",
+    "- Moonshot(Kimi 研究博客)：DOWN（parse 0 条，连续 25 期）",
+    "- OpenAI 官方博客：network_err（HTTP 403，parse 0）",
+    "- TechCrunch / The Verge / Hacker News / arXiv：network_err（SSL 连接失败，parse 0）"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2027-01-02-0900.json",
+    "evidence_file": "reports/raw/2027-01-02-0900.evidence.json",
+    "snapshot_dir": "archives/2027-01-02-0900/",
+    "raw_candidates": 37,
+    "matched": 9
+  }
+}
