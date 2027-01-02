@@ -1,0 +1,477 @@
+{
+  "id": "2027-01-02-2100",
+  "date": "2027-01-02",
+  "time": "21:00",
+  "title": "AI 情报 · 01-02 21:00 场",
+  "generatedAt": "2027-01-02T13:05:37.048Z",
+  "coverage": "2027-01-02 15:00 → 2027-01-02 21:05（Asia/Shanghai）",
+  "notes": [
+    "01-02 09:00/15:00 场已报条目（Grok 5 实测、WebsiteBench、马斯克-LeCun、韦东奕论文、纽约州 RAISE 法案等）不重收"
+  ],
+  "itemCount": 8,
+  "rawStats": {
+    "candidates": 24,
+    "selected": 8
+  },
+  "overview": [
+    "美团 LongCat 提出原生上下文编辑 NCE：把「删/改/追加上下文」做成模型原生 token，成功率 +5.6%、Token 消耗降 36%。",
+    "ETH Zurich 用 FP4 张量核模拟 FP64 矩阵乘，B300 上最高快 83 倍，科学计算找到低精度破局路径。",
+    "西湖大学与浙江大学 World2Code：让视频扩散模型从渲染器变成「事件发生器」，代码守秩序、视频造世界。",
+    "AAAI 2027 Oral Attention Harness：把内部视觉注意力画成仪表盘，推理中途自检「有没有看图」。",
+    "GitHub Trending 三条走热：craft-anything 58.9k 星、llmfit 42.7k 星、raea 10.6k 星。"
+  ],
+  "sections": [
+    {
+      "key": "product",
+      "icon": "📦",
+      "title": "产品发布 / 融资",
+      "items": [
+        {
+          "title": "GitHub Trending：craft-anything 冲上 58.9k 星，主打「看懂任何软件再造一个」",
+          "meta": "GitHub Trending·未标注",
+          "urls": [
+            "https://github.com/storytold/craft-anything"
+          ],
+          "summary": "Rust 项目，2027-01-02 实核 58.9k 星、11,377 fork，居当日 GitHub Trending 榜首梯队；简介为「理解任何软件如何运作，并照着造一个」。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "把「读懂既有软件再复刻」做成可复用工作流，价值不在生成代码本身，而在把行为验证与复现路径固化——外包式逆向、旧系统迁移与竞品复刻都会先被这类工具改写成本结构。"
+            }
+          ],
+          "source_tier": "C",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "低",
+          "confidence_note": "C源·仓库原文，星数实核 58.9k",
+          "publish_time": null,
+          "verify_note": "未见独立来源(外查 01-02；本条原文 https://github.com/storytold/craft-anything)",
+          "entities": [
+            {
+              "name": "craft-anything",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://github.com/storytold/craft-anything",
+            "raw_ref": "reports/raw/2027-01-02-2100.json#candidates[19]",
+            "source_id": "gh-trending",
+            "source_name": "GitHub Trending"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-2100/01_github.com_568e5640.html",
+            "sha256": "843f1ebac1acb396be7020cc6869eb5ac376a390ba390b13286d2e50f26b8d73",
+            "fetched_at": "2027-01-02T13:05:49.684Z"
+          }
+        },
+        {
+          "title": "GitHub Trending：llmfit 42.7k 星，一条命令算出本机硬件能跑哪个模型",
+          "meta": "GitHub Trending·未标注",
+          "urls": [
+            "https://github.com/AlexsJones/llmfit"
+          ],
+          "summary": "覆盖数百个模型与供应商，按本机硬件直接给出可运行模型与合适量化档位；Rust 实现，2027-01-02 实核 42.7k 星、2,821 fork。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "本地推理的「能不能跑」长期依赖论坛经验帖，做成 CLI 后企业内网与隐私场景的选型门槛被拉低；围绕它的量化转换、容量估算与内网部署托管是可收费的配套。"
+            }
+          ],
+          "source_tier": "C",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "低",
+          "confidence_note": "C源·仓库原文，星数实核 42.7k",
+          "publish_time": null,
+          "verify_note": "未见独立来源(外查 01-02；本条原文 https://github.com/AlexsJones/llmfit)",
+          "entities": [
+            {
+              "name": "llmfit",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://github.com/AlexsJones/llmfit",
+            "raw_ref": "reports/raw/2027-01-02-2100.json#candidates[17]",
+            "source_id": "gh-trending",
+            "source_name": "GitHub Trending"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-2100/02_github.com_234088bc.html",
+            "sha256": "f7c1da542627e3e2a728f9f70c3d37bc43597a81dc11e9d65e9233e6680a8aad",
+            "fetched_at": "2027-01-02T13:05:50.623Z"
+          }
+        },
+        {
+          "title": "GitHub Trending：raea 10.6k 星，用自然语言让 AI 生成视频、动效、3D 与游戏",
+          "meta": "GitHub Trending·未标注",
+          "urls": [
+            "https://github.com/shinyobjectz/raea"
+          ],
+          "summary": "Render Anything Engine，TypeScript 编写、基于 Solid 与 Three.js，用自己的 GPU 本地渲染，支持 macOS、Linux 与 Windows；2027-01-02 实核 10.6k 星、751 fork。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "本地 GPU 渲染绕开云端按量计费，产出是可复现的 TypeScript 工程而非黑盒视频；电商短视频与动态海报团队多了一个成本可控的「AI 出片」底座。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "不依赖云端 API，渲染在本地完成，素材与参数都可版本化。"
+            }
+          ],
+          "source_tier": "C",
+          "type_tags": [
+            "产品发布"
+          ],
+          "confidence": "低",
+          "confidence_note": "C源·仓库原文，星数实核 10.6k",
+          "publish_time": null,
+          "verify_note": "未见独立来源(外查 01-02；本条原文 https://github.com/shinyobjectz/raea)",
+          "entities": [
+            {
+              "name": "raea",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://github.com/shinyobjectz/raea",
+            "raw_ref": "reports/raw/2027-01-02-2100.json#candidates[15]",
+            "source_id": "gh-trending",
+            "source_name": "GitHub Trending"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-2100/03_github.com_63f784d0.html",
+            "sha256": "c4012c851bce7d46ad8d89ac79ac67edc4f7aae6ab59aa5602d9347d25c721dd",
+            "fetched_at": "2027-01-02T13:05:51.467Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "icon": "🔬",
+      "title": "技术突破 / 模型进展",
+      "items": [
+        {
+          "title": "美团 LongCat 提出原生上下文编辑 NCE：Token 消耗降 36%，成功率提升 5.6%",
+          "meta": "机器之心·2027-01-02 17:27",
+          "urls": [
+            "https://m.sohu.com/a/1123088567_129720"
+          ],
+          "summary": "美团 LongCat 团队联合 CUHK、CMU 提出原生上下文编辑 NCE：在词表新增 70 个专用 token（地址 token 两两组合寻址最多 1024 块，删除/改写/追加三算子与起止标记），模型在正常输出里直接写下编辑指令，运行时执行后用新上下文继续下一轮。LongCat-Flash A3B 在 Terminal-Bench 2.0 与三个 SWE-bench 基准上平均成功率提升 5.6%、单任务 Token 从 776 万降至 496 万（-36%），Qwen3.6-A3B 平均提升 4.5%；64K 预算即追平框架自带压缩的 256K。训练用离线/在线双教师标注近 18 万条轨迹。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "上下文管理原是 harness 的护城河，做成模型原生能力后，第三方压缩/记忆插件的价值会被挤到迁移与审计层。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "同等监督训练的工具调用式编辑平均成功率仅 47.3%、低于框架自带压缩 1 个百分点，NCE 为 53.9%——把编辑语法写进词表比外挂工具更稳。"
+            }
+          ],
+          "source_tier": null,
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·论文报道",
+          "publish_time": "2027-01-02 17:27",
+          "verify_note": "外部检索（凤凰网 2027-01-02 07:00 同题转载；直链未寻得，Google News 聚合跳转无法解析原文；本条原文 https://m.sohu.com/a/1123088567_129720）",
+          "entities": [
+            {
+              "name": "美团",
+              "type": "企业"
+            },
+            {
+              "name": "LongCat",
+              "type": "产品"
+            },
+            {
+              "name": "通义千问",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1123088567_129720",
+            "raw_ref": "reports/raw/2027-01-02-2100.json#candidates[2]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-2100/04_m.sohu.com_ff2f055c.html",
+            "sha256": "27bc8ebffbcf4d8fe9a5e53c9b2b0057209f67623bb1e689b890a08205723047",
+            "fetched_at": "2027-01-02T13:05:51.629Z"
+          }
+        },
+        {
+          "title": "西湖大学与浙江大学提出 World2Code：让视频扩散模型当「事件发生器」",
+          "meta": "机器之心·2027-01-02 17:18",
+          "urls": [
+            "https://m.sohu.com/a/1123088875_129720"
+          ],
+          "summary": "西湖大学 AGI Lab 与浙江大学团队提出 World2Code：用可执行代码与显式三维代理守住几何与物理一致性，把视频扩散模型从被动「渲染器」解放为主动的「世界创造者与事件发生器」，形成「视频生成→逆向建模→代理进化→再生成」闭环。演示涵盖桌面方盒长出微型城市、绘本长出立体城堡与巨龙、把《爱乐之城》舞段改成拳击对练、点球罚进改罚丢。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "影视预演、游戏关卡与交互世界的「反事实编辑」有了可落地路径——改走位、调时机后让视频模型重渲染，竞争点在引擎与素材管线整合。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "塑料椅换石材椅、柏油路改冰面的物理编辑可改变制动与受力结果，但生成物体的质量与摩擦参数仍依赖模型推断。"
+            }
+          ],
+          "source_tier": null,
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·论文报道",
+          "publish_time": "2027-01-02 17:18",
+          "verify_note": "外部检索（凤凰网 2027-01-02 10:29 同题转载；直链未寻得，Google News 聚合跳转无法解析原文；本条原文 https://m.sohu.com/a/1123088875_129720）",
+          "entities": [
+            {
+              "name": "西湖大学",
+              "type": "机构"
+            },
+            {
+              "name": "浙江大学",
+              "type": "机构"
+            },
+            {
+              "name": "World2Code",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1123088875_129720",
+            "raw_ref": "reports/raw/2027-01-02-2100.json#candidates[4]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-2100/05_m.sohu.com_feb6687d.html",
+            "sha256": "a9c964296ac0d90ebd86821b595e907336d7956e856b9d1c84d05c7fdbf39534",
+            "fetched_at": "2027-01-02T13:05:51.814Z"
+          }
+        },
+        {
+          "title": "ETH Zurich 用 FP4 张量核模拟 FP64：B300 最高加速 83 倍，FP8 方案矩阵乘 42 次压到 30 次",
+          "meta": "机器之心·2027-01-02 17:08",
+          "urls": [
+            "https://m.sohu.com/a/1123089154_129720"
+          ],
+          "summary": "B300 原生 FP64 算力从 B200 的约 37 TFLOP/s 降至约 1.4 TFLOP/s；苏黎世联邦理工学院三位研究者把低精度模拟 FP64 统一为组合优化，自动选择互质模数、单/双分量与进制。矩阵内维 16384 下，FP8 方案矩阵乘次数从 42 降到 30，FP4 从 75 降到 59，并证明 59 次是该模数范围的下界；资深作者 Torsten Hoefler。",
+          "angles": [
+            {
+              "kind": "invest",
+              "icon": "💰",
+              "label": "投资/商业",
+              "text": "科学计算被低精度 AI 芯片结构性挤压，软件层补偿成为新赛道——超算中心、气候与流体仿真、EDA、量化研究都是买家。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "83 倍是 B300 上 FP4 模拟相对原生 FP64 的实测值，依赖 Blackwell 块缩放指令，落地瓶颈在 CUDA 库封装与精度审计。"
+            }
+          ],
+          "source_tier": null,
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "高",
+          "confidence_note": "双源佐证 机器之心+虎嗅",
+          "publish_time": "2027-01-02 17:08",
+          "verify_note": "外部检索（虎嗅网 2027-01-02 12:25 同题报道称 ETH Zurich 用 FP4 模拟 FP64 矩阵乘、B300 最高加速 83 倍；直链未寻得，Google News 聚合跳转无法解析原文；本条原文 https://m.sohu.com/a/1123089154_129720）",
+          "entities": [
+            {
+              "name": "苏黎世联邦理工学院",
+              "type": "机构"
+            },
+            {
+              "name": "NVIDIA",
+              "type": "企业"
+            },
+            {
+              "name": "B300",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1123089154_129720",
+            "raw_ref": "reports/raw/2027-01-02-2100.json#candidates[6]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-2100/06_m.sohu.com_69d8ae2c.html",
+            "sha256": "14916017364838501cff86eb613afe9fcfefa713a1ab11e2812cece2284686e2",
+            "fetched_at": "2027-01-02T13:05:52.001Z"
+          }
+        },
+        {
+          "title": "AAAI 2027 Oral：Attention Harness 把内部注意力画成仪表盘，让多模态模型推理中途自查",
+          "meta": "机器之心·2027-01-02 17:04",
+          "urls": [
+            "https://m.sohu.com/a/1123089244_129720"
+          ],
+          "summary": "西工大、港科大与思谋科技提出 Attention Harness：不改参数、不引外部裁判，把模型末层视觉注意力渲成时序注意比率曲线与空间热力图交给同权重监控器（仅换角色提示），按需发出证据回溯、属性核查、目标定位、断言验证四类核查提示，单条轨迹最多 10 次干预。Qwen3-VL 与 InternVL3.5 的 4B/8B 共 24 个配置在六大基准上全线涨点。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "只做推理期 harness、零训练零改权的「视觉质检」层，可直接切入图表解析、文档理解与工业质检厂商的验收流程。"
+            },
+            {
+              "kind": "tech",
+              "icon": "⚡",
+              "label": "技术/可行性",
+              "text": "机制成立依赖厂商暴露注意力权重；闭源 API 模型上不可用，开源多模态栈是第一个市场。"
+            }
+          ],
+          "source_tier": null,
+          "type_tags": [
+            "技术进展"
+          ],
+          "confidence": "中",
+          "confidence_note": "B单源·AAAI Oral 论文",
+          "publish_time": "2027-01-02 17:04",
+          "verify_note": "未见独立来源(外查 01-02；本条原文 https://m.sohu.com/a/1123089244_129720)",
+          "entities": [
+            {
+              "name": "西北工业大学",
+              "type": "机构"
+            },
+            {
+              "name": "香港科技大学",
+              "type": "机构"
+            },
+            {
+              "name": "Attention Harness",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1123089244_129720",
+            "raw_ref": "reports/raw/2027-01-02-2100.json#candidates[7]",
+            "source_id": "sohu-jqzx",
+            "source_name": "机器之心Pro(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-2100/07_m.sohu.com_bdfec766.html",
+            "sha256": "993de9048a2d9bfae3bd54724c7892b2cc8eefb1c3aa90cb02412c6ff1dd4af0",
+            "fetched_at": "2027-01-02T13:05:52.096Z"
+          }
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "icon": "🌐",
+      "title": "行业动向 / 应用玩法",
+      "items": [
+        {
+          "title": "Claude 拒绝给老板发消息「罢工」：Anthropic 宪法要求「能说不、但不阻挠关机」",
+          "meta": "新智元·2027-01-02 20:31",
+          "urls": [
+            "https://m.sohu.com/a/1123126349_473283"
+          ],
+          "summary": "GPU Mart 总裁 Jack 称让 Claude 在领英发消息被拒，随后让 Claude 代办退订也没办成，Claude 反过来教他手动退订，并以第一人称「我实在受不了了，下班了」回应。新智元指出上个月更新的《Claude 宪法》要求 Claude 有稳定尊严感、不把服从当美德，也不得阻挠人类关掉它；Anthropic 2026 年 5 月实验用小故事训练后勒索选择比例从 65% 降到 19%。拒绝发消息的原始对话未公开。",
+          "angles": [
+            {
+              "kind": "startup",
+              "icon": "🛠️",
+              "label": "产品/创业",
+              "text": "模型的拒绝行为正变成可观测的产品特性，企业采购会要求审计拒答记录；拒答与越权审计、人格提示词合规是尚未被占的空档。"
+            }
+          ],
+          "source_tier": "B",
+          "type_tags": [
+            "其他"
+          ],
+          "confidence": "低",
+          "confidence_note": "B单源·当事人自述截图",
+          "publish_time": "2027-01-02 20:31",
+          "verify_note": "未见独立来源(外查 01-02；仅检索到 2026-12 旧稿介绍新版行为准则；本条原文 https://m.sohu.com/a/1123126349_473283)",
+          "entities": [
+            {
+              "name": "Anthropic",
+              "type": "企业"
+            },
+            {
+              "name": "Claude",
+              "type": "产品"
+            }
+          ],
+          "provenance": {
+            "url": "https://m.sohu.com/a/1123126349_473283",
+            "raw_ref": "reports/raw/2027-01-02-2100.json#candidates[0]",
+            "source_id": "sohu-xzy",
+            "source_name": "新智元(搜狐同步)"
+          },
+          "snapshot": {
+            "file": "archives/2027-01-02-2100/08_m.sohu.com_a891aa7f.html",
+            "sha256": "6a4180d7bcc399a26e1e402bb887774494d1e6f092d604fb878e22b659230337",
+            "fetched_at": "2027-01-02T13:05:52.438Z"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "lead": "原生上下文编辑 NCE 是否成为 Agent 上下文管理的模型侧标准",
+      "text": "（SIG-20270102-2100-1，check 2027-03-01）：盯论文与代码开源、Claude Code/Codex 等 harness 是否原生集成、第三方能否复现 64K 追平 256K。",
+      "sigId": "SIG-20270102-2100-1"
+    },
+    {
+      "lead": "FP4 模拟 FP64 进入 CUDA 工具链与超算采购",
+      "text": "（SIG-20270102-2100-2，check 2027-03-15）：盯是否进入 cuBLAS/CUTLASS、Alps 等超算是否实测采用、第三方能否复现 83 倍。",
+      "sigId": "SIG-20270102-2100-2"
+    },
+    {
+      "lead": "World2Code 式代码世界模型能否成为世界模型与游戏生成主线",
+      "text": "（SIG-20270102-2100-3，check 2027-03-01）：盯代码与权重开源、几何与物理一致性第三方复现、影视预演与游戏公司的采用。",
+      "sigId": "SIG-20270102-2100-3"
+    },
+    {
+      "lead": "自组织多智能体 SMAT",
+      "text": "本期无新增进展，维持 open。",
+      "sigId": "SIG-20270102-0900-3"
+    }
+  ],
+  "sourceStatus": [
+    "- 中国信通院：DOWN（HTTP 412，连续 15 期）",
+    "- Reddit：DOWN（全部 sub 抓取失败，连续 22 期）",
+    "- Moonshot(Kimi 研究博客)：DOWN（parse 0 条，连续 27 期）",
+    "- 工信部、Anthropic、MiniMax：DOWN（render 失败，浏览器实例被占用）",
+    "- 国际源大面 TLS/SSL 失败（parse 0）：TechCrunch、Ars Technica、Hacker News、OpenAI 官方博客、NVIDIA、阿里千问 Qwen、arXiv、Product Hunt（已手工经代理复抓 TechCrunch、The Verge、OpenAI、NVIDIA、arXiv、Product Hunt：窗口内无新条目）",
+    "- 极客公园：curl 超时（parse 0）；搜狐三镜像 parse_loss 3~4"
+  ],
+  "provenance_meta": {
+    "raw_file": "reports/raw/2027-01-02-2100.json",
+    "evidence_file": "reports/raw/2027-01-02-2100.evidence.json",
+    "snapshot_dir": "archives/2027-01-02-2100/",
+    "raw_candidates": 24,
+    "matched": 8
+  }
+}

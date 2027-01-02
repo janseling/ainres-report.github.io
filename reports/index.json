@@ -1,6 +1,31 @@
 {
-  "count": 281,
+  "count": 282,
   "reports": [
+    {
+      "id": "2027-01-02-2100",
+      "date": "2027-01-02",
+      "time": "21:00",
+      "title": "AI 情报 · 01-02 21:00 场",
+      "itemCount": 8,
+      "coverage": "2027-01-02 15:00 → 2027-01-02 21:05（Asia/Shanghai）",
+      "note": "01-02 09:00/15:00 场已报条目（Grok 5 实测、WebsiteBench、马斯克-LeCun、韦东奕论文、纽约州 RAISE 法案等）不重收",
+      "overview": [
+        "美团 LongCat 提出原生上下文编辑 NCE：把「删/改/追加上下文」做成模型原生 token，成功率 +5.6%、Token 消耗降 36%。",
+        "ETH Zurich 用 FP4 张量核模拟 FP64 矩阵乘，B300 上最高快 83 倍，科学计算找到低精度破局路径。",
+        "西湖大学与浙江大学 World2Code：让视频扩散模型从渲染器变成「事件发生器」，代码守秩序、视频造世界。",
+        "AAAI 2027 Oral Attention Harness：把内部视觉注意力画成仪表盘，推理中途自检「有没有看图」。",
+        "GitHub Trending 三条走热：craft-anything 58.9k 星、llmfit 42.7k 星、raea 10.6k 星。"
+      ],
+      "sectionCounts": {
+        "product": 3,
+        "tech": 4,
+        "industry": 1
+      },
+      "rawStats": {
+        "candidates": 24,
+        "selected": 8
+      }
+    },
     {
       "id": "2027-01-02-1500",
       "date": "2027-01-02",
